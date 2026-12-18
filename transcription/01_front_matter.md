@@ -399,3 +399,184 @@ inference where the word is otherwise unambiguous -- flagged here
 rather than per-word since the inference is routine (e.g.
 "ve-|rsoque" for "universaque", "p[ost]quam"), not guesswork about
 substantive content. -->
+
+<!-- [scan p.19, printed folio VIII] -->
+
+ficibus subjecta, quam extra ditionem hujusmodi, Breviarium, Diurnum,
+Missale, et Martyrologium hujusmodi sine speciali dicti Paschalis a
+Varisio moderni, aut pro tempore existentis Ministri Generalis
+totius Ordinis Minorum S. Francisci, toties, quoties imprimi
+contigerit, in scriptis obtenta licentia imprimere, aut alibi,
+praeterquam, ut praefertur, impressa vendere, aut venalia habere,
+vel proponere possit, auctoritate et tenore praefatis pariter
+concedimus, et indulgemus. Interdicentes propterea sub poenis
+canonicis contentis in Constitutionibus Apostolicis, Breviario et
+Missali Romanis praefixis, quibuscumque personis quantumlibet
+speciali mentione dignis, quacumque de causa, et occasione faciant,
+aut fieri permittant in futuris eorumdem Librorum, ut supra
+approbatorum, editionibus, sine speciali licentia et approbatione S.
+Sedis, nullam vel minimam additionem, detractionem, mutationem,
+insertionem in aliquo ex iisdem Libris, et signanter in Kalendario
+ac Rubricis, exceptis tantummodo additionibus, mutationibus,
+correctionibus, et insertionibus in corpore eorumdem faciendis vi
+novarum Concessionum S. Sedis circa Officia, eorumve ritum, aut
+partem aliquam, seu aliquas, dummodo unaquaeque hujusmodi innovatio
+consentanea procul dubio sit Concessionibus ipsis, ac respective
+Rubricis generalibus, vel peculiaribus, talisque reapse esse
+judicetur a Religiosis Sacrorum Rituum peritis in Loco impressionis
+existentibus, atque ad id a respectivo Superiore Generali nominatim
+deputatis. Caeterum vero si aliquod, aut aliqua fuerint Sacrorum
+Rituum Congregationis praefatae Responsa sive edita antehac,
+dummodo versentur super capite aliquo, vel aliquibus, quae in
+Rubricis peculiaribus decisa non sunt, sive imposterum edenda, quae
+ad notitiam personarum recensitis Libris utentium necessarium, vel
+utile sit deduci, ne sub iisdem poenis, nisi integra, et ad verbum
+in loco separato, ac di-
+
+stincto tum a Rubricis generalibus et peculiaribus, tum a corpore
+respectivi Libri, in ipso autem corpore, si opus sit, suo loco
+dumtaxat citanda imprimi possint, prohibemus. Inhibentes insuper,
+quibuscumque Christifidelibus, praesertim librorum Impressoribus, et
+Bibliopolis, sub stricto sanctae Obedientiae praecepto, et, quoad
+personas Nobis et Apostolicae Sedi subjectas, etiam sub poenis
+Quingentorum Ducatorum auri de Camera, ac amissionis librorum, et
+typorum omnium Camerae Nostrae Apostolicae irremissibiliter
+applicand., ne Breviarum, Diurnum, Missale, et Martyrologium
+hujusmodi posthac perpetuis futuris temporibus sine speciali
+Ministri Generalis praefati pro tempore existentis licentia, toties,
+quoties imprimi contigerit, in scriptis obtenta, et in Libro eodem
+integre una cum praesentibus Nostris Literis imprimenda, typis
+imprimere, vel ab aliis sine ejusmodi licentia impressa vendere, aut
+venalia habere, vel proponere quoquo modo audeant, et praesumant: Ac
+propterea omnibus, et singulis personis, quibus juxta praedicta alio
+Breviario, Diurno, et Martyrologio uti minime fas est, iisdem Libris
+sine praefata licentia impressis, et evulgatis, sub poenis per
+Constitutiones Ordinis praedicti praescriptis, aliisque per dictum
+Ministrum Generalem pro tempore existentem super hoc infligendis,
+uti possint prohibemus. Mandantes propterea dilectis filiis Nostris,
+et Apostolicae Sedis de Latere Legatis seu eorum Vice-Legatis, ac
+Praesidentibus, et Gubernatoribus, Praetoribus, et aliis Justitiae
+Ministris Provinciarum, Civitatum, Terrarum, et Locorum Status
+Nostri Ecclesiastici praefati, quatenus eidem moderno, et pro
+tempore existenti Ministro Generali in praemissis efficacis
+defensionis praesidio assistentes, quandocumque ab eodem Ministro
+Generali fuerint requisiti, poenas praedictas contra quoscumque
+inobedientes irremissibiliter exequantur. Decernentes, has
+praesentes Literas semper firmas, validas, et
+
+<!-- [scan p.20, printed folio IX] -->
+
+efficaces existere, et fore, suosque plenarios, et integros effectus
+sortiri, et obtinere, ac ab illis, ad quos spectat, et spectabit
+quomodolibet in futurum, inviolabiliter observari: sicque in
+praemissis per quoscumque Judices ordinarios, et delegatos, etiam
+Causarum Palatii Apostolici Auditores, ac S. R. E. Cardinales,
+sublata eis, et eorum cuilibet quavis aliter judicandi, et
+interpretandi facultate, et auctoritate, judicari, et definiri
+debere; ac irritum et inane si secus super his a quoquam quavis
+auctoritate scienter, vel ignoranter contigerit attentari. Non
+obstantibus Constitutionibus et ordinationibus Apostolicis, ac dicti
+Ordinis, ac quibusvis aliis statutis, et consuetudinibus,
+privilegiis quoque, indultis, et Literis Apostolicis in contrarium
+praemissorum quomodolibet concessis, confirmatis, et innovatis,
+caeterisque contrariis qui-
+
+buscumque. Volumus autem, ut praesentis nostrae prohibitionis
+Literae in principio, vel in fine dictorum Breviarii, Diurni,
+Missalis, et Martyrologii Romano-Seraphici inserantur, et
+imprimantur; et ut earumdem praesentium transumptis, etiam
+impressis, manu alicujus Notarii publici subscriptis, et sigillo
+personae in Ecclesiastica dignitate constitutae munitis, eadem
+prorsus fides adhibeatur, quae adhiberetur ipsis praesentibus, si
+forent exhibitae, vel ostensae.
+
+Datum Romae apud S. Mariam Majorem sub Annulo Piscatoris die VI.
+Septembris MDCCLXXXV. Pontificatus Nostri Anno Undecimo.
+
+PRO DOMINO CARD.
+DE COMITIBUS.
+
+Loco ✠ Sigilli.
+
+[?B.] MARISCOTTUS SUBSTITUTUS.
+
+<!-- The initial before "MARISCOTTUS" is unclear in the scan -- it
+could be "B." or a similarly-shaped letter; flagged rather than
+guessed. "PRO DOMINO CARD. DE COMITIBUS" and the "Loco [cross]
+Sigilli." line are printed in red ink in the original (the seal
+device itself is a small cross). This concludes Pius VI's 1785 bull
+dated 6 September 1785 (opening "AD PERPETUAM REI MEMORIAM" on
+p.17); this print gives it no separate formal title/incipit heading,
+so none is supplied here. Continues [scan p.21]. -->
+
+<!-- [scan p.21, printed folio X] -->
+
+## GENERALIA DECRETA DUO
+
+### Primum, quo declaratur, quaenam Officia liceat recitare.
+
+Sacra Rit. Congregatio declaravit, et decrevit, non potuisse post
+Bullam Pii V. de Breviario Romano, neque posse locorum Ordinarios,
+tam Saeculares, quam Regulares, addere Kalendariis, etiam propriis,
+Sanctorum Officia, nisi ea dumtaxat, quae Breviarii Romani Rubricis,
+vel S. Rit. Congregationis, seu Sedis Apostolicae licentia
+conceduntur. Neque propria auctoritate, quovis praetextu, mutare
+Ritum, qui habetur in Kalendario Romano, seu Rubricis Breviarii, in
+altiorem Ritum: neque extendere concessa Officia de loco ad locum.
+
+Item vetuit, et prohibuit celebrari per totam Civitatem, vel
+Dioecesim, etiam de cujuscumque Ordinarii auctoritate, Festum cum
+Officio, eo quod in loco adsit Ecclesia Parochialis, vel Regularis,
+vel Abbatialis, aut aliqua Reliquia; sed tantum in ipsius sancti
+Ecclesia Titulari, seu ubi asservatur Corpus, aut insignis Reliquia,
+et non alibi.
+
+Insignes autem Reliquias declaravit esse Caput, Brachium, Crus, aut
+illam partem Corporis, in qua passus est Martyr, modo sit integra,
+et non parva, et legitime ab Ordinariis approbata.
+
+De Sanctis Episcopis locorum, Martyribus, Civibus, et aliis Festis,
+de quibus in Kalendario Romano, seu Rubricis Breviarii nihil
+habetur, uti etiam de Beatis nondum canonizatis, nihil propria
+auctoritate constituatur, sed omnino consulatur Sac. Rit.
+Congregatio. Decretum quoque, nuper editum super electione Sanctorum
+in Patronos, et impressum, omnino servetur.
+
+Et haec omnia decrevit, statuit, et mandavit, innovando poenas
+Constitutionis Pii V. respective.
+
+Facta demum relatione horum Decretorum SS. D. N. Urbano Papae VIII.,
+ea laudavit, et approbavit, ac in omnibus ubique sub praedictis
+poenis servari praecepit, necnon in novis Breviariis, de mandato
+Sanctitatis suae imprimendis, apponi jussit.
+
+Loco ✠ Sigilli.
+
+T. TEGRIMIUS EPISCOPUS ASSISIEN.
+SECRETARIUS.
+
+### Secundum, quo modus praescribitur evulgandi novas Officiorum Concessiones.
+
+Cum in dies nonnulla Sanctorum Officia sub praetextu, quod a Sac.
+Rit. Congregatione concessa fuerint, cum Lectionibus et Orationibus
+propriis, et aliquando etiam cum Hymnis, Responsoriis, et
+Antiphonis, et passim sub majori forsan Ritu per universam
+Ecclesiam, aut loca particularia recitanda, impressa conspiciantur,
+quamvis Sacra Congreg. aut ea non concesserit, aut in aliquibus
+tantum peculiaribus locis, non autem in universa Ecclesia ea
+recitari posse indulserit:
+
+Eadem Sac. Congregatio, hujusmodi attentatis provida sollicitudine
+consulere volens mandavit, ut dictae Officiorum Concessiones,
+Lectiones, Orationes, Antiphonae, et Responsoria respective, aliaque
+hujusmodi in posterum a Typographo Camerali dumtaxat imprimantur,
+inhibendo omnibus Impressoribus, seu Typographis tam in Urbe, quam
+extra ubivis locorum dicta Officia imprimere, sub quovis praetextu,
+causa, et quaesito colore, nisi facultate in scriptis accepta ab
+Inquisitoribus haereticae pravitatis, si inibi fuerint, sin minus a
+locorum Ordinariis, qui quidem facultatem hujusmodi non prius
+concedant, quam originale sumptum Sac. ejusdem Congregatio-
+
+<!-- continues [scan p.22]. The red "Loco [cross] Sigilli." line
+appears again here, as on p.20. -->
+
