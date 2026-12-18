@@ -1621,3 +1621,68 @@ vertical space next to a two-letter leap-year row; this is a
 typesetting artifact, not a change in the letter itself, and the
 logical/chronological letter is given here rather than a literal
 font-size distinction. Continues [scan p.36]. -->
+
+<!-- [scan p.36, printed folio XXV] -->
+
+## FESTORUM MOBILIUM.
+
+Continuation of the Tabella Temporaria (p.35), giving for the same
+years 1859-1905: Ascensio, Pentecostes, Corpus Christi, Indictio,
+Dominica post Pentecosten (count), and Dominica I. Adventus.
+
+| Anni Domini | Ascensio | Pentecostes | Corpus Christi | Indictio | D. post Pent. | Dominica I. Advent. |
+|---|---|---|---|---|---|---|
+| 1859 | 2 Junii | 12 Junii | 23 Junii | 2 | 23 | 27 Nov. |
+| 1860 | 17 Maji | 27 Maji | 7 Junii | 3 | 26 | 2 Dec. |
+| 1861 | 9 Maji | 19 Maji | 30 Maji | 4 | 27 | 1 Dec. |
+| 1862 | 29 Maji | 8 Junii | 19 Junii | 5 | 24 | 30 Nov. |
+| 1863 | 14 Maji | 24 Maji | 4 Junii | 6 | 26 | 29 Nov. |
+| 1864 | 5 Maji | 15 Maji | 26 Maji | 7 | 27 | 27 Nov. |
+| 1865 | 25 Maji | 4 Junii | 15 Junii | 8 | 25 | 3 Dec. |
+| 1866 | 10 Maji | 20 Maji | 31 Maji | 9 | 27 | 2 Dec. |
+| 1867 | 30 Maji | 9 Junii | 20 Junii | 10 | 24 | 1 Dec. |
+| 1868 | 21 Maji | 31 Maji | 11 Junii | 11 | 25 | 29 Nov. |
+| 1869 | 6 Maji | 16 Maji | 27 Maji | 12 | 27 | 28 Nov. |
+| 1870 | 26 Maji | 5 Junii | 16 Junii | 13 | 24 | 27 Nov. |
+| 1871 | 18 Maji | 28 Maji | 8 Junii | 14 | 26 | 3 Dec. |
+| 1872 | 9 Maji | 19 Maji | 30 Maji | 15 | 27 | 1 Dec. |
+| 1873 | 22 Maji | 1 Junii | 12 Junii | 1 | 25 | 30 Nov. |
+| 1874 | 14 Maji | 24 Maji | 4 Junii | 2 | 26 | 29 Nov. |
+| 1875 | 6 Maji | 16 Maji | 27 Maji | 3 | 27 | 28 Nov. |
+| 1876 | 25 Maji | 4 Junii | 15 Junii | 4 | 25 | 3 Dec. |
+| 1877 | 10 Maji | 20 Maji | 31 Maji | 5 | 27 | 2 Dec. |
+| 1878 | 30 Maji | 9 Junii | 20 Junii | 6 | 24 | 1 Dec. |
+| 1879 | 22 Maji | 1 Junii | 12 Junii | 7 | 25 | 30 Nov. |
+| 1880 | 6 Maji | 16 Maji | 27 Maji | 8 | 27 | 28 Nov. |
+| 1881 | 26 Maji | 5 Junii | 16 Junii | 9 | 24 | 27 Nov. |
+| 1882 | 18 Maji | 28 Maji | 8 Junii | 10 | 26 | 3 Dec. |
+| 1883 | 3 Maji | 13 Maji | 24 Maji | 11 | 28 | 2 Dec. |
+| 1884 | 22 Maji | 4 Junii | 12 Junii | 12 | 25 | 30 Nov. |
+| 1885 | 14 Maji | 24 Maji | 4 Junii | 13 | 26 | 29 Nov. |
+| 1886 | 3 Junii | 13 Junii | 24 Junii | 14 | 23 | 28 Nov. |
+| 1887 | 19 Maji | 29 Maji | 9 Junii | 15 | 25 | 27 Nov. |
+| 1888 | 10 Maji | 20 Maji | 31 Maji | 1 | 27 | 2 Dec. |
+| 1889 | 30 Maji | 9 Junii | 20 Junii | 2 | 24 | 1 Dec. |
+| 1890 | 15 Maji | 25 Maji | 5 Junii | 3 | 26 | 30 Nov. |
+| 1891 | 7 Maji | 17 Maji | 28 Maji | 4 | 27 | 29 Nov. |
+| 1892 | 26 Maji | 5 Junii | 16 Junii | 5 | 24 | 27 Nov. |
+| 1893 | 11 Maji | 21 Maji | 1 Junii | 6 | 27 | 3 Dec. |
+| 1894 | 3 Maji | 13 Maji | 24 Maji | 7 | 28 | 2 Dec. |
+| 1895 | 23 Maji | 2 Junii | 13 Junii | 8 | 25 | 1 Dec. |
+| 1896 | 14 Maji | 24 Maji | 4 Junii | 9 | 26 | 29 Nov. |
+| 1897 | 27 Maji | 6 Junii | 17 Junii | 10 | 24 | 28 Nov. |
+| 1898 | 19 Maji | 29 Maji | 9 Junii | 11 | 25 | 27 Nov. |
+| 1899 | 11 Maji | 21 Maji | 1 Junii | 12 | 27 | 3 Dec. |
+| 1900 | 24 Maji | 3 Junii | 14 Junii | 13 | 25 | 2 Dec. |
+| 1901 | 16 Maji | 26 Maji | 6 Junii | 14 | 26 | 1 Dec. |
+| 1902 | 8 Maji | 18 Maji | 29 Maji | 15 | 27 | 30 Nov. |
+| 1903 | 21 Maji | 31 Maji | 11 Junii | 1 | 25 | 29 Nov. |
+| 1904 | 12 Maji | 22 Maji | 2 Junii | 2 | 26 | 27 Nov. |
+| 1905 | 1 Junii | 11 Junii | 22 Junii | 3 | 24 | 3 Dec. |
+
+<!-- The original misprints the year 1904 as "1094" (transposed
+digits, confirmed at high zoom); corrected silently here to 1904 to
+match the row's position in the sequence and its data (Indictio 2,
+consistent with 1903=1 and 1905=3), since the surrounding context
+leaves no doubt this is a printing error rather than a different
+year. Continues [scan p.37]. -->
