@@ -2090,3 +2090,29 @@ et Susannae Martyrum. 955.
 | xxiv | e | Prid. | 31 | S. Raymundi Nonnati Conf. dupl. minus | 992 |
 
 <!-- Continues [scan p.47] with September. -->
+
+<!-- [scan p.47, printed folio XXXVI] -->
+
+## SEPTEMBER
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxiii | f | Kal. | 1 | B. Isabellae Virginis II. Ordinis duplex minus cum comm. S. Aegydii Abb. et SS. duodecim Fratrum Mart. (in 3. Ord. Claustra oct. S. Ludovici Regis dupl. min. in fine Brev. cum comm. S. Aegydii Abb. et SS. XII. Fratr. Mart. et de B. Isabella V. fit die 6. huj.) | 993 |
+| xxii | g | iv | 2 | S. Stephani Hungariae Regis Confessoris semiduplex | 994 |
+| xxi | A | iii | 3 | BB. Joannis de Perusio, et Petri de Saxoferrato Martyrum I. Ordinis dupl. min. | 995 |
+| xx | b | Prid. | 4 | S. Rosae Viterbiensis Virginis III. Ordinis duplex 2. Classis | 996 |
+| xix | c | Non. | 5 | B. Gentilis a Mathelica Mart. I. Ordinis duplex minus | 997 |
+| xviii | d | viii | 6 | B. Vincentii ab Aquila Confessoris I. Ordinis duplex minus | 998 |
+| xvii | e | vii | 7 | S. Laurentii Justiniani Episcopi et Confessoris semiduplex | 999 |
+| xvi | f | vi | 8 | Nativitas B. M. V. duplex 2. Classis cum oct. et comm. S. Adriani Martyris in Laud. tantum. Dominica infra octav. Nativit. B. M. V.: Festum SS. Nominis ejusdem B. M. V. duplex majus cum comm. Dominicae. | 1000 / 1003 |
+| xv | g | v | 9 | B. Seraphinae Sfortiae Viduae II. Ordinis duplex minus cum commemor. oct. Nativ. et S. Gorgonii Mart. | 1005 |
+| xiv | A | iv | 10 | S. Nicolai de Tolentino Conf. duplex minus cum comm. oct. | 1006 |
+| xiii | b | iii | 11 | De octava Nativ. semidupl. cum comm. SS. Proti, et Hyacinthi Mart. Romae tantum: BB. Nicolai et Socior. Mart. Gorcomiens. I. Ordinis dupl. maj. (9. Julii) cum com. oct. et SS. Proti et Hyacinthi M. | 1007 |
+| xii | c | Prid. | 12 | S. Alphonsi Mariae de Ligorio Episcopi et Confessoris duplex minus cum commem. octav. | 1008 |
+| xi | d | Idib. | 13 | S. Veronicae de Julianis Virg. II. Ord. dupl. minus cum comm. oct. | 1009 |
+| x | e | xviii | 14 | Exaltatio S. Crucis dupl. majus cum comm. oct. | 1010 |
+| ix | f | xvii | 15 | Octava Nativ. B. M. V. dupl. min. cum com. S. Nicomedis M. Dominica III. vel ea impedita Festa Altior. ritus, Dom. IV. huj.: Festum VII. Dolorum B. M. V. duplex majus. | 1014 / 1016 |
+| viii | g | xvi | 16 | SS. Cornelii Papae et Cypriani Episcopi et Martyrum semiduplex cum comm. SS. Euphemiae, Luciae et Geminiani Mart. | 1020 |
+| vii | A | xv | 17 | Impressio Sacrorum Stigmatum in Corpore S. P. N. Francisci dupl. 2. Classis | 1021 |
+
+<!-- Continues [scan p.48]. -->
