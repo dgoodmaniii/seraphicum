@@ -1817,3 +1817,59 @@ quae est g, etc. et Littera f bis servit 24. et 25.
 | xiv | f | xvi | 17 | S. Patritii Episcopi et Confessoris semiduplex | 722 |
 
 <!-- Continues [scan p.40]. -->
+
+<!-- [scan p.40, printed folio XXIX] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xiii | g | xv | 18 | B. Salvatoris ab Horta Confessoris I. Ordinis duplex minus | 722 |
+| xii | A | xiv | 19 | S. Joseph Sponsi B. M. V. dupl. 2. Class. | 723 |
+| xi | b | xiii | 20 | B. Joannis de Parma Confessoris I. Ordinis duplex majus | 728 |
+| x | c | xii | 21 | S. Benedicti Abbatis dupl. minus | 729 |
+| ix | d | xi | 22 | B. Benvenuti Episcopi, et Confessoris I. Ordinis duplex majus | 729 |
+| viii | e | x | 23 | S. Petri Damiani Episcopi, Confessoris et Ecclesiae Doctoris duplex minus | 730 |
+| vii | f | ix | 24 | S. Gabrielis Archangeli duplex majus | 731 |
+| vi | g | viii | 25 | Annuntiatio B. M. V. duplex 2. Classis | 736 |
+| v | A | vii | 26 | B. Rizzerii a Muria Confessoris I. Ordinis duplex minus | 739 |
+| v | b | vi | 27 | B. Peregrini Confessoris I. Ordinis duplex minus | 740 |
+| v | c | v | 28 | B. Marci de Monte Gallo Confessoris I. Ordinis duplex minus | 741 |
+|  | d | iv | 29 | B. Paulae Gambara Costa Viduae III. Ordinis duplex minus | 742 |
+|  | e | iii | 30 | B. Angelae Fulginatis Viduae III. Ordinis duplex majus | 743 |
+|  | f | Prid. | 31 | B. Bernardi a Corleone Ordinis Minorum Cappucinorum semiduplex ad libitum in fine Breviar. |  |
+
+Feria VI. post Dominicam Passionis: Festum septem Dolorum B. M. V.
+duplex majus. 744.
+
+## APRILIS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxix | g | Kal. | 1 |  |  |
+| xxviii | A | iv | 2 | S. Francisci de Paula Conf. dupl. min. | 748 |
+| xxvii | b | iii | 3 | S. Benedicti a S. Philadelpho Confessoris I. Ordinis duplex 2. Classis | 749 |
+| 25. xxvi | c | Prid. | 4 | S. Isidori Episcopi Confessoris et Eccl. Doctoris duplex minus | 750 |
+| xxv. xxiv | d | Non. | 5 | S. Vincentii Ferrerii Conf. dupl. minus | 752 |
+| xxiii | e | viii | 6 |  |  |
+| xxii | f | vii | 7 |  |  |
+| xxi | g | vi | 8 | B. Juliani a S. Augustino Confessoris I. Ordinis duplex minus | 753 |
+| xx | A | v | 9 |  |  |
+| xix | b | iv | 10 |  |  |
+| xviii | c | iii | 11 | S. Leonis I. Papae Confessoris et Ecclesiae Doctoris duplex minus | 754 |
+|  | d | Prid. | 12 | B. Angeli a Clavasio Confessoris I. Ordinis duplex minus | 755 |
+|  | e | Idib. | 13 | S. Hermenegildi Martyris semiduplex | 756 |
+|  | f | xviii | 14 | — SS. Tiburtii, Valeriani, et Maximi Martyrum simplex | 758 |
+|  | g | xvii | 15 |  |  |
+|  | A | xvi | 16 | S. Raphaelis Archangeli duplex 2. Classis | 758 |
+|  | b | xv | 17 | — S. Aniceti Papae et Martyris simplex | 764 |
+
+<!-- Letters/epacts missing or faint in the scan for some rows (Mar.
+26, Apr. 16, and a few others) were filled in from the Kalendarium's
+own simple 7-letter repeating cycle (d,e,f,g,A,b,c, continuing
+unbroken across month boundaries), which this page's legible rows
+confirm without exception; flagged here rather than per-row. A
+stray small "A" prints crowded between the March 27/28 rows in the
+original -- the same kind of spacing artifact seen in the 1876 year
+row on p.35 -- and is assigned to day 26 per the cycle, not
+transcribed as a separate entry. Ferial days with no proper Office
+of note are left blank, matching the original. Continues [scan
+p.41]. -->
