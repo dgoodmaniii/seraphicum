@@ -907,3 +907,84 @@ preformatted blocks rather than Markdown tables, to preserve their
 original row groupings (5+7+7 columns on the left table, 5+7+7 on
 the right) exactly as printed, including the asterisk standing in
 for the un-numbered 30th Epacta. Continues [scan p.27]. -->
+
+<!-- [scan p.27, printed folio XVI] -->
+
+reperietur Epacta sine Aureo numero, si prima Epacta tabellae
+tribuatur illi anno, a quo ejus usus incipit, et secunda Epacta
+sequenti anno, etc.
+
+«Exemplum. Anno 1785. Aureus numerus est 19, nempe decimus
+secundae tabellae. Erit ergo tunc Epacta xviii, quae sub Aureo
+numero 19 collocata est: fietque Novilunium die 13 Januar., 11
+Februar., 13 Mart., 11 April., etc. (his nempe diebus, quibus
+Epacta xviii. in Kalendario, ut supra dictum est, censeri debet
+adscripta): Item anno 1786. Aureus numerus est 1, cui in eadem
+tabella supposita est Epacta, * quae (considerata in Kalendario
+nostro, tanquam suis locis apposita ut praemonuimus) toto eo anno
+in Kalendario Novilunia indicabit: ut in Januario die 1, ac 31; in
+Martio die itidem 1, ac 31; in Aprili die 29, etc.»
+
+«Modus cognoscendi Epactam cujuscumque Anni Domini.»
+
+«I. Aureus numerus illius anni multiplicetur per 11, II. Productum
+dividatur per 30. Divisionis hujus residuum (nam quotiens in hac
+inquisitione omittitur), aut, si divisio fieri non possit (eo quod
+productum sit minus numero 30), productum ipsum, erit Epacta anni
+propositi: si sermo sit quidem de anno, qui Gregorianam
+correctionem praecesserit, anno 1582 peractam, aut de anno ipso
+1582 usque ad mensem Octobrem.»
+
+«At si Epacta quaeratur aut anni ejusdem 1582 ab Idibus Octobris
+(detractis prius 10 diebus) usque ad ipsius finem, aut alicujus ex
+annis deinceps sequentibus; tunc III. ex dicto residuo, vel
+producto (ut supra) scilicet ex Epacta veteri, subtrahantur 10 a
+dicta correctione usque ad annum 1699: ab anno autem 1700 usque ad
+1899 subtrahantur 11: ab anno 1900 usque ad 2199 inclusive,
+subtrahantur 12, juxta Tabellam Aequationis apud P. Meratum (To. 2
+in Praenot. Reg. 4). Quod si Epacta vetus sit minor numero ex ipsa
+
+subtrahendo; Epactae eidem addantur 30: atque ex hac summa
+subtractio praedicta fiat. Hujus porro subtractionis residuum erit
+Epacta quaesita: proindeque si residuum sit 0; Epacta erit 0,
+seu. *»
+
+«Exemplum. Aureus numerus anni 1578 est 2. Hic multiplicatus per
+11 dat 22, qui numerus est minor 30. Igitur ipsemet 22 erit Epacta
+illius anni.».
+
+«Quod si quaeratur Epacta anni 1791; Aureum ipsius numerum 6 duc
+in 11. Productum 66 divide per 30 Divisionis hujus residuum 6 erit
+Epacta nimirum esset anni 1791, nisi facta fuisset Gregoriana
+correctio. Nunc vero ex veteri illa Epacta 6, additis ei 30 (quia
+illa minor est 11), demendus est numerus 11. Ex qua subtractione
+cum remaneant vigintiquinque; haec erit Epacta anni 1791. Cumque
+Epacta ista in Kalendario charactere duplici scripta inveniatur;
+Epacta anni illius 1791, erit xxv, scripta videlicet charactere
+Romano, quia supradictus Aureus numerus ejusdem anni est minor,
+quam 12. Quod si propositus sit annus eamdem habens Epactam
+vigintiquinque, simulque Aureum numerum vel aequalem, vel majorem
+12; accipietur tunc Epacta 25, scripta nimirum arabico consueto
+charactere.»
+
+### «Tabella litterarum Dominicalium ab anno 1700 inclusive usque ad annum 1800 exclusive.»
+
+```
+d/c |  b  |  A  |  g  | f/e |  d  |  c  |  b  | A/g |  f  |  e  |  d  | c/b
+ A  |  g  |  f  | e/d |  e  |  b  |  A  | g/f |  e  |  d  |  c  | b/A |  g  |  f  |  e
+```
+
+«Usus hujus tabellae hic est. Anno 1700 tribuatur unica littera
+inferior c primae cellulae, relicta litt. d superiori: quia annus
+ille 1700, non est bissextilis, sed communis, et littera d fuit
+Dominicalis praecedenti anno 1699. Anno sequenti 1701, tribuatur
+littera b secundae cellulae, etc., atque an-
+
+<!-- The Dominical-letter table is a single sequence of 28 cells
+(the Solar Cycle) printed across two typeset rows of 13 and 15
+cells; a cell with two stacked letters (e.g. "d/c") marks a leap
+year, whose Dominical letter changes partway through the year (the
+upper letter for January-February, the lower, here written after
+the slash, for the rest of the year) -- reproduced here as a single
+code block with "/" marking the stacked pairs, split across two
+lines matching the original's two rows. Continues [scan p.28]. -->
