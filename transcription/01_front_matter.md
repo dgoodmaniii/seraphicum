@@ -123,6 +123,209 @@ impensissimam Clemens VIII., et Urbanus VIII., prout ex eorumdem
 sequentibus Bullarum summariis, et ipsius formulae contextu
 luculentius apparebit.
 
-<!-- continues [scan p.15, printed folio IV] with the Bullarum
-summaria themselves (Clement VIII, Urban VIII, etc.) -- not yet
-transcribed. -->
+<!-- [scan p.15, printed folio IV] -->
+
+SUMMA BULLARUM SUMMORUM PONTIFICUM PRO EDITIONE BREVIARII ROMANI.
+
+PIUS V. Bulla, quae incipit, *Quod a nobis*, data Romae septimo Idus
+Julii anno 1568.
+
+Significat causam edendi hujus Breviarii, nempe ad tollendam orandi
+varietatem.
+
+Enarrat ea, quae in hac re praestitere Paulus et Pius hoc nomine
+Quarti, et quam ipse adhiberi operam curavit, ex Decreto Concilii
+Tridentini.
+
+Tollit, et abolet omnino Breviarium, a Cardinale S. Crucis compositum,
+quod erat brevissimum. Item alia Breviaria Romana, et alia, quae ex
+institutione, vel consuetudine legitima non superant ducentos annos.
+
+Permittit tamen, ut antiquiora ducentis annis possint mutari in hoc
+Breviarium, iis omissis, si Episcopus et universum Capitulum
+consentiant.
+
+Revocat omnes permissiones, consuetudines, statuta, privilegia,
+licentias, et indulta precandi et psallendi more et ritu praedictorum
+Breviariorum suppressorum.
+
+Praecipit observari hoc Breviarium in toto Orbe, cum exceptione 200
+annorum, de qua supra.
+
+Statuit in eo nihil mutandum, addendum, et detrahendum.
+
+Obligat quosque, qui tenentur Horas Canonicas recitare, ut hoc utantur
+Breviario, alias non satisfaciant muneri suo.
+
+Jubet omnibus Praelatis, ut hoc introducant tam in Choro, quam extra
+Chorum.
+
+Tollit peccati obligationem, quae erat, recitandi in Choro Officium
+parvum B. M. V. et Defunctorum, Psalmos Poenitentiales et Graduales,
+juxta Rubricas Breviarii.
+
+Hortatur, ut recitentur eadem, propositis Indulgentiis diecum centum
+recitantibus Officium parvum B. M. V. et Defunctorum: quinquaginta
+recitantibus Psalmos Poenitentiales et Graduales, quando Rubricae ea
+praescribant.
+
+Non tamen tollit laudabilem consuetudinem, ubi est, recitandi Officium
+parvum B. M. V. in Choro, imo eamdem confirmat: et tandem tempus
+decernit obligationis ad usum Breviarii post ejusdem publicationem.
+
+CLEMENS VIII. Constitutione, cujus initium, *Cum in Ecclesia*, data
+Romae die 10 Maji 1602 declarat, se per viros pios et eruditos
+Breviarium Romanum, a Pio V. editum, et progressu temporis in multis
+depravatum, examinasse, et in statum pristinum restituisse: illudque
+sic restitutum in Typographia Vaticana imprimi, et divulgari jussisse.
+Prohibet, ne alibi imprimatur, nisi juxta exemplar Vaticanum, et
+habita Ordinariorum licentia, sub poena excommunicationis latae
+sententiae. Interdicit usum Breviariorum impressorum absque tali
+Ordinariorum licentia in scriptis, quae fidem faciat de collatione
+facta praedictorum Breviariorum cum originali Romano; cujus etiam
+licentiae copia initio, vel in calce cujusque Breviarii semper
+imprimatur. Praedictis Ordinariis prohibet, ne aliquid addi, vel
+detrahi permittant. Et haec sub poena excommunicationis, suspensionis
+a Divinis, ac interdicti ab ingressu Ecclesiae. Verumtamen, in
+gratiam pauperum, Breviaria hactenus impressa vendere, apud se
+retinere, ac illis uti permittit.
+
+URBANUS VIII. Constitutione, quae incipit, *Divinam Psalmodiam*, data
+Romae die 25 Januarii 1631 declarat se, piorum doctorumque virorum
+adhibita cura, Breviarium, a Pio V. editum, et a Clemente VIII.
+recognitum, a pluribus mendis expurgasse: Hymnos ad metri et
+latinitatis regulas revocasse: In Psalmis et Canticis interpunctionem
+editionis vulgatae restituisse: Sermones, Homilias, et Sanctorum
+historias, collatis veteribus manuscriptis, recognovisse. Quamobrem
+jubet, ut juxta hanc correctionem Romae imprimatur: alibi juxta
+Romanum exemplar excudatur: servatis conditionibus in suprascripta
+Clementis Bulla enumeratis, quas fere iisdem verbis repetit. Adjungens,
+easdem conditiones servandas in impressione eorum, quae a
+
+<!-- [scan p.16, printed folio V] -->
+
+Breviario Romano ortum habent, cujusmodi sunt Missalia, Diurnalia,
+Officia parva B. M. V., Officia majoris Hebdomadae, et alia id
+generis.
+
+Secundum reformationes praedictas Breviarii Romani, ac novas simul
+Concessiones, aliaque Decreta S. Sedis, quae partim pro Ecclesia
+universali, partim pro Sacra Religione nostra identidem prodierunt,
+variae variis temporibus Breviarii Romano-Seraphici factae
+recognitiones fuerunt. Ac nominatim una sub Annum 1666, approbante
+Rubricas peculiares, Breviario eidem tunc praefixas, Sac. Rit.
+Congregatione per Decretum datum eo Anno 1666 die 13 Februarii.
+
+Alia item non multo post, sub Annum scilicet 1682, peracta est: quo
+Anno Sacra eadem Congregatio per Decretum editum die 13 Junii novum
+Kalendarium, praedictasque Rubricas tunc recognitas, cum nonnullis
+aliis, quae ipsis fuerunt adjectae, approbavit, responditque simul
+ad quaedam Dubia sibi a P. Procuratore Generali Ordinis proposita.
+Respondit insuper sequenti Anno 1683, eodem P. Procuratore Generali
+instante, ad alia Dubia nonnulla per Decretum diei 20 Martii, apud
+Scriptores liturgicos pervagatum. Quibus omnibus consona, adornata
+demum fuit, prodiitque Venetiis proximo Anno 1684 nova Breviarii
+ejusdem editio.
+
+Sed hanc tamen excepit non multo post recognitio alia. Anno tandem
+1696 absoluta, approbante Sacra Rituum Congregatione, et S. M.
+Innocentio XII: in qua, inter cetera, Rubricae peculiares auctae, et
+in meliorem formam redactae sunt.
+
+Verum cum editio ista, quae Romae primum peracta est, modo ob auctum
+magnopere hoc tanto intervallo temporis Concessionum aliorumque
+Decretorum numerum usui amplius esse non posset; data primum opera
+fuit Kalendario novo condendo: quod laudatae Sac. Congregationi
+exhibitum, ab ea fuit approbatum Decreto edito 9 Junii 1784. Tum
+susceptum deinde negocium fuit recognoscendi reformandique Breviarii
+ipsius, simulque Diurni, Martyrologii, et Missalis: quod et
+praestitum, Deo propitio, est, auspice SS. D. N. Pio PP. VI., qui
+(qua est in nostrum Ordinem benignitate summa) supplicante P.
+Ministro Generali Paschali a Varisio, tum deputare dignatus fuit
+Eminentissimos Cardinales tres Boschi, Vicecomitem, et Archintum
+praedictorum Librorum revisores: tum ipsorum nuper judicium
+Pontificia auctoritate sua confirmare et approbare, aliaque
+disponere, prout late videre licet in Apostolicis Literis, quae
+subnectuntur.
+
+PIUS PAPA SEXTUS
+
+AD PERPETUAM REI MEMORIAM.
+
+Religiosos Ordines, quos, tanquam fertilia Agri Dominici plantaria,
+circumspecta Romanorum Pontificum Praedecessorum Nostrorum
+providentia instituit, in visceribus paternae gerentes charitatis;
+Fratrum Minorum Ordinem Viris sanctitate, pietate, religione,
+sacrarum, eisque ancillantium bonarum literarum scientia, ac propriae
+alienaeque salutis studio maxime praeditis fulgentem,
+singularibusque in Divinam Psalmodiam, et in hanc Sanctam Sedem
+meritis conspicuum, peculiari Apostolicae dilectionis affectu
+complectimur: proinde eidem modo in id studium incumbenti, ut Libri
+omnes Divini Officii ad usum Professorum ipsius Ordinis, aliorumque
+quam emendatissimi, et ad recentiorum Apostolicae Sedis dispositionum
+normam exacti, legibusque nonnullis et concessionibus ornati in lucem
+prodeant, libenter prospicimus, atque opportunae provisionis remedium
+exhibemus, prout in Domino salubriter
+
+<!-- [scan p.17, printed folio VI] -->
+
+expedire conspicimus. Cum Nos alias precibus dilecti Filii Paschalis
+a Varisio totius Ordinis Minorum sancti Francisci Ministri Generalis
+Nobis humiliter porrectis annuentes, ut editio Breviarii, Diurni,
+Missalis, et Martyrologii Romano-Seraphici, denuo facienda juxta
+kalendarium dicti Ordinis Anno 1784 correctum, et a Congregatione
+Venerabilium Fratrum Nostrorum S. R. E. Cardinalium Sacris Ritibus
+praepositorum approbatum, cumulate perfecta foret; dilectos Filios
+Nostros Antonium Eugenium Vicecomitem, Joannem Archintum, et
+Gregorium Salviati S. R. E. Cardinales in revisores dictorum Operum
+cum omnibus facultatibus necessariis et opportunis, ad hoc ut ipsi,
+et eorum singuli, si quae in dictis Operibus moderanda, immutanda,
+et corrigenda, seu etiam expungenda reperissent, juxta datam ipsis a
+Domino prudentiam moderarentur, immutarent, corrigerent, et
+expungerent, deputaverimus; et quum priusquam operi manus
+imponeretur, memoratus Gregorius Cardinalis Salviati aliis curis
+distentus correctioni et moderationi hujusmodi incumbere haud
+posset, in ejus locum dilectum itidem Filium Nostrum Joannem
+Carolum S. R. E. Cardinalem Boschi nuncupat. suffecerimus; semel ac
+iterum, die nempe septima Septembris Anni 1784, et duodecima Maji
+currentis Anni, memorati Cardinales Boschi, Vicecomes, et Archinto
+simul convenerunt, collatisque consiliis, imprimi posse statuerunt
+cum Breviarium, Diurnum, et Missale, tum Martyrologium, quod
+Romano-Seraphicum appellatur, his tamen expunctis, moderatis,
+immutatis, atque correctis, quae longo maturoque labore ac
+diligentia, praemisso examine, immutanda, moderanda, corrigenda, aut
+etiam expungenda tunc censuerunt. Post haec cum dictus Paschalis
+novum supplicem libellum Nobis porrexerit pro obtinendis Literis
+Apostolicis in simili forma Brevis, quibus non solum superius relata
+confirmarentur, sed etiam eae constituerentur peculiares leges,
+facultatesque concederentur, quae magis forent opportunae pro usu et
+promulgatione cum Breviarii, Diurni, et Missalis, tum Martyrologii
+praefatorum; Nos, cum hasce preces eisdem Cardinalibus remiserimus,
+ac eumdem Ministrum Generalem specialibus favoribus et gratiis
+prosequi volentes, eumque a quibusvis excommunicationis, suspensionis
+et interdicti, aliisque Ecclesiasticis sententiis, censuris et
+poenis, a jure, vel ab homine quavis occasione, vel causa latis, si
+quibus quomodolibet innodatus existit, ad effectum praesentium
+dumtaxat consequendum harum serie absolventes, et absolutum fore
+censentes, supplicationibus ejus nomine Nobis super hoc humiliter
+porrectis inclinati, audita prius relatione dilecti Filii Julii
+Mariae della Somaglia Congregationis dictorum S. R. E. Cardinalium
+Sacris Ritibus praepositorum, necnon Congregationis dictorum trium
+Cardinalium, ut praefertur, deputatae Secretarii, de eorumdem
+Cardinalium Boschi, Vicecomitis, et Archinti consilio, cum
+Breviarium, Diurnum, et Missale, tum Martyrologium, in dictis
+Congregationibus die septima Septembris Anni 1784, et duodecima Maji
+currentis Anni 1785 habitis approbata, cum omnibus et singulis
+immutationibus, moderationibus, correctionibus quibuscumque, ac
+nonnullis in dicto kalendario Anni 1784 tunc decretis, auctoritate
+Apostolica tenore praesentium confirmamus et approbamus, illisque
+inviolabilis Apostolicae firmitatis robur adjicimus. Praeterea
+omnibus et singulis Superioribus, Fratribus, aliisque quibuscumque
+personis cujuscumque gradus et status, et quovis tempore dicto
+Ministro Generali pro tempore existenti quomodolibet subjectis, qui,
+et quae ad Horas Canonicas sive in choro, sive extra illum
+recitandas tenentur, et tenebuntur, in quibuscumque Provinciis,
+Custodiis, Conventibus, Monasteriis, et Locis tam citra, quam ultra
+montes, et maria, uni-
+
+<!-- continues [scan p.18] -->
