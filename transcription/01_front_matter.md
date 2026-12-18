@@ -2445,3 +2445,80 @@ Adventum; ne ulla ex his Dominicis vacet, quin saltem de ea fiat
 commem. Nam quae ali- [continues]
 
 <!-- Continues [scan p.55]. -->
+
+<!-- [scan p.55, printed folio XLIV] -->
+
+(continuing De Dominicis): ...quando supersunt post Epiph. ante
+Septuag. ponuntur post xxiii. a Pentecoste hoc ordine.
+
+4. Si Dominicae post Pentec. fuerint xxv., Dominica xxiv. post
+Pentecost. erit, quae est vi. post Epiph. Si fuerint xxvi.,
+Dominica xxiv. erit quae est v., et xxv. quae est vi. Si fuerint
+xxvii., Dominica xxiv. erit quae est iv., et xxv. quae est v., et
+xxvi. erit vi. Si fuerint xxviii., Dominica xxiv., erit iii., et
+xxv. erit iv., et xxvi erit v. et xxvii. erit vi., et ultimo loco
+semper ponitur, quae in ordine est xxiv. post Pentec., etiam si
+post Pent. aliquando non sint, nisi xxiii. Dominicae. Tunc enim
+xxiv. ponitur loco xxiii., et Offic. xxiii. ponitur in praeced.
+Sabbato, quod non sit impeditum Fest. ix. Lect., alioquin in alia
+praeced. die similiter non impedita, in qua fiat Offic. de Feria,
+cum commem. Festi Simpl. si occurrat, et in ea legantur iii. Lect.
+de Homilia Dominicae, omissis Lection. Scripturae illius Feriae, et
+in Laudibus dicatur Antiphona ad Benedictus, et Oratio de Dominica
+xxiii. Quod si tota Hebdom. impedita sit Festis ix. Lect. etiam
+translatis, vel aliqua Octava, tunc in Sabbato legatur ix. Lect. de
+Homil. Dominicae xxiii. et de ea fiat commem. in Laud. tantum, cum
+Antiphona, et Oratione propria.
+
+5. Cum vero interdum contingat, ut Dominica iii. vel iv. vel v. vel
+vi. post Epiph. supersit, nec possit poni etiam post xxiii. a
+Pentecost., tunc de ea fit Officium in Sabbato ante Dominic.
+Septuag. ut dictum est supra num. praeced.
+
+6. De Dominica ii. post Epiphan. quando Septuag. venerit immediate
+post Octav. Epiph. quomodo agendum sit Offic. habetur in propria
+Rubr. ante Dominicam i. post Epiph.
+
+7. Cum autem in proprio de Tempore dicitur aliqua Dominica esse
+prima mensis, in qua primo ponitur initium libri de Scriptura cum
+sua historia, idest, cum qu., animadvertendum est, eam dici primam
+Dominicam mensis, quae venit in Kalend. illius mensis, vel est
+proximior Kalendis, hoc modo: Si Kalendae venerint in ii. et iii.
+et iv. Feria, Dominica prima mensis erit quae praecedit Kalend.,
+licet veniat in praec. mense: si autem Kalendae venerint in v. et
+vi. Feria et Sabbato: prima Dominica erit quae sequitur post ipsas
+Kalendas. Dominica autem prima Advent. non sumitur ea, quae est
+proximior Kalendis Decembris, sed Festo S. Andreae, vel quae venerit
+in ipso Festo.
+
+8. Offic. Dominicae fit semid., et incipit a i. Vesp. in Sabbato:
+et habet totum Officium integrum usque ad Complet. Dominicae
+inclusive, nisi cum aliquo concurrat, ut dicitur in Rubrica de
+Concurrentia Officii.
+
+9. Ad Matut. dicuntur tres Noct. cum Psalmis, ut in Psalt.; et
+leguntur ix. Lect. ut in Proprio de Tempore.
+
+10. Quomodo autem sit ordinandum ejus Offic., insuper et de
+Lectionibus, Responsoriis, et aliis, et quomodo initia librorum
+Scripturae cum sua historia sint ponenda, habentur de singulis
+inferius propriae Rubricae.
+
+## V. De Feriis.
+
+Officium Feriale, hoc est, Simplex de Tempore occurrenti, prout in
+Psalt. et Proprio de Tempore habetur, fit semper in Feriis Advent.,
+Quadr., Quatuor Tempor., Vig., et in Fer. ii. Rogat., quando infra
+Hebdom. non occurrit Festum Dupl., et Semid. vel de Oct., quia tunc
+de hujusmodi Fer. fit comm. ut dicetur in Rubr. de Commem. Si vero
+in eis occurrat Festum Simplex, de eo fit tantum comm. Item per
+annum fit Offic. de Fer. illis diebus, quibus infra Hebdom. in
+Kalend. non ponitur aliquod Festum Dupl., Semidupl., vel Simplex, et
+non occurrit aliqua Octav., vel Offic. Sanctae Mariae in Sabbato,
+vel aliquod Festum solemne, aut consuetum in aliqua Ecclesia
+celebrari, quamvis in Kalend. hujus Breviarii non sit descriptum.
+Officium ex Apostolica Sede concessum per hebdomadam, vel mensem,
+habet locum in Feriis extra Advent., Quadrag., Quatuor Temp.,
+[continues]
+
+<!-- Continues [scan p.56]. -->
