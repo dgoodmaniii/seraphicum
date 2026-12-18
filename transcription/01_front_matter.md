@@ -2671,3 +2671,81 @@ Noctur. infra Octav., repetantur Lectiones positae in Communi
 Sanctorum si de Sanctis fiat Octav. alioquin Lectiones diei Festi.
 
 <!-- Continues [scan p.58]. -->
+
+<!-- [scan p.58, printed folio XLVII] -->
+
+5. Infra Oct. Offic. fit semidupl., in die Oct., Dupl. in Vesp.
+infra Oct. omnia dicuntur sicut in ii. Vesp. Festi; et in i. Vesp.
+diei Oct. omnia sicut in i. Vesp. Festi, nisi aliter in propriis
+locis notetur.
+
+6. Infra Oct. non fiunt Suffragia consueta de Sanctis, nec dicuntur
+Preces ad Primam et Compl., etiamsi fiat Offic. de Dominica, vel
+Fest. Semidupl. In aliis, quomodo sit ordinandum Offic. de Oct.,
+habentur inferius propriae Rubricae.
+
+## VIII. De Officio Sanctae Mariae in Sabbato.
+
+In omnibus Sabbatis per annum extra Advent. et Quadrag., ac nisi
+Quatuor Tempor. aut Vigil. occurr., vel nisi fieri debeat de Feria
+propter Offic. alicujus Dominicae aliquando infra Hebdom.
+ponendum, ut in Rubr. de Dominicis dictum est; et nisi fiat Offic.
+ix. Lect., vel de Oct. Paschae et Pentec., semper fit Offic. de S.
+Maria, eo modo quo fit de Festo simplici, quemadmodum circa finem
+Breviarii disponitur. De Festo autem Simplici in Sabbato occurr.
+fit tantum commem.
+
+2. Cum vero supradictis diebus fieri non potest Offic. de S. Maria,
+nulla etiam fit commem. de ea propter Sabbatum, sed tantum in
+Semidupl. (quando ejus Offic. parvum non dicitur) fit consueta ejus
+commem. per annum cum aliis Suffragiis positis in Psalterio post
+Vesper. Sabbati.
+
+3. Ejus Offic. in Sabbato incipit Feria vi. ad modum Festi
+Simplicis, a Capit., et terminatur ad Nonam Sabbati. Si autem Feria
+vi. occurr. Offic. ix. Lect., in Vesper. fit tantum commem. de S.
+Maria cum Antiphona, Versu, et Oratione, quae habentur in Offic.
+ejus in Sabbato, nisi illud Offic. ix. Lect. sit de eadem B. M.,
+quia tunc nulla alia comm. de ea facienda est.
+
+4. Ad Matut. post Invit. et Hymn. de S. Maria, dicitur unum Noct.
+cum duodecim Psalm. Ferialibus, ut in Psalt. Versus de S. Maria;
+Prima et secunda Lect. ex Script. de Tempore occurr., iii. Lect., et
+alia omnia tam in Matutino quam in Laudibus et Horis, ut in Offic.
+S. Mariae in Sabbato assignantur.
+
+5. Dicuntur Preces Dominicales ad Primam et Completor.; et fiunt
+Suffragia consueta de Apostolis et Pace, et tempore Paschali sola
+commem. de Cruce, ut in secunda Feria post Octav. Paschae. Post
+Nonam nihil fit de ea, nisi consueta ejus commemor. cum aliis
+Suffragiis, quando dicenda sunt in Offic. de Dominica.
+
+## IX. De Commemorationibus.
+
+Commemorationes fiunt de Festis Simplicibus, quando in eorum
+diebus incidit Festum ix. Lect. etiam translatum, vel Dominica, vel
+Oct., vel Sabbatum, et quando fieri debet de Feria, ut ponatur
+Officium alicujus Dominicae, quae eo anno supersit.
+
+2. De Feriis Adventu, Quadragesimae, Quatuor Tempor., Vigil. et
+ii. Rogat., fit commemor. quando Festum ix. Lect. in illis Feriis
+occurrit. Si Simplex Festum in eisdem Feriis occurrat, Offic. fit
+de Feria et comm. de Festo Simplici.
+
+3. Praeterea fit commem. de Dominicis a Pentec. usque ad Adv., et
+ab Epiph. usque ad Septuages., et a Dominica in Albis usque ad
+Pent. exclusive, quando Festo Duplici impediuntur. De aliis
+Dominicis nulla fit comm., occurr. Festo Duplici, quia Fest. in
+illis occurrens transfertur: nisi illud Fest. fuerit principalis
+Patroni, vel Tituli, aut Dedicat. ipsius Ecclesiae, non autem
+alicujus Cappellae, vel Alt. ejusdem Ecclesiae; et tunc de
+hujusmodi principali Festo fit tantum in eo loco, vel Ecclesia,
+cujus est Patronus, vel Titul. aut Dedic., cum comm. Dominicae,
+excepta Dominica i. Adv., Dominica i. Quadr. Dominica Passionis,
+Dominica Palmarum, Dominica Paschae, Dominica in Albis, ac Dominica
+Pentec., et SS. Trinit.: in quibus hujusmodi occurrens Festum
+transfertur in sequentem diem similiter non impeditam: dummodo non
+fuerit infra majorem Hebdom., et per Oct. Paschae et Pentecost.:
+quibus diebus non fit de aliquo Festo Dupl. occurr.
+
+<!-- Continues [scan p.59]. -->
