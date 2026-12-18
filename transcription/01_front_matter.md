@@ -1990,3 +1990,34 @@ Continues [scan p.43]. -->
 | xxvii | f | Prid. | 30 | Commemoratio S. Pauli Apostoli duplex minus cum commem. S. Petri Apost. et oct. S. Joannis | 872 |
 
 <!-- Continues [scan p.44] with Julius. -->
+
+<!-- [scan p.44, printed folio XXXIII] -->
+
+## JULIUS
+
+Dominica I. Julii: Festum Pretiosissimi Sanguinis D. N. J. C.
+duplex 2. Classis cum comm. Dominicae. 876.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxvi | g | Kal. | 1 | Octava S. Joannis Baptistae dupl. minus cum comm. oct. SS. Apost. | 881 |
+| 25. xxv | A | vi | 2 | Visitatio B. M. V. duplex 2 Class. cum comm. SS. Processi, et Martiniani Martyrum in Laud. tant. | 882 |
+| xxiv | b | v | 3 | De octava SS. Apostolorum semidupl. (Romae et in tota Romana Provincia S. Gulielmi Abb. duplex minus [25. Jun.] cum comm. octav.) | 886 |
+| xxiii | c | iv | 4 | Anniversarium Dedicat. Eccles. consecratar. Trium Ord. S. P. N. Francisci duplex 1. Classis cum octav. | 886 |
+| xxii | d | iii | 5 | B. Archangeli a Calataphimo Conf. I. Ord. duplex minus cum comm. octav. Dedic. et SS. Apostolorum | 886 |
+| xxi | e | Prid. | 6 | Octava SS. Apost. Petri et Pauli duplex minus cum comm. oct. Dedicat. | 887 |
+| xx | f | Non. | 7 | B. Laurentii a Brundusio Confessoris Ord. Min. Capucc. duplex minus cum comm. octav. Dedicat. | 889 |
+| xix | g | viii | 8 | S. Elisabeth Reginae Portug. Vid. duplex majus cum comm. oct. | 890 |
+| xviii | A | vii | 9 | BB. Nicolai, et Soc. Martyrum Gorcomiensium I. Ord. duplex majus cum comm. oct. (Romae: Festum B. M. V. in memoriam prodigii motionis oculorum in aliquibus ejusd. B. M. V. Imaginibus duplex majus cum comm. oct.) | 893 |
+| xvii | b | vi | 10 | SS. Septem Fratrum Martyrum, ac SS. Rufinae et Secundae Virginum et Martyrum semiduplex cum comm. octav. | 894 |
+| xvi | c | v | 11 | Oct. Dedicationis duplex minus cum comm. S. Pii Papae et Mart. | 896 |
+| xv | d | iv | 12 | S. Joannis Gualberti Abb. duplex minus cum comm. SS. Naboris et Felicis Mart. | 896 |
+| xiv | e | iii | 13 | S. Anacleti Papae et Martyris semidupl. | 898 |
+| xiii | f | Prid. | 14 | S. Bonaventurae Episcopi, Confessoris et Ecclesiae Doctoris I. Ordinis duplex 2. Class. cum octav. | 898 |
+| xii | g | Idib. | 15 | B. Angelinae de Marsciano Vid. III. Ordinis dupl. minus cum comm. oct. | 903 |
+| xi | A | xvii | 16 | B. M. V. de Monte Carmelo duplex majus cum comm. oct. | 904 |
+|  | b | xvi | 17 | S. Alexii Confessoris semidupl. (Romae, et in toto ejus distr. duplex minus cum comm. oct.) | 905 (in fine Brev. 134) |
+| x | c | xv | 18 | B. Simonis de Lypnica Confessoris I. Ordinis duplex minus cum com. octav. ac SS. Symphorosae, et Filiorum ejus Martyr. | 906 |
+
+<!-- A stray "c" at the foot of the page is again a printer's
+catchword, not body text. Continues [scan p.45]. -->
