@@ -1074,3 +1074,82 @@ as body text. The Dominical-letter table ("Tabella altera...") is
 again rendered as three code-block lines matching the original's
 11+9+8 cell rows; the simple "g f e d c b A / 1 2 3 4 5 6 7"
 correspondence table has no stacked cells. Continues [scan p.29]. -->
+
+<!-- [scan p.29, printed folio XVIII] -->
+
+diei 4 Octobris; sequitur, sanctissimum Patriarcham ad Superos
+evolasse die Sabbati in sero, ut ait idem Doctor Seraphicus, hoc
+est, die Dominico ineunte.»
+
+«Quod si sit propositus annus 1788; hoc diviso per 4, nihil
+superest; id quod indigitat, illum fore bissextum. Quotiens autem
+divisionis est numerus 447; cui adde 1788; et ex summa 2235
+subtrahe 6. Numerum vero 2229, qui ex hac subtractione relinquitur,
+divide per 7. Hujus divisionis residuum 3 indicabit in superiori
+tabella literam illius anni Dominicalem e. Sed quia annus idem
+1788 erit bissextus, ut dictum est; sumenda est etiam praecedens
+litera f, quae monstrabit eo anno Dominicam a Januario ad 25
+Februarii; littera autem e, a die 26 Februarii usque ad anni
+exitum.»
+
+### De Indictione.
+
+Indictio est revolutio 15 annorum ab 1 usque ad 15, qua
+revolutione peracta, iterum reditur ad unitatem: initiumque sumit
+quilibet annus hujus Cycli a Januario in Bullis Pontificiis. Et
+quoniam Indictionis frequens usus est in Diplomatibus et Scripturis
+publicis; facile annum Indictionis currentem, quolibet anno
+proposito, inveniemus ex sequenti tabella, cujus usus perpetuus
+est, initium tamen sumit ab anno correctionis 1582.
+
+### Tabella Indictionis ab anno correctionis 1582.
+
+```
+10. 11. 12. 13. 14. 15. 1. 2. 3. 4. 5. 6. 7. 8. 9.
+```
+
+Nam si anno 1582 tribuas primum numerum, qui est 10, et sequenti
+anno 1583, secundum numerum, qui est 11, et sic deinceps usque ad
+annum propositum, redeundo ad principium tabellae, quotiescumque
+eam percurreris; cadet annus propositus in Indictionem, quae
+quaeritur.
+
+### «Modus alter inveniendi indictionem cujuscumque anni Domini.»
+
+«Anno proposito addantur 3; et summa dividatur per 15. Numerus
+enim ex divisione relictus (quotiente omisso) ostendet Indictionem
+quaesitam. Quod si ex divisione nihil supersit; Indictio erit 15.»
+
+«Exemplum. Anno 1112 adde 3. Summam 1115 divide per 15. Numerus
+5, qui ex hac divisione relinquitur, erit Indictio anni 1112. Item
+si anno 1797 addas 3, et numerum inde conflatum, nempe 1800, dividas
+per 15; nihil supererit. Indictio ergo anni 1797, est 15.»
+
+### De Festis Mobilibus.
+
+Quoniam ex decreto sacri Concilii Nicaeni Pascha, ex quo reliqua
+Festa mobilia pendent, celebrari debet die Dominico, qui proxime
+succedit xiv. Lunae primi mensis (is vero apud Hebraeos vocatur
+primus mensis, cujus xiv. Luna vel cadit in diem verni Aequinoctii,
+quod die 21 mensis Martii contingit, vel propius ipsum sequitur);
+efficitur, ut si Epacta cujusvis anni inveniatur, et ab ea in
+Kalendario notata inter diem octavum Martii inclusive, et quintum
+Aprilis inclusive (hujus enim Epactae xiv. Luna cadit vel in diem
+Aequinoctii verni, id est, in diem 21 Martii, vel eum propius
+sequitur) numerentur inclusive deorsum versus dies quatuordecim,
+proximus dies Dominicus diem hunc xiv. sequens (ne cum Judaeis
+conveniamus, si forte dies xiv. Lunae caderet in diem Dominicum)
+sit dies Paschae.
+
+«Exemplum. Anno 1798. Epacta est xii, et litera Dominicalis g. Et
+quoniam invenimus, Epactam xii. inter diem 8 Martii, et 5 Aprilis
+inclusive, positam esse (seu positam censeri debere, ut supra
+dictum est) e regione 19 diei Martii; si ab hac inclusive die
+deorsum numerentur 14 dies, inveniemus xiv. Lunam die 1 Aprilis,
+
+<!-- This page confirms that the "b" at the foot of p.28's right
+column was indeed an unrelated printer's mark, not missing text:
+the sentence "Quae cum in Kalendario adscripta sit" (end of p.28)
+continues grammatically here as "... sit diei 4 Octobris" (the
+example being the Dominical letter and date of St. Francis's death
+in 1226, per the earlier example on p.28). Continues [scan p.30]. -->
