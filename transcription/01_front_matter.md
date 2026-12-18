@@ -3888,3 +3888,78 @@ occurrentibus, in Festo Corporis Christi, et per Oct. et in omni
 Offic. B. M. tam no- [continues]
 
 <!-- Continues [scan p.74]. -->
+
+<!-- [scan p.74, printed folio LXIII] -->
+
+(continuing De Responsoriis brevibus Horarum): ...vem, quam trium
+Lect. etiamsi infra ejusdem Oct. fiat de Festo, vel de Dominica,
+dicitur *Qui natus es de Maria Virg.* In Epiph. et per Oct. et in
+Festo Transfigurationis dicitur, *Qui apparuisti homine.* A
+Dominica in Albis inclusive, usque ad Ascensionem exclusive, tam in
+Offic. de Temp. quam de Sanctis, excepto Offic. B. Mariae, semper
+dicitur, *Qui surrexisti a mortuis.* In Ascensione usque ad Pentec.
+exclusive, dicitur *Qui scandis super sidera.* In Pentecoste, et
+reliquo anni tempore tam in Offic. de Tempore, quam de Sanctis,
+dicitur *Qui sedes ad dexteram Patris,* ut in Psalterio.
+
+4. Responsoria brevia aliarum Horarum, quae ponuntur in prima
+Dominica de Adventu, dicuntur per totum Adv. quando fit Offic. de
+Tempore. Similiter quae ponuntur in i. Dominica Quadrag. dicuntur
+usque ad Dominicam Passionis exclusive. Et quae ponuntur in
+Dominica Passionis, dicuntur usque ad Fer. v. in Coena Domini
+exclusive. Item quae ponuntur in Dominica in Albis, dicuntur usque
+ad Ascens. exclusive. Quae vero ponuntur in aliquo Festo habente
+Oct. dicuntur per totam Oct. quando fit de Oct. in Offic. autem B.
+M. tam novem, quam trium Lectionum, excepto Festo Assumptionis
+ejusdem, dicuntur semper Responsoria brevia de Communi Virginum.
+
+5. Tempore Paschali a Dominica in Octav. Pasch. usque ad Sabbatum
+post Pentec. inclusive, in fine Respons. brevis ante primum Versum
+dicuntur duo *Alleluja,* quae etiam post dictum primum Versum
+repetuntur pro parte Respons. et in fine secundi Versus unum tantum
+additur, tam in Offic. de Temp. quam de Sanctis, ut dicitur in Rubr.
+quae est in Sabb. in Albis. Extra tempus Pasch. quamvis in
+aliquibus Festis ad Tertiam, Sextam, et Nonam Responsoriis brevibus
+addantur *Alleluja,* non ideo adduntur ad Primam, et Completor.
+
+## XXIX. De Capitulis.
+
+Capitula semper dicuntur (praeterquam a Feria quinta in Coena
+Domini, usque ad Vesp. Sabbati in Albis exclusive, et praeterquam
+in Offic. Defunct.) ad Vesperas, Laudes, et alias Horas, dictis
+Psalmis et Antiphonis; ad Completorium vero dicto etiam Hymno.
+
+2. Capitula Dominicalia posita in Psalter. in primis, et secundis
+Vesperis, in Laudibus, et Horis dicuntur a tertia Dominica post
+Pentec. usque ad Adv. et a secunda post Epiph. usque ad Septuag.
+Capitula autem ferialia dicuntur post Octavam Pentecost. usque ad
+Advent. et ab Oct. Epiph. usque ad Dominicam primam Quadrag. Aliis
+temporibus dicuntur ut in Proprio de Tempore: si fit de Sanctis, ut
+in Proprio de Sanctis, cum propria adsunt, alioquin de Communi
+Sanctorum. Capitulum Primae, et Completorii, (quando Capitula
+dicuntur) numquam mutatur, ut in Psalterio.
+
+3. In Dominicis ab Adventu usque ad Oct. Epiphaniae, et a
+Septuages. usque ad tertiam post Pentecosten, et in Feriis temporis
+Paschalis, et in omnibus Festis regulariter Capitulum positum in
+primis Vesperis, dicitur in Laudibus, ad Tertiam, et in ii. Vesperis
+quibusdam exceptis, quae suis locis assignantur.
+
+4. In Feriis tempore Paschali ad Primam dicitur Capitulum, *Regi
+saeculorum,* sicut in Dominicis, et in Festis. Post Capitulum semper
+respondetur, *Deo gratias.*
+
+## XXX. De Oratione
+
+Oratio in Vesperis et Laudibus dicitur post Antiphonas ad
+Magnificat, et Benedictus immediate, nisi quando dicendae sunt
+preces, quae dicuntur post Antiphonam, et in fine illarum Oratio.
+Ad Primam, et alias Horas Oratio dicitur post Responsorium breve,
+nisi dicendae sunt Preces: tunc enim Oratio dicitur post Preces. Ad
+Completorium Oratio dicitur post Antiph., *Salva nos,* nisi dicendae
+sint Preces, et tunc dicitur post illas.
+
+2. Ad Primam, et Completor. numquam mutantur Orationes, quae
+[continues]
+
+<!-- Continues [scan p.75]. -->
