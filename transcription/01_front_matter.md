@@ -3588,3 +3588,83 @@ quando fit Officium de Feria extra tempus Pasch.
 dicuntur suo loco, ut in Psalterio.
 
 <!-- Continues [scan p.70]. -->
+
+<!-- [scan p.70, printed folio LIX] -->
+
+## XXIV. De Versibus.
+
+Versus semper dicuntur ad Matutinum post ultimum Psalmum, et
+Antiphonam Nocturnorum, sive in Officio dicantur tres Noct. sive
+unus. Ad Laudes, et Vesperas Versus dicitur post Hymnum: ad Horas
+dicitur in Responsorio brevi post repetitionem partis Responsorii,
+dicto *Gloria Patri.*
+
+2. In Pascha Resurrectionis, et per Oct. usque ad Vesperas
+Sabbati in Albis exclusive, in Noctur. tantum dicitur Versus; in
+aliis Horis non dicitur, ut ibidem.
+
+3. Quando fit aliqua commem. semper post Antiphonam ejus, de quo
+fit commem., dicitur Versus, qui in ejus Officio ponitur post
+Hymnum Vesperarum et Laudum, nisi aliter notetur.
+
+4. Versibus praedictis tempore Paschali semper additur, *Alleluja,*
+non autem Versibus Precum, nec in *Pretiosa,* ad Primam, neque in
+Versibus Responsoriorum Matutini.
+
+5. In Officio Festi trium Lectionum post omnes Psalm. feriales cum
+Antiph. dicitur V. de Communi Sanctorum, hoc ordine: fer. ii. et v.
+V. primi Nocturni, fer. iii. et vi. V. secundi Nocturni. fer. iv. et
+Sabb. V. tertii Nocturni.
+
+6. Versus positi in Psalt. ad Laud. et Vesp. semper dicuntur,
+quando alii proprii non assignantur in Proprio de tempore.
+
+## XXV. De Absolutionibus, et Benedictionibus ante Lectiones.
+
+Absolutiones, et Benedictiones dicuntur per ordinem in Offic. ix.
+Lect. ante Lect., ut ponuntur, infr. in principio Brev. ante Psalt.
+scilicet post V. dicto, *Pater noster, Et ne nos,* dicitur,
+Absolutio, et Benedictiones, ut ibi praeterquam in Matutinis
+tenebrarum majoris Hebdom. et in Offic. Defunct. in quibus Absolutio
+et Benedictiones non dicuntur.
+
+2. Si fiat de Offic. trium Lectionum, et fiat de Fer. in qua
+singulae tres Lect. sunt de Scriptura, Absolutio et Benedictiones
+sumuntur ex praedicto loco, et distribuuntur per dies hebdomadae,
+eo ordine qui ibidem adnotatur.
+
+3. Si autem singulae tres Lectiones sint de Homil. super Evang.
+Absolutio dicitur secundum Ferias, ut supra: Benedictiones vero
+semper dicuntur, ut in tertio Noctur. scilicet, prima Benedictio
+erit, *Evangelica lectio:* Secunda, *Divinum auxilium:* Tertia, *Ad
+societatem.* Si fit de Sancto trium Lectionum, Absolutio dicitur
+secundum Ferias, ut supra: Benedictiones vero semper dicunt. ut in
+tertio Nocturno, hoc modo, Prima, *Ille nos benedicat:* secunda,
+*Cujus,* vel *Quorum,* vel *Quarum festum colimus:* tertia, *Ad
+societatem.*
+
+4. Quando fit Officium sanctae Mariae in Sabbato, Absolutio et
+Benedictiones dicuntur, ut habentur in ejus Officio parvo circa
+finem Breviarii.
+
+## XXVI. De Lectionibus.
+
+Lectiones leguntur ad Matut. dictis Psalm. Nocturnorum cum
+Antiphonis, Versibus, Absolutionibus quoque, et Benedictionibus, ut
+supra. In Duplicibus et Semidupl. dicuntur novem Lect. idest, in
+quolibet Noct. tres: in Feriis et Festis Simplicibus leguntur tantum
+tres Lect.
+
+2. In Offic. ix. Lect. dicuntur hoc modo. In i. Noct. semper
+leguntur tres Lect. de Script. quae quando suis locis propriae, aut
+de Communi Sanctorum non assignantur, semper leguntur ut in Offic.
+de Temp. quae sua quaque die occurrunt legenda. In secundo Noct. si
+fit de Sancto, tres Lect. leguntur de vita Sancti, vel de aliquo
+Sermone, aut Tractatu, qui ei convenit, quae si non adsint propriae,
+leguntur, ex Communi Sanctorum; ex quo etiam Communi completur
+numerus trium Lect. quando Offic. fit ix. Lect. de aliquo Sancto,
+qui habet tantum unam, vel duas Lect. proprias. Si fit de Dominica,
+vel de alio Offic. novem Lect. per annum, etiam de Oct. leguntur
+tres Lect. de Sermone, aut Tractatu, [continues]
+
+<!-- Continues [scan p.71]. -->
