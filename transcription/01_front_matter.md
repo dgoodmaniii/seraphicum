@@ -2021,3 +2021,42 @@ duplex 2. Classis cum comm. Dominicae. 876.
 
 <!-- A stray "c" at the foot of the page is again a printer's
 catchword, not body text. Continues [scan p.45]. -->
+
+<!-- [scan p.45, printed folio XXXIV] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| viii | d | xiv | 19 | B. Joannis de Dukla Confessoris I. Ord. duplex minus cum comm. oct. | 907 |
+| vii | e | xiii | 20 | S. Hieronymi Aemiliani Confessoris duplex minus cum comm. octavae, et S. Margaritae Virginis et Martyris | 909 |
+| vi | f | xii | 21 | Octava S. Bonaventurae duplex minus cum com. S. Praxedis Virg. | 911 |
+| v | g | xi | 22 | S. Mariae Magdalenae Poenitent. dupl. min. | 912 |
+| iv | A | x | 23 | S. Apollinaris Episcopi et Martyris dupl. minus cum comm. S. Liborii Episc. et Confessoris | 915 |
+| iii | b | ix | 24 | S. Francisci Solani Confessoris I. Ordinis duplex 2. Class. cum comm. Vigiliae, et S. Christinae Virg. et Mart. in Laud. tantum | 917 |
+| ii | c | viii | 25 | S. Jacobi Maj. Apost. dupl. 2. Classis cum comm. S. Christophori Mart. in Laud. tantum | 919 |
+| i | d | vii | 26 | S. Annae Matris B. M. V. duplex majus | 920 |
+|  | e | vi | 27 | B. Cunegundis Virginis II. Ordinis dupl. min. cum comm. S. Pantaleonis Martyris | 921 |
+| xxix | f | v | 28 | SS. Nazarii, Celsi, Victoris I. Papae et Mart. ac S. Innocentii I. Papae et Confessoris semiduplex | 922 |
+| xxviii | g | iv | 29 | S. Marthae Virginis semidupl. cum commem. SS. Felicis II. Papae, Simplicii, Faustini et Beatricis Martyrum | 923 |
+| xxvii | A | iii | 30 | S. Camilli de Lellis Conf. dupl. minus cum comm. SS. Abdon et Sennen. Mart. | 924 |
+| 25. xxvi | b | Prid. | 31 | S. Ignatii Confessoris dupl. min. | 927 |
+
+## AUGUSTUS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxv. xxiv | c | Kal. | 1 | S. Petri ad Vincula dupl. maj. cum comm. S. Pauli, et SS. Machabeorum Mart. | 928 |
+| xxiii | d | iv | 2 | Dedicatio S. Mariae Angelorum dupl. majus cum comm. S. Stephani Papae et Martyris | 932 |
+| xxii | e | iii | 3 | Inventio Corpor. S. Stephani Prot. semid. | 935 |
+| xxi | f | Prid. | 4 | S. P. N. Dominici Conf. Fundatoris Ord. Praed. duplex 1. Classis cum octav. | 938 |
+| xx | g | Non. | 5 | Dedic. S. Mariae ad Nives duplex majus cum comm. oct. S. P. N. Dominici | 942 |
+| xix | A | viii | 6 | Transfiguratio D. N. J. C. dupl. maj. cum comm. oct., ac SS. Xysti II. Papae, Felicissimi, et Agapiti Mart. (Romae, et in tota Rom. Prov. Transfiguratio D. N. J. C. dupl. 1. Class.) | 943 |
+| xviii | b | vii | 7 | S. Cajetani Conf. duplex minus cum comm. oct. ac S. Donati Ep. et Mart. | 947 |
+| xvii | c | vi | 8 | SS. Cyriaci, Largi et Smaragdi Mart. semid. cum comm. Oct. | 949 |
+| xvi | d | v | 9 | S. Vincentii a Paulo Conf. dupl. minus cum comm. oct., et Vigil., ac S. Romani Mart. | 950 |
+| xv | e | iv | 10 | S. Laurentii Mart. dupl. 2. Class. cum oct. | 951 |
+| xiv | f | iii | 11 | Octava S. P. N. Dominici duplex minus cum [continues] |  |
+
+<!-- Day 9's Roman date ("v") is not legible in the scan (the cell
+appears blank between "Non." on day 5 and "iv" on day 10); supplied
+here from the unbroken viii-vii-vi-[v]-iv-iii sequence visible on
+the surrounding rows. Continues [scan p.46]. -->
