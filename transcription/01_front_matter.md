@@ -2291,3 +2291,80 @@ the original with a small decorative printer's ornament (a stemmed,
 shell-like device) centered below the table, reproduced here only
 as this note rather than as an image. Continues [scan p.53] with
 the next section of the front matter. -->
+
+<!-- [scan p.53, printed folio XLII] -->
+
+# RUBRICAE GENERALES BREVIARII ROMANI
+
+Officium quotidie fit aut Duplex, aut Semiduplex, aut Simplex.
+
+## I. De Officio Duplici
+
+Officium fit Duplex in diebus a Feria v. in Coena Domini usque ad
+Feriam iii. Paschae inclusive, in Dominica in Albis, in Ascensione
+Domini, in Dominica Pentecost. et duobus diebus seqq., in Festo SS.
+Trinitatis, Corporis Christi, et Dedicationis propriae Ecclesiae; in
+Festis, quibus in Kalendar. apponitur haec vox, Duplex; in die oct.
+Festi habentis oct., in Festo Patroni unius vel plurium alicujus
+loci, vel Titularis Ecclesiae; et in Festis SS. qui apud quasdam
+Ecclesias, Religiones, vel Congregationes consueverunt solemniter
+celebrari, cum Officiis propriis a Sede Apostolica approbatis, aut
+ex ejusdem Sedis auctoritate receptis, vel recipiendis (servata
+tamen forma hujus Brev.) alioquin de Communi, etiam si praedicta
+Festa in hoc Kalend. non sint descripta. Praeterea Officium fit
+Dupl. pro Def. in Commem. omnium Fidelium Def. et in die obitus, seu
+depositionis Def. ut in eodem Offic. dicitur, circa finem Brev. In
+die quoque tertio, septimo, trigesimo, et anniversario, erit Offic.
+dupl.
+
+2. Festum Duplex celebratur eo die quo cadit, nisi illud contingat
+transferri, ut dicetur in Rubrica de Translatione Festorum.
+
+3. Habet i. et ii. Vesp. integras, nisi cum alio simili concurrat,
+ut dicetur in Rubr. de Concurrentia Officii; et totum Officium fit
+de Dupl. incipiendo a i. Vesp. usque ad Completorium seq. diei
+inclusive, nisi aliter in propriis locis assignetur. Offic. autem
+Defunct. habet tantum i. Vesperas, Matutinum, et Laudes, ut circa
+finem Breviarii ponitur.
+
+4. In utrisq. Vesp., Matutino, et Laudibus tantum, non autem in
+aliis Horis duplicantur Antiph. id est, integrae dicuntur in
+principio et in fine Psalmorum.
+
+5. Ad Matutinum regulariter dicuntur tres Noct. cum ix. Psalm. et
+totidem Lect. hoc est, in unoquoque Nocturno tres Psalmi, et tres
+Lect. praeterquam in Paschate Resurrectionis, et Pentecostes; cum
+duobus sequentibus diebus, in quibus dicitur unum tantum Noctur. cum
+tribus Psalmis, et totidem Lectionibus, ut ibidem ponitur.
+
+6. Preces ad Primam, et Compl. et Suffragia de S. Maria, Apostolis,
+et Pace ad Vesp. et Laudes, non dicuntur in Offic. Duplici, ut etiam
+in propriis eorum Rubr. dicetur.
+
+7. Quomodo sit ordinandum Officium Duplex in Vesp. Matut. et
+ceteris Horis; similiter et de Antiphonis, Responsoriis, Versibus;
+Capitulis, et aliis in eo dicendis, habentur inferius de singulis
+propriae Rubricae.
+
+## II. De Officio Semiduplici
+
+Officium fit Semid. diebus Dominicis (excepta Dominica in Albis, in
+qua fit Dupl.) et diebus infra Oct.: item in Festis, quibus in
+Kalend. ponitur haec vox Semid.; et in Festis propriis quorumdam
+locorum, seu Congregationum, quae solemnius apud illas, quam
+Simplicia, consueverunt celebrari.
+
+2. De Festo Semid. fit eo die, quo cadit, nisi contingat transferri,
+ut dicetur in Rubrica de Translatione Festorum.
+
+3. Habet totum Offic. integrum, sicut duplex, sed non duplicantur
+Antiphonae.
+
+4. Ad Matut. dicuntur tres Noct. praeterquam infra Oct. Paschae, et
+Pentecost. in quibus dicitur unum Nocturnum cum tribus Psalmis, et
+[continues]
+
+<!-- This begins a new major front-matter section, the Rubricae
+Generales (general rubrics governing how the Office is said),
+headed in red ink; "BREVIARII ROMANI" beneath it is in a lighter
+red/orange. Continues [scan p.54]. -->
