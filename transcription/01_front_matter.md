@@ -2749,3 +2749,73 @@ fuerit infra majorem Hebdom., et per Oct. Paschae et Pentecost.:
 quibus diebus non fit de aliquo Festo Dupl. occurr.
 
 <!-- Continues [scan p.59]. -->
+
+<!-- [scan p.59, printed folio XLVIII] -->
+
+4. De Octav. etiam, quando Festo ix. Lect., vel Dominica
+impeditur, fit commem., nisi illud Festum ix. Lect. fuerit solemne
+principale alicujus loci, ut supra. Nam in i. Vesp. et Laudib.
+hujusmodi Festi nulla fit commem. Festi simplicis occurr., nec
+alicujus Vigiliae (excepta Vigilia Epiph.), nec alicujus diei infra
+Oct. nec alicujus praecedentis Festi ix. Lect.) nisi id Festum
+fuerit ex iis, quae infra in hac eadem Rubr. enumerantur) nec diei
+Oct. nec Dominicae, si Festum illud solemne celebretur Feria ii.:
+exceptis Dominicis Adv., et Dominicis a Septuages. usque ad Octav.
+Paschae inclusive; de quibus Dominicis, sicut etiam de Fer. Adv.
+Quadrag. Quatuor Tempor. et secunda Rogation. semper fit commem.
+quocumque Festo adveniente. Quod si hujusmodi Festum solemne
+venerit in quacumque Dominica, fit comm. de ea in utrisque Vesp. et
+Laudib. Et similiter, si occurrat in die Oct. alicujus Festi
+habentis Octav., de ea fiet comm. etiam in utrisque Vesp. et Laud.
+In ii. autem Vesper. Festi praedicti fit commem. de Duplici,
+Semiduplici, et Dominica sequent., et non de aliis.
+
+5. Idem servatur in quibusdam Festis majoribus per annum,
+scilicet in Nativ. Domini, (in cujus Officio nulla fit commem. de
+S. Anastasia, sed in secunda tantum Missa) in Epiphan., in Pascha
+Resurrectionis cum tribus proxime antecedentibus, et duobus
+sequentibus diebus, in Ascens. Domini, in Pentecost. cum duobus
+sequentibus diebus, in Festo SS. Corporis Christi, in Festis
+Nativit. S. Joannis Baptistae, SS. Apostolorum Petri et Pauli, et
+Assumptionis B. Mariae, in Festo omnium Sanctorum, et in Festo
+Dedicationis propriae Ecclesiae: in quibus Festis fiunt comm. eo
+modo tantum, quo dictum est supra de Festo solemni alicujus loci.
+
+6. In Festis autem secundi ordinis videlicet, Circumcisionis, SS.
+Trinitatis, Immacul. Conceptionis, Purificationis, Annuntiationis,
+et Nativit. B. Mariae, in Natalitiis XII. Apostolorum et
+Evangelistarum, in Festo S. Joseph, in Festo Invent. S. Crucis, et
+in Festo S. Laurentii, et Dedic. S. Michaelis Archangeli, in primis
+Vesp. fit comm. Festi Duplicis eo die celebrati, nisi aliter in
+propriis locis notetur: de Dominica vero, de die infra Oct., et de
+Festis Semiduplicibus non fit commemor. eo modo, quo nec in Festo
+solemni alicujus loci, ut dictum est supra. De Simplicibus, et
+Vigiliis in his Festis occurr. legitur ix. Lect., et fit commem. in
+Laud. tantum. In ii. autem Vesp. fit commem. de quocumque sequenti
+Festo, etiam Simplici, et de die infra Oct., si de ea fieri debeat
+Offic. die sequenti. De Octav. Nativit. Domini, Epiph., et
+Corporis Christi semper fit comm. in utrisque Vesp. et Laud.
+quandocumque contigerit infra illas de aliquo alio Festo Offic.
+celebrari, juxta Rubricam de Octavis, numerum 3.
+
+7. De Dominicis, et feriis Advent. et Quadr. comm. fit in utrisque
+Vesp. et Laud. De feriis Quatuor Temp., Vigiliar., et secunda
+Rogat., quando de illis comm. fieri debet, fit in Laud. tantum. De
+Festis autem Simplicibus (nisi in diebus supradictis occurrant)
+commem. fit in i. Vesp. et Laud. eo die, quo in Kalendario
+assignantur. De aliis vero Dominicis per annum, et Octavis comm.
+fit in utrisque Vesp. et Laud., nisi concurrant cum supra
+enumeratis Festis.
+
+8. Commemorationes fiunt hoc modo. Post Orationem diei, in i. Vesp.
+dicitur Ana (Antiphona), quae posita est ad Magnificat, et in Laud.,
+quae posita est ad Benedictus in Communi (si propriam non
+habuerit) conveniens ejus Offic., cujus fit comm. Post Antiphonam
+dicitur Versus, inde sumendus, unde sumpta est Antiphona, scilicet
+post Hymnum Vesperarum, et Laudum; deinde dicitur Oratio. Si
+Antiph. et Versus Festi, de quo fit commemor., sumenda essent ex
+eodem Communi, unde sumpta sunt in Offic. diei Festi, commemor.
+variantur, ita ut in Vesp. sumantur ex Laudib., et in Laud. ex
+primis [continues]
+
+<!-- Continues [scan p.60]. -->
