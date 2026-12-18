@@ -2601,3 +2601,73 @@ ut ibi, et Vigil. Nativitat. Domini, quae Noct. Feriae excepto, in
 Laudib. [continues]
 
 <!-- Continues [scan p.57]. -->
+
+<!-- [scan p.57, printed folio XLVI] -->
+
+(continuing De Vigiliis): ...et Horis habet reliquum Offic. Duplex.
+In Vigiliis vero Epiphan. et Ascensionis, quae non jejunantur, fit
+Offic. ut in propriis locis notatur.
+
+## VII. De Octavis.
+
+De Octava fit Officium, vel saltem commem., (quando aliquo Festo,
+vel Dominica impeditur) per octo dies continuos. Fit de Octav. in
+Paschate Resurrectionis, in Ascens. Domini, in Pentecost, in Festo
+Corporis Christi, in Festis, quibus in Kalendario apponitur Octava,
+item in Festo Dedicationis propriae Ecclesiae, et in Festo
+principalis Patroni, et Titularis loci, vel Ecclesiae, et in Festis
+aliorum Sanctorum, quae apud quasdam Ecclesias, Congregationes, et
+Religiones consueverunt solemniter cum Octav. celebrari: nisi illa
+Festa venerint in Quadrages.: quo tempore omittitur Offic.
+cujuscumque Octavae. Quod si aliquod Festum, quod celebrari solet
+cum Octav. paulo ante Quadrag. venerit, et jam per aliquot dies
+factum sit Offic. de ejus Octava, adveniente Quadrages., nihil
+amplius fit de ea, nec commemor. Et idem servetur de Octavis nondum
+absolutis, quando supervenit Festum Pentecostes, et dies 17.
+Decembris.
+
+2. In Pascha Resurrectionis, et Pentecostes Offic. Octavae
+terminatur in Sabbato sequenti ad Nonam.
+
+3. Infra Oct. fit de Festis Duplicibus, et Semidupl. occurrentibus,
+ac etiam translatis, ut dicetur infra de Translatione Festorum num.
+5. cum commemoratione Octavae: nisi illa Festa sint de
+solemnioribus enumeratis in sequenti Rubrica de Commemorationibus,
+in quibus nulla fit commemorat. de Octava, exceptis Oct. Nativit.,
+Epiphan., et Corporis Christi, de quibus fit semper commemor.,
+quocumque Festo in illis occurr. Infra Octav. autem Paschae, et
+Pentecost. non fit de Festo aliquo, etiam principali Patrono, vel
+Titulari Eccl. vel Dedic. ejusdem, sed transfertur post Octav.
+Infra Octav. Epiphan. fit tantum de Patrono, vel Titulari
+Ecclesiae, et de Dedicat. ejusdem (non tamen in die Oct.) cum comm.
+Oct. Infra Oct. Corporis Christi fit tantum de Duplicibus, non
+tamen de translatis, nisi essent i. vel ii. classis cum commemor.
+Octav. De Semiduplicibus vero infra eam non fit, sed transferuntur
+post Octav., ut dicetur in Rubrica de translatione Festorum. De
+Simplicibus infra quascumque Oct. occurrentibus fit tantum commem.,
+praeterquam in duobus diebus post Pascha, et Pentecosten, ut
+dicetur in sequenti Rubr. de Commemor. De Dominicis infra Oct.
+occurr. fit Offic., ut dictum est supra in Rubr. de Dominicis. Si
+duae Oct. simul occurrant, (ut Octav. S. Joannis Baptistae et
+Octav. Corporis Christi, vel Octav. Patroni, vel Titul. Ecclesiae
+cum alia Octav.), quando non erunt celebranda Fest. ix. Lect., vel
+dies Dominicus, fiet officium de digniori, cum commemor. alterius.
+De die autem Octav. cujuscumque Festi fit totum Offic. duplex, cum
+commemor. diei infra aliam Octavam. De Festis occurrentibus in die
+Oct. servetur, quod dicitur in Rubrica de Translatione Festorum.
+
+4. Officium de Oct. fit cum tribus Nocturnis: ix. scilicet Psalm.,
+et ix. Lectionibus, (exceptis Oct. Paschae et Pentec., in quibus fit
+cum uno Nocturn. ut suis locis ponitur) et omnia dicuntur sicut in
+die Festi, praeter Lection.: quarum primae tres semper sunt de
+Scriptura occurr. in offic. de Tempore, praeterquam infra Octav.
+Assumpt. B. M., in qua singulis diebus positae sunt Lectiones
+propriae de Canticis Canticorum: aliae Lect. ii. et iii. Nocturn.
+dicuntur quae infra Oct. positae sunt. Infra Oct. vero Patroni vel
+Titularis Ecclesiae, aut alterius Festi, quod in aliquibus
+Ecclesiis consuevit cum Octav. celebrari, si apud illas Ecclesias
+non habentur propriae et approbatae Lectiones pro secundo et tertio
+Noctur. infra Octav., repetantur Lectiones positae in Communi
+Sanctorum si de Sanctis fiat Octav. alioquin Lectiones diei Festi.
+
+<!-- Continues [scan p.58]. -->
