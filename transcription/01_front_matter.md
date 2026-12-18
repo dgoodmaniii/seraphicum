@@ -3041,3 +3041,75 @@ trans- [continues]
 
 <!-- The running header on this page prints in red ink. Continues
 [scan p.63]. -->
+
+<!-- [scan p.63, printed folio LII] -->
+
+(continuing De Concurrentia Officii): ...lato, totum Offic. fit de
+seq. cum commem. Oct.; excepta die Oct. Epiphan., Paschae,
+Ascensionis, et Corporis Christi, in quibus de seq. fit tantum
+commem. Si autem sequens Festum etiam translatum fuerit ex
+solemnioribus supra enumeratis in Rubr. de Commemor. in secundo
+ordine num. 6, totum Offic. fit de sequenti, cum commemor. Octavae.
+
+8. Simplex cum alio non potest concurrere in ii. Vesp. (licet cum
+ipso possit esse concursus in primis Vesperis) quia non habet
+secundas Vesp., sed ejus Offic. terminatur ad Nonam, et deinceps
+nihil fit de eo, nec commem. Si sequatur aliud Simplex, Psalmi
+erunt de Feria occurr. in Psalterio ad Vesp.: et a Capit. fit de
+seq. Simplici sine ulla commem. praeced. Si sequatur Offic. ix.
+Lect., Vesp. totae erunt de eo sine ulla similiter commem. Simpl.
+praeced.: Si nullum Festum sequatur, subintrat Offic. de Temp., et
+Vesperae totae erunt de Feria.
+
+9. Feria non potest concurrere cum alio Offic. in ii. Vesp., neque
+cum ipsa potest esse concursus in primis Vesp., quia ejus Offic.
+incipit, et desinit, ubi desinit et incipit quodcumque aliud Offic.
+Quamvis proprie (si ei dandum est principium) sequente Feria post
+aliam Feriam ejus Offic. incipiat a Matutino, et terminetur
+sequente alia Feria ad Completor.: et ideo si Feria sequatur aliam
+Feriam, in Vesper. praecedentis Feriae nihil fit de sequenti, quoad
+ea quae in sequenti Feria sunt propria. Verbi gratia, si in Vesp.
+Feriae iii. ante Feriam iv. Cinerum fiat de Feria, dicitur Oratio
+Dominicae praeced. non autem ea, quae est propria in sequenti Feria
+iv. Cinerum, nec ante Orat. dicuntur Preces, quae dicendae sunt in
+dicta Feria iv. Cinerum. Quod etiam fit quando Feria per annum
+praecedit Feriam Quatuor Temp., vel Vigiliar. Hac etiam ratione
+superius dictum est in concurrentia aliorum Officiorum, cum Feria
+nullum Officium concurrere, et nihil fieri de Feria praecedenti,
+adveniente alio Officio. Si autem de ea aliquando fieri debeat
+commem. in Vesp. non fit ratione concursus, sed quia eo die, quo
+Offic. Feriarum Adventus et Quadragesimae impeditur, illarum
+commemoratio ratione temporis ex precepto Ecclesiae praetermitti
+non debet.
+
+10. Cum vero occurrit, ut Festum Simplex veniat in Feria iv. et
+vi. Quat. Temp., in Feria iv. Cinerum, et in Vigil. quae
+jejunantur, Vesp. anteced. (nisi ea die celebratum sit Festum ix.
+Lect.) erunt de Fer. communi per annum, non autem de seq., ut
+dictum est, cum commem. Festi Simpl. in seq. Feria occurr. Quod
+ideo non fit, quia sequens Feria habeat i. Vesp., sed quia cum
+Festum Simplex in sequenti die non habeat Officium propter Fer.
+praedictam in eo occurrentem, nec etiam convenit illud habere
+primas Vesp. in praeced. die. Et eadem ratione, si Festum Simplex
+occurrat Feria v. in Coena Domini, in qua de eo non debet fieri
+commemor. nulla etiam fiet commem. in Vesp. Feriae iv. praeced.
+
+## XII. De ordinando Officio ex praedictis Rubricis.
+
+Si quis velit ex supradictis Rubricis ordinare Offic. occurrentis
+diei, videat in Kalendario, et in Tabula Festorum mobilium, de quo
+fiat Offic. sequenti die; et ut invenerit esse faciendum, sic
+ordinabit illud in Vesp., et aliis Horis nocturnis et diurnis.
+
+2. Si ordinandum sit Offic. de Temp., idest, de Dominica, vel
+Feria, recurrendum est semper ad Psalter. ubi ordinate ponitur,
+quod est Commune Offic. de Tempore cum distributione Psalmorum; et
+ad Proprium de Tempore, ubi Lect. et Respons., quaedam Antiphonae,
+et Orationes ponuntur, quae desunt in Psalter, Invitator. Hymni,
+Capitula, Versus, Responsor. brev., et Antiphonae, quae diversis
+temporibus ponuntur in Proprio, dicuntur loco eorum, quae sunt in
+Psalter.: cum vero propria non fuerint, dicuntur ut in Psalterio.
+
+3. Si Officium sit ordinandum [continues]
+
+<!-- Continues [scan p.64]. -->
