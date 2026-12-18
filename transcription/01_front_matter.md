@@ -3113,3 +3113,89 @@ Psalter.: cum vero propria non fuerint, dicuntur ut in Psalterio.
 3. Si Officium sit ordinandum [continues]
 
 <!-- Continues [scan p.64]. -->
+
+<!-- [scan p.64, printed folio LIII] -->
+
+(continuing De ordinando Officio): ...de Sancto, recurrendum est
+semper ad Commune Sanctorum (nisi proprium habeat in Proprio
+Sanctorum), ubi pro qualitate Festi, si ix. Lect. idest, Duplex, vel
+Semidupl. fuerit, omnia ordinate ponuntur, illis exceptis, quae
+propria suis locis habentur. Si Festum fuerit trium Lect. (Noctur.
+Feriae, et Lect. exceptis) omnia sumuntur de eodem Communi. Tres
+Lectiones i. Noct. in Offic. ix. Lectionum, et prima et secunda
+Lectio, vel prima tantum in Festis trium Lectionum sumuntur de
+Scriptura in Officio de Tempore, nisi aliae in propriis locis
+ponantur.
+
+4. In majoribus solemnitatibus, et Festis per annum, totum
+Officium ordinatur ut in propriis locis ponitur.
+
+5. In Festis B. Mariae (omissis iis, quae propria in illis
+habentur) Hymni, novem Psalmi et alia quaedam requirenda sunt ex
+Communi ejus Offic. parvo, circa finem Breviar.
+
+6. Modus inchoandi Offic., dicendi Invitat., Hymnos, Antiphonas, et
+Versus, habetur in principio Psalterii. Cum vero Antiphonae
+duplicandae sunt, dicuntur integrae ante Psalmos, sicut in fine
+Psalmorum.
+
+7. Modus dicendi Absolutiones, et Benedictiones ante Lectiones,
+legendi et terminandi Lectiones, dicendi Responsoria post Lect., ac
+Responsoria brevia post Capitula, habetur in prima Dominica de
+Adventu.
+
+8. Quomodo sit inchoandum et terminandum Officium per Horas,
+habetur in Psalterio, quomodo terminandum per Antiphonas B. Mariae,
+habetur in fine Completorii.
+
+9. Sed ut haec omnia facilius habeantur, positae sunt sequentes
+Rubricae, de singulis Horis, earumque partibus distincte
+cognoscendis.
+
+## XIII. De Matutino.
+
+Ad Matutinum haec per ordinem regulariter dicuntur secundum
+diversitatem Officii, nisi aliter in quibusdam diebus annotetur.
+*Pater noster, Ave Maria, Credo,* omnia secreto: deinde clara voce
+Hebdomadarius dicit, *Domine labia mea* etc. pollice signando sibi
+os signo Crucis: *Deus in adjutorium,* etc. manu extensa signando se
+signo crucis a fronte ad pectus, et a sinistro humero usque ad
+dexterum (quod servatur in principio omnium Horarum, cum dicitur,
+*Deus in adjutorium*) cum *Gloria Patri,* et aliis, ut in principio
+Psalterii. Deinde dicitur Invitat. conveniens Offic. de Temp. vel de
+Sancto, quod dicitur cum Psalmo *Venite exultemus* eo modo quo in
+principio Psalterii describitur. Dicto Psalmo et repetito
+Invitatorio, dicitur Hymnus, qui Officio de Temp. vel de Sancto
+convenit.
+
+2. Postea in Duplicibus et Semiduplicibus dicuntur ix. Psalmi (sed
+in Dominicis plures ut in Psalterio) cum suis Antiph. et Versibus,
+quae tempori, vel Festo conveniunt, et totidem Lectiones cum octo
+Responsoriis, aliquando cum novem, ut suis locis ponitur, per tres
+Noct. distinctos hoc modo.
+
+3. In i. Noct. dicuntur tres Psalmi cum tribus Antiphonis, post
+singulos Psal. una Antiphona: sed tempore Paschali, idest a
+Dominica in Albis usque ad Pentec. (praeterquam in Offic. Ascensionis
+Domini) tres Psalmi cujusque Noct. dicuntur sub una Antiph.: et in
+fine Psalmor. post ultimam Antiphonam cujusque Nocturni dicitur
+Versus: postea *Pater noster, Et ne nos.* Absolutio, *Exaudi.*
+Benedictio, *Benedictione perpetua,* et aliae ad singulas Lect., ut
+in prima Dominica de Adv. ordinantur. Deinde leguntur tres Lect. de
+Scriptura, quae per ordinem in Offic. de Temp. occurrunt (nisi aliae
+assignentur) et ad singulas Lect. dicitur unum Respons. conveniens
+Offic., si de Temp., ut in Proprio Temporis; si de Sancto, ut in
+proprio Sanctorum: alioquin ut in Communi, etiam si Lect. i. Noct.
+sint de Scriptura Offic. de Tempore.
+
+4. In fine ultimi Responsorii cujusque Noct. dicitur, *Gloria
+Patri,* cum repetitione partis Responsorii, eo modo, quo notatur in
+iii. Responsorio primae Dominicae de Ad- [continues]
+
+<!-- This begins a new subsection of the Rubricae Generales covering
+each Hour in turn (De Matutino first); liturgical incipits quoted
+inline (Domine labia mea, Deus in adjutorium, Gloria Patri, Venite
+exultemus, Pater noster, Ave Maria, Credo, Exaudi, Benedictione
+perpetua) are printed in red ink in the original and are set in
+italics here to mark them, rather than reproducing the color.
+Continues [scan p.65]. -->
