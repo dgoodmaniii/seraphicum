@@ -2227,3 +2227,36 @@ Continues [scan p.50] with November. -->
 level (a narrow, heavily blurred left column); left blank rather
 than guessed, consistent with the previous two pages. Continues
 [scan p.51]. -->
+
+<!-- [scan p.51, printed folio XL] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxviii | f | viii | 24 | S. Joannis a Cruce Conf. duplex minus cum commem. S. Chrysogoni Mart. | 1139 |
+| xxvii | g | vii | 25 | S. Catharinae Virg. et Mart. dupl. minus | 1141 |
+| xxvi | A | vi | 26 | B. Leonardi a Portu Mauritio Confess. I. Ord. dupl. majus cum comm. S. Petri Alexandrini Episcopi et Mart. (Apud Moniales III. Ordinis) Oct. S. Elisabeth duplex minus ut in fine Brev. 127 | 1141 |
+| 25. xxv | b | v | 27 | B. Delphinae Virg. III. Ord. dupl. majus cum com. B. Raymundi Lulli Mart. III. Ord. | 1144 |
+| xxiv | c | iv | 28 | S. Jacobi de Marchia Conf. I. Or. dupl. 2. Cl. | 1145 |
+| xxiii | d | iii | 29 | Festum omnium Sanctorum Trium Ordinum S. P. N. Francisci dupl. 2. Classis cum comm. Vigiliae, si fit ante Adventum, ac S. Saturnini Mart. in Laud. tantum | 592 |
+| xxii | e | Prid. | 30 | S. Andreae Apostoli dupl. 2 Classis | 597 |
+
+## DECEMBER
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xx | f | Kal. | 1 |  |  |
+| xix | g | iv | 2 | S. Bibianae Virg. et Mart. semid. | 601 |
+| xviii | A | iii | 3 | S. Francisci Xaverii Confessoris duplex minus | 601 |
+| xvii | b | Prid. | 4 | S. Petri Chrysologi Episcopi Conf. et Doctoris duplex minus cum commem. Feriae, ac S. Barbarae Virg. et Mart. | 602 |
+| xvi | c | Non. | 5 | B. Elisabeth Bonae Virg. III. Ordinis semid. ad libitum in fine Brev. cum commemorat. Feriae, ac S. Sabbae Abbatis | 604 |
+| xv | d | viii | 6 | S. Nicolai Episcopi et Confessoris dupl. minus cum comm. Feriae | 604 |
+| xiv | e | vii | 7 | S. Ambrosii Episcopi, Confessoris et Eccles. Doctoris dupl. minus cum commem. Feriae | 605 |
+| xiii | f | vi | 8 | Immaculata Conceptio B. M. Virginis universis Seraphici nostri Ordinis sub hoc Mysterio singulari Patronae duplex 1. Classis cum oct. cum commemoratione Feriae | 607 |
+| xii | g | v | 9 | In Statu Ecclesiastico et alibi S. Silvestri Abbatis duplex minus. In fine Breviarii cum commem. octavae, et Feriae (131). Extra statum Ecclesiasticum etc.: De octava semid. cum comm. Feriae | 611 |
+| xi | A | iv | 10 | Translatio Almae Domus Lauretanae dupl. majus cum commem. Feriae, et S. Melchiadis Papae, et Mart. | 611 |
+| x | b | iii | 11 | S. Damasi Papae et Confessoris semid. cum commem. oct. et Feriae | 615 |
+| ix | c | Prid. | 12 | Inventio Corporis S. P. N. Francisci dupl. maj. cum comm. oct., et Feriae | 616 |
+| viii | d | Idib. | 13 | S. Luciae Virginis, et Mart. dupl. minus cum comm. octavae, et Feriae | 618 |
+|  | e | xix | 14 | S. Gregorii Thaumaturgi Episcopi et Confessoris semiduplex Romae et in tota Pro- [continues] |  |
+
+<!-- Continues [scan p.52]. -->
