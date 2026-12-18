@@ -1286,3 +1286,64 @@ est, ex quibus infinitae aliae erui possunt pro quibuscumque annis.
 
 <!-- Continues [scan p.32]. This page is continuous prose with no
 tables. -->
+
+<!-- [scan p.32, printed folio XXI] -->
+
+## TABULA PASCHALIS ANTIQUA REFORMATA
+
+| Aureus Num. | Cyclus Epact. | Litt. Dominic. | Septuagesima | Dies Cinerum | Pascha | Ascensio | Pentecostes | Corpus Christi | Do. post Pent. | Dominica I. Adventus |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | xxiii | — | Jan. | Feb. | Mar. | April. | Maji | Maji | — | — |
+| 5 | xxii | d | 18 | 4 | 22 | 30 | 10 | 21 | 28 | 29 Nov. |
+| 13 | xxi | e | 19 | 5 | 23 | 1 Maji | 11 | 22 | 28 | 30 |
+|  | xx | f | 20 | 6 | 24 | 2 | 12 | 23 | 28 | 1 Dec. |
+| 2 | xix | g | 21 | 7 | 25 | 3 | 13 | 24 | 28 | 2 |
+| 10 | xviii | A | 22 | 8 | 26 | 4 | 14 | 25 | 28 | 3 |
+|  | xvii | b | 23 | 9 | 27 | 5 | 15 | 26 | 27 | 27 Nov. |
+|  | xvi | c | 24 | 10 | 28 | 6 | 16 | 27 | 27 | 28 |
+| 18 | xv | d | 25 | 11 | 29 | 7 | 17 | 28 | 27 | 29 |
+| 7 | xiv | e | 26 | 12 | 30 | 8 | 18 | 29 | 27 | 30 |
+| 15 | xiii | f | 27 | 13 | 31 | 9 | 19 | 30 | 27 | 1 Dec. |
+| 4 | xii | g | 28 | 14 | 1 Apr. | 10 | 20 | 31 | 27 | 2 |
+|  | xi | A | 29 | 15 | 2 | 11 | 21 | 1 Jun. | 27 | 3 |
+| 12 | x | b | 30 | 16 | 3 | 12 | 22 | 2 | 26 | 27 Nov. |
+|  | ix | c | 31 | 17 | 4 | 13 | 23 | 3 | 26 | 28 |
+| 1 | viii | d | 1 Feb. | 18 | 5 | 14 | 24 | 4 | 26 | 29 |
+|  | vii | e | 2 | 19 | 6 | 15 | 25 | 5 | 26 | 30 |
+| 9 | vi | f | 3 | 20 | 7 | 16 | 26 | 6 | 26 | 1 Dec. |
+|  | v | g | 4 | 21 | 8 | 17 | 27 | 7 | 26 | 2 |
+| 17 | iv | A | 5 | 22 | 9 | 18 | 28 | 8 | 26 | 3 |
+| 6 | iii | b | 6 | 23 | 10 | 19 | 29 | 9 | 25 | 27 Nov. |
+|  | ii | c | 7 | 24 | 11 | 20 | 30 | 10 | 25 | 28 |
+| 14 | i | d | 8 | 25 | 12 | 21 | 31 | 11 | 25 | 29 |
+| 3 | * | e | 9 | 26 | 13 | 22 | 1 Jun. | 12 | 25 | 30 |
+|  | xxix | f | 10 | 27 | 14 | 23 | 2 | 13 | 25 | 1 Dec. |
+| 11 | xxviii | g | 11 | 28 | 15 | 24 | 3 | 14 | 25 | 2 |
+|  | xxvii | A | 12 | 1 Mar. | 16 | 25 | 4 | 15 | 25 | 3 |
+| 19 | xxvi | b | 13 | 2 | 17 | 26 | 5 | 16 | 24 | 27 Nov. |
+| 19 / 8 | 25 / xxv | c | 14 | 3 | 18 | 27 | 6 | 17 | 24 | 28 |
+|  | xxiv | d | 15 | 4 | 19 | 28 | 7 | 18 | 24 | 29 |
+|  | e | 16 | 5 | 20 | 29 | 8 | 19 | 24 | 30 |  |
+|  | f | 17 | 6 | 21 | 30 | 9 | 20 | 24 | 1 Dec. |  |
+|  | g | 18 | 7 | 22 | 31 | 10 | 21 | 24 | 2 |  |
+|  | A | 19 | 8 | 23 | 1 Jun. | 11 | 22 | 24 | 3 |  |
+|  | b | 20 | 9 | 24 | 2 | 12 | 23 | 23 | 27 Nov. |  |
+|  | c | 21 | 10 | 25 | 3 | 13 | 24 | 23 | 28 |  |
+
+<!-- This is a large, dense perpetual-calendar lookup table (headers
+and several cell values printed in red ink, reproduced here without
+distinguishing color). The row for Epacta 25 is a genuine merged row
+in the original: Epacta 25 is written two ways depending on the
+Aureus numerus -- arabic "25" when the Aureus numerus is 19 (>= 12),
+roman "xxv" when it is 8 (< 12) -- both sharing one row of festal
+dates, exactly as explained in the rules on p.27. The bottom six
+rows (e, f, g, A, b, c) have no Aureus-numerus or Epact-cycle value
+printed at all in this copy, and are placed in the table one column
+left of where the pattern above would put them (their "Litt.
+Dominic." letter prints in the Aureus-numerus position); reproduced
+exactly as printed rather than re-aligned, since it is not certain
+whether this is an intentional typesetting compression or a printing
+defect. Given the density and small type of this table, this
+transcription is a careful best-effort read rather than a
+cell-by-cell-verified one; a reader needing exact figures should
+check against the scan image directly. Continues [scan p.33]. -->
