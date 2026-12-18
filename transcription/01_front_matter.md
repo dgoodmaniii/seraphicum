@@ -3510,3 +3510,81 @@ Magnificat, in Laudib. quae ad Benedictus, cum Versibus, qui
 habentur post Hymnum.
 
 <!-- Continues [scan p.69]. -->
+
+<!-- [scan p.69, printed folio LVIII] -->
+
+10. Antiphonae S. Mariae positae in fine Completorii, dicuntur ut
+inferius in propria Rubrica disponitur.
+
+## XXII. De Psalmis.
+
+Psalmi in Offic. de Temp. per omnes Horas in Dominicis, et Feriis
+dicuntur eo modo, quo distributi sunt in Psalter., nisi aliquando
+aliter in Proprio de Temp. signentur. In Festis autem dicuntur, ut
+in propriis locis signantur: alioquin, ut in Communi Sanctorum.
+
+2. Psalmi ad Laudes de Dominica, cum Cantico *Benedicite,*
+dicuntur in omnibus Festis per annum, et in Feriis temporis
+Paschalis.
+
+3. Psalmus *Confitemini,* dicitur ad Primam cum aliis Psalm. in
+Psalt. assignatis, in omnibus Dominicis (quando Offic. fit de
+Dominica, ut in Psalt. etiam in Dominicis, quae occurrunt infra Oct.
+SS.) a tertia Dom. post Pentec. inclusive, usq. ad Nativ. Domini
+exclusive, et a secunda Dom. post Epiph. exclusive, usque ad
+Septuag. exclusive: a Septuag. autem usq. ad Pascha, ejus loco dic.
+Psalm. *Dominus regnavit,* quia Psalm. *Confitemini,* tunc dicitur
+ad Laud. post Psalm. *Miserere,* ut suo loco ponitur. In Dominicis
+vero Tempor. Paschalis a Dominica in Albis inclusive usque ad
+Ascensionem exclusive, dicuntur tantum tres Psalmi sicut in Festis,
+addito Symbolo S. Athanasii. Alii Psalmi per singulas Ferias
+distributi ad Primam, dicuntur singuli loco Psalm. *Confitemini,* in
+Feriali tantum Offic., quando de Feria agitur extra Temp. Pasch. In
+Feriis vero Temp. Pasch., in Festis per annum, et in Sabbato, sive
+de sancta Maria, sive de Feria fiat Offic. dicuntur tantum iii.
+Psalmi, scilicet, *Deus in nomine tuo, Beati immaculati,* et
+*Retribue* etiam si Festum Duplex celebretur in Dominica.
+
+4. In Dominicis autem, quando Officium fit de Dominica ut in
+Psalterio, post Psalmos additur semper Symbolum S. Athanasii,
+*Quicumque,* ut infra in propria Rubrica dicitur.
+
+5. Psalmi Horarum, scilicet ad Tertiam, Sextam, et Nonam, et ad
+Completorium numquam mutantur, ut in Psalt. sive de Sanctis, sive
+de Tempore fiat Officium.
+
+6. Psalmi de Dominica ad Vesperas, ut plurimum dicuntur in Vesper.
+Festorum, excepto ultimo, qui mutatur: cum vero aliter fieri debet,
+suis locis notatur. In Vesperis infra Octavam dicuntur Psalmi, ut
+in ii. Vesp. Festi: sed in primis Vesp. diei Octavae dicuntur ut in
+primis Vesp. Festi, nisi aliter notetur.
+
+7. In fine Psalmorum semper dicitur, *Gloria Patri,* praeterquam
+in Psalmo, *Deus Deus meus, ad te de luce vigilo,* et in Psalmo,
+*Laudate Dominum de coelis,* qui conjunguntur cum aliis Psalmis, et
+in fine ultimi tantum dicitur: *Gloria,* ut suis locis notatur.
+Praeterea non dicitur in triduo majoris Hebdomadae ante Pascha, nec
+in Offic. Defunctor. cujus loco pro Defunctis dicitur, *Requiem
+aeternam dona eis Domine,* etiam si fiat Officium pro uno tantum.
+
+8. Ut sacrae Vulgatae editionis puritas inconfusa, et illibata
+servetur, etiam quoad interpunctiones et distinctiones in sacris
+Bibliis appositas, additus est Asteriscus *, ut sit nota musicae
+partitionis in medio Versu.
+
+## XXIII. De Canticis.
+
+Canticis dicuntur in Offic. de Tempore, tam de Dominicis, quam
+Feriis, ad Laudes, Vesperas, et Completorium, ut in Psalterio
+distribuuntur.
+
+2. In Festis et tempore Paschali ad Laudes semper dicitur Canticum,
+*Benedicite,* ut in Dominica, et in fine ejus non dicitur, *Gloria
+Patri,* sicut in aliis Canticis dicitur, nec respondetur, *Amen.*
+Alia Cantica ferialia, ut in Psalt. ad Laudes, non dicuntur, nisi
+quando fit Officium de Feria extra tempus Pasch.
+
+3. Cantica *Benedictus, Magnificat,* et *Nunc dimittis,* semper
+dicuntur suo loco, ut in Psalterio.
+
+<!-- Continues [scan p.70]. -->
