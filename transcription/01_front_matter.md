@@ -3350,3 +3350,85 @@ Deinde dicuntur quinque Psalmi cum quinque Antiph. ut in Pro-
 [continues]
 
 <!-- Continues [scan p.67]. -->
+
+<!-- [scan p.67, printed folio LVI] -->
+
+(continuing De Vesperis): ...prio, aut Communi Sanctorum signantur.
+In Dominicis autem et Feriis Antiph. et Psalmi semper dicuntur, ut
+in Psalterio, (ubi etiam Temp. Pasch. Psalmi dicuntur sub una
+Antiph. *Alleluja*) nisi aliae propriae Antiph. vel Psalmi (ut in
+Dominicis Adventus et triduo ante Pascha) assignentur.
+
+2. Post Psalmos et Antiph. dicitur Capitul. Hymn. Versus, Antiph.
+ad Magnif. cum eodem Cantico, et Oratio; omnia de Temp. vel de
+Sancto, pro qualitate Officii.
+
+3. Preces quando dicendae sunt, dicuntur ante Orationem: commem.
+vero de Cruce, S. Maria, Apostolis, Patrono, et Pace, post
+Orationem, ut in propriis Rubricis habetur. Terminatur autem
+Offic. Vesperar. ut in aliis Horis.
+
+## XVIII. De Completorio.
+
+Ad Completorium absolute dicitur Lect. brevis ut in Psalt. deinde
+*Pater noster, Confiteor, Misereatur, Indulgentiam, Converte, Deus
+in adjutorium,* Antiphona, Psalmi, Hymnus, Capitulum, Responsor.
+breve, Canticum cum Antiphona, omnia ut in fine Psalterii: et post
+Antiphonam in Duplicibus, et infra Octav. dicitur Oratio: in alio
+autem Officio ante Orationem dicitur *Kyrie eleison,* cum reliquis
+Precibus, ut ibidem in Psalterio.
+
+2. Post Versum, *Benedicat, et custodiat nos,* etc. dicitur una ex
+Antiph. B. Mariae cum Versiculo et Oratione, ut ibidem: et dicto
+Versu, *Divinum auxilium,* dicitur secreto, *Pater noster, Ave
+Maria,* et *Credo.*
+
+## XIX. De Invitatorio.
+
+Invitatorium semper dicitur in omni Officio ad Matutinum, cum
+Psalmo *Venite, exultemus,* ordine in principio Psalt. descripto,
+sed variatur pro Offic. qualitate, ut in Psalt. et Proprio de
+Tempore, ac in proprio et Communi Sanctorum.
+
+2. Non dicitur in die Epiphan. nec in triduo ante Pascha, ut suis
+locis notatur: nec in Offic. Defunct. per annum, excepto die
+Commemorationis omnium fidelium Defunctor. ac in die obitus seu
+depositionis Defuncti, et quandocumque dicuntur tres Nocturni.
+
+## XX. De Hymnis.
+
+Hymni semper dicuntur in qualibet Hora, praeterquam a triduo ante
+Pascha, usque ad Vesp. Sabbati in Albis exclusive, et praeterquam
+in Offic. Defunct.
+
+2. Ad Matutin. Hymnus dicitur post Psalm. *Venite,* repetito
+Invitatorio praeterquam in die Epiph. ad Laudes, et Vesp. dicitur
+post Capitulum, ad Horas ante Psalmos, ad Complet. post Psalmos, et
+Antiphonam.
+
+3. Dicuntur autem in Officio de Tempore ut in Psalt. quando
+proprii Hymni in proprio de Temp. non adsunt: qui Hymni de Psalt. in
+Dominicis et Feriis assignati, dicuntur ab Oct. Pentecost. usque ad
+Adv. (Dominica infra Oct. Corporis Christi excepta) et ab Oct.
+Epiphan. usque ad Dominicam primam Quadrages. exclusive. In Offic.
+de Sanctis dicuntur, ut in Communi Sanctorum, nisi proprii in
+Proprio Sanctorum habeantur.
+
+4. In Nativit. Domini usque ad Epiphaniam, in Festo Corporis
+Christi, et per Oct. et quandocumque fit Offic. B. M. tam ix. quam
+trium Lect. etiam temp. Pasch. in fine omnium Hymnorum (praeterquam
+in fine Hymni, *Ave maris stella,* et Hymni ad Laudes in Festo
+Corporis Christi, qui habet ultimum Versum proprium) dicitur, *Jesu
+tibi sit gloria, Qui natus es de Virgine,* etc. ut in ejus Officio
+parvo, etiamsi dicantur Hymni de Sanctis, qui infra Octav.
+praedictas celebrantur, dummodo Hymni illi sint ejusdem metri, nec
+habeant ultimum versum proprium, ut Hymn. S. Crucis ad Vesp. et
+plurimorum Martyr. ad Matutinum.
+
+5. In Epiphania Domini, et per Oct. in fine omnium Hymn. dicitur,
+*Jesu, tibi sit gloria, Qui apparuisti Gentibus.*
+
+6. A Dominica in Albis usque ad Ascens. in Pent. et per Oct. in
+fi- [continues]
+
+<!-- Continues [scan p.68]. -->
