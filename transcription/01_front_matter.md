@@ -3668,3 +3668,76 @@ vel de alio Offic. novem Lect. per annum, etiam de Oct. leguntur
 tres Lect. de Sermone, aut Tractatu, [continues]
 
 <!-- Continues [scan p.71]. -->
+
+<!-- [scan p.71, printed folio LX] -->
+
+(continuing De Lectionibus): ...qui in illis ponitur. In tertio
+Noct. semper leguntur tres Lect. de Hom. in Evang. positae in
+proprio, aut ex Communi assignatae; et primae Lect. de Homilia
+semper praeponitur principium Evangelii, de quo est Homilia, etiam
+infra Oct. Excipiuntur ab hoc ordinario Lect. Matutini tenebrarum
+ante Pascha, et Defunct. ut in suis Offic. ponitur.
+
+3. Si in Offic. novem Lect. in quo non dicitur nonum R. contingat
+fieri comm. de aliquo Sancto, qui propriam habet Lect., ix. Lect.
+legitur de Sancto: si habuerit duas Lectiones, ex duabus fiat una
+Lectio, omissa ix. Lect. in dicto Offic. ix. Lect. vel viii. Lect.
+adjuncta. Quod si eodem die occurrat Dominica, vel Fer. quae habeat
+Homil. ix Lectio Sancti omittitur, et ejus loco legitur Homil.
+Dominicae, vel Feriae: scilicet vel prima Lect. de Homil. vel tres
+simul in unam Lect. conjunctae.
+
+4. In Officio trium Lectionum, si fit de Feria, tres Lect. leguntur
+de Script. nisi tres sint de Homil. quia tunc omissis Lectionibus
+de Scriptura, leguntur de Homilia. Si fit de Sancto, qui habet duas
+Lect., prima tantum erit de Script., ut vel legatur una, vel ex
+tribus simul junctis fiat una: secunda et tertia de Sancto. Si unam
+tantum habuerit, vel propriam, vel ex Communi assignatam, prima et
+secunda erunt de Scriptura, tertia de Sancto: quod etiam servatur
+in Offic. B. M. in Sabbato.
+
+5. Lectiones autem de Script. in Offic. de Tempore sic distributae
+sunt per annum, ut quotidie aliquid ex ea legatur, etiam in Offic.
+de Sanctis quando aliae (ut dictum est) non assignantur.
+
+6. Initia librorum sacrae Scripturae (qui fere semper in Dominicis
+inchoantur) eo die ponuntur, quo notata sunt, etiamsi fiat Officium
+de Sancto, nisi in Festo aliae propriae Lect. Scripturae, vel de
+Communi assignentur: tunc enim initium Lect. de Scriptura
+transfertur in sequentem diem similiter non impeditam, et
+Lectiones illi diei de eadem Scriptura assignatae, vel cum
+superioribus Lectionibus legantur, vel omittantur, ita ut non
+oporteat eas amplius in alio sequenti die resumere, sed illae
+legantur, quae sua quaque die occurrunt, aut cum eisdem jungantur.
+Quod semper servetur, quando Lectiones occurrentes de Scriptura
+aliquo die omittuntur.
+
+7. Cum autem initium alicujus Epistolae Catholicae tempore
+Paschali, aut alicujus Prophetae minoris Mense Novembris, infra
+Hebdom. illorum temporum impeditur aliquo Festo ix. Lect. habente
+proprias Lect. de Scriptura, dictum initium Epist. et Prophetae,
+quoad commode fieri poterit, ponatur in sequenti Feria, alio simili
+initio Scripturae ponendo, vel Festo non impedita: alioquin in
+praecedenti similiter non impedita, ita ut aliquo modo ponatur,
+etiamsi plura initia eodem die poni oporteat.
+
+8. De Scriptura quoque tantum est positum, quantum satis videtur
+pro numero Hebdomadarum, quae esse possunt et inter Epiphan. et
+Septuages. et inter Pentecost. et Advent. Ubi vero contingit minui
+numerum Dominicarum, et Hebdomadarum post Epiph. adveniente
+Dominica Septuagesimae, quod superest de Epistolis beati Pauli,
+quae distributae sunt pro numero dictarum Dominicarum, et
+Hebdomadarum, eo anno omittitur, quamvis de aliquibus Epistolis
+nihil sit lectum. Quod etiam fit de Scriptura ex libris Regum (de
+quibus legitur ab Oct. Pentec. usque ad Dominicam primam Augusti)
+cum non expletur numerus Dominicarum post Pentec. de eis libris
+annotatus usque ad Mensem Augusti: quia tunc Lectionibus de his
+libris omissis, legitur de Scriptura, quae ponitur Mense Augusti.
+Quod si fiat de aliqua Dominica post Epiph. anticipate in Feria, eo
+modo, quo dictum est de Dominicis, num. 4. et 5. tunc post Offic.
+Dominicae anticipatae, et sequentibus diebus legatur de Epistolis
+S. Pauli assignatis Dominicae anticipatae, et sequentibus Feriis,
+omissis aliis, quae sunt assignatae [continues]
+
+<!-- The running header on this page prints in red ink. Continues
+[scan p.72]. -->
