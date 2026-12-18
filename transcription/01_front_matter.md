@@ -2368,3 +2368,80 @@ Pentecost. in quibus dicitur unum Nocturnum cum tribus Psalmis, et
 Generales (general rubrics governing how the Office is said),
 headed in red ink; "BREVIARII ROMANI" beneath it is in a lighter
 red/orange. Continues [scan p.54]. -->
+
+<!-- [scan p.54, printed folio XLIII] -->
+
+(continuing De Officio Semiduplici): ...totidem Lectionibus. Et
+regulariter quando dicuntur tres Nocturni, dicuntur novem Psalmi et
+totidem Lectiones, exceptis iis Dominicis, in quibus fit Officium ut
+in Psalterio, quae habent xviii. Psalmos, ut ibi.
+
+5. Quomodo sit ordinandum Officium Semid. tam in Festis, quam in
+Dominicis, et infra Oct., item et de Antiphonis, Versibus,
+Responsoriis, et hujusmodi aliis, et quando in Semid. dicantur
+Preces ad Primam, et Complet. et Suffragia de Sanctis ad Vesperas,
+et Laudes, habentur inferius de singulis propriae Rubricae.
+
+## III. De Officio Simplici.
+
+Officium fit Simplex in diebus ferialibus, quando occurrit fieri de
+Feria: item in Festis, quibus in Kalend. non apponitur haec vox
+Dupl. vel Semid. vel de Oct: item quando fit de B. M. in Sabbato, ut
+in ejus Rubrica dicetur.
+
+2. De Festo Simplici fit eo die, quo cadit, nisi eodem die occurrat
+fieri Offic. ix. Lect. vel de S. M. in Sabbato, vel de aliquibus
+Feriis, quibus Festum Simplex cedit, ut dicetur in Rubr. de Feriis,
+et de Commemoratione.
+
+3. Habet tantum primas Vesp. in quibus dicuntur Psalmi feriales, et
+a Capit. fit de Festo, nisi cum eo concurrat Offic. ix. Lect., quia
+tunc de eo fit sola commem. ut dicetur in Rubr. de Concurrentia
+Officii: et ejus Offic. terminatur ad Nonam, et nihil amplius fit de
+eo, nec commemoratio.
+
+4. Ad Matutin. post Invitator. et Hymn. de Festo, dicitur unum
+tantum Noct. cum duodecim Psalmis, ut in Psalterio secundum Feriam,
+quae occurrit, et tres Lectiones leguntur, ut infra in Rubr. de
+Lectionibus habetur.
+
+5. Quomodo sit ordinandum Officium Simplex ad Vesp. Matutin. et
+alias Horas, item et de Antiphonis, Versibus, Responsoriis, et
+aliis, ac quando Preces, et Suffragia de Sanctis dicenda sint,
+habentur inferius propriae Rubricae.
+
+## IV. De Dominicis.
+
+De Dominica semper fit Offic. in Dominicis Adv., et in Dominicis a
+Septuag. usque ad Dominicam in Albis inclusive, quocumque Festo
+Duplici, vel Semiduplici adveniente: quia tunc Festum transfertur
+(ut in Rubr. de Translatione Festorum dicetur) nisi illud Festum sit
+de principali Titulo, vel Patrono alicujus Ecclesiae, vel loci, aut
+Dedicat. propriae Ecclesiae: quia tunc de hujusmodi Festo fit tantum
+in Ecclesia, vel loco, cujus est Titulus, vel Patronus, vel
+Dedicatio, cum commem. Dominicae quibusdam Dominicis exceptis, ut
+dicetur in Rubr. de Commemorationibus. In aliis Dominicis per annum
+fit de Dominica, quando in eis non occurrit Festum Duplex, quia tunc
+fit de Duplici, cum commem. Dominicae in utrisque Vesp. et Laudib.,
+et ad Matutin. legitur nona Lect. de Homilia Dominicae, ut dicetur
+in Rubr. de Commemorationibus. Si Semid. eodem die occurrat,
+transfertur, ut dicetur in Rubr. de Translatione Festorum.
+
+2. De Dominicis infra Oct. Nativitatis, Epiphaniae, Ascensionis, et
+Corporis Christi occurr. Offic. fit sicut infra Octav. et in Proprio
+de Tempore, cum commem. Octavae, et sine Precibus, et Suffragiis
+Sanctorum. In Dominicis vero, quae occurrunt infra alias Oct., totum
+Officium fit de Dominica, ut in Psalterio, et in proprio de Tempore,
+cum commem. Oct., omissis etiam dictis Precibus, et Suffragiis, ut
+supra De Dominica occurrente in die octava, fit commem. sicut dictum
+est quando in ea fit de Festo Duplici, praeterquam in die octav.
+Epiph. in qua nihil fit de Dominica, quia ejus Offic. ponitur in
+Sabbato praecedenti.
+
+3. Positum est autem Officium sex Dominicarum post Epiph. et xxiv.
+post Pentecost. ut compleatur numerus triginta Dominicarum, quae
+esse possunt ab Epiph. usque ad Septuages., et a Pentecoste usque ad
+Adventum; ne ulla ex his Dominicis vacet, quin saltem de ea fiat
+commem. Nam quae ali- [continues]
+
+<!-- Continues [scan p.55]. -->
