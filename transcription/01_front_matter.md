@@ -988,3 +988,89 @@ upper letter for January-February, the lower, here written after
 the slash, for the rest of the year) -- reproduced here as a single
 code block with "/" marking the stacked pairs, split across two
 lines matching the original's two rows. Continues [scan p.28]. -->
+
+<!-- [scan p.28, printed folio XVII] -->
+
+no 1701, tribuantur geminae literae f, et e quintae cellulae.
+Eodemque ordine deinceps aliis annis aliae cellulae tribuantur,
+donec ad annum propositum perveneris; redeundo ad principium
+tabellae (in cujus prima cellula tunc semper utraque litera
+accipienda erit), quotiescumque eam percurreris. Nam cellula, in
+quam annus propositus cadet, dummodo minor sit, quam annus 1800,
+dabit literam Dominicalem propositi anni. Quae si unica occurrerit,
+annus erit communis; si vero duplex, Bissextilis: et tunc superior
+litera Dominicam indicabit in Kalendario a principio anni usque ad
+Festum S. Mathiae Ap.; inferior autem a die 26 ad finem anni.»
+
+### «Tabella altera literar. Dominical. ab anno 1800 inclusive usq. ad annum 1900 exclusive.»
+
+```
+e | d  | c | b | A/g | f | e | d | c/b | A | g
+e/d | c | b | A | g/f | e | d | c | b/A
+g | f | e | d/c | b | A | g | f/e
+```
+
+«Usus tabellae hujus idem est, ac precedentis: nisi quod litera
+e, quae est Dominicalis anni 1800, omittenda erit, quotiescumque
+reditus fiet ad tabellae principium; atque initium tunc semper
+ducendum erit a litera d secundae cellulae, uti anno 1829, 1856,
+etc.»
+
+### «Modus inveniendi literam Dominicalem cujuslibet Anni Domini.»
+
+«I. Annus propositus dividatur per 4. Numerus 1, 2, vel 3, ex hac
+divisione residuus, alium usum non habet, nisi quod indicat, annum
+propositum esse primum, secundum, vel tertium post bissextum: quod
+si nihil ex divisione supersit, annus propositus erit bissextus,
+nisi sit ex centesimis supra exceptis (tit. de Anni correct. sub
+fin.).»
+
+<!-- A faint, illegible red-ink line follows here, most likely a
+printer's signature-mark/catchword rather than running text; not
+transcribed. -->
+
+«II. Praedictae divisionis quotienti addatur numerus anni
+propositi.»
+
+«III. Huic summae addantur insuper 5, si annus propositus
+Gregoriana correctione anterior sit. Contra autem, si sit posterior,
+ex summa eadem subtrahantur 5 a correctione usque ad annum 1699: ab
+anno autem 1700 ad 1799 subtrahantur 6: ab anno 1800 ad 1899,
+demantur 7: 8 vero ab anno 1900 ad 2099; ut latius apud P. Meratum
+in Tabella Aequationis supra cit.»
+
+«IV. Numerus, qui ex additione numeri 5, vel ex subtractione
+(juxta dicta in praec. num. III.) emergit, dividatur per 7. Hujus
+divisionis residuum (quotiente neglecto) indicabit literam
+Dominicalem in sequenti tabella. Si vero, divisione facta, nil
+superest; ipsemet divisor 7 eam literam monstrabit in hac tabella.»
+
+```
+g | f | e | d | c | b | A
+1 | 2 | 3 | 4 | 5 | 6 | 7
+```
+
+«Quod si ex prima divisione compertum fiet juxta dicta sub n. I.,
+annum propositum esse bissextum; tunc praeter literam, cui in hac
+tabella subest numerus ille residuus, vel divisor 7 (ut dictum est
+n. IV.); accipienda est quoque litera altera, quae illam proxime in
+tabella praecedit. Atque haec diem Dominicum indicabit a Januario ad
+Festum usque S. Mathiae, seu ad 25 Februarii inclusive. Illa autem
+prior indicabit Dominicam a die 26 Februarii usque ad finem anni.»
+
+«Exemplum. Annum 1226 (quo obiit, teste S. Bonaventura S. P. N.
+Franciscus) divide per 4. Residuum 2 ostendit, cum annum fuisse
+secundum post bissextum. Quotienti autem numero 306 adde 1226: et,
+cum hic annus correctionem praecesserit, adde insuper 5. Summam
+1537 divide per 7. Divisionis residuum 4 indigitabit in supra
+posita tabella literam ejus anni Dominicalem d. Quae cum in
+Kalendario adscripta sit
+
+<!-- The stray "b" printed alone at the foot of the right column is
+almost certainly a printer's catchword (the first letter of the
+next page's text, a standard period typesetting convention), not a
+continuation of this sentence; treated as such and not transcribed
+as body text. The Dominical-letter table ("Tabella altera...") is
+again rendered as three code-block lines matching the original's
+11+9+8 cell rows; the simple "g f e d c b A / 1 2 3 4 5 6 7"
+correspondence table has no stacked cells. Continues [scan p.29]. -->
