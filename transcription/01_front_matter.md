@@ -2192,3 +2192,38 @@ Sociorum Martyrum. 1069.
 <!-- Epact values are illegible for most of days 13-23 (same
 blurring as the previous page); left blank rather than guessed.
 Continues [scan p.50] with November. -->
+
+<!-- [scan p.50, printed folio XXXIX] -->
+
+## NOVEMBER
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+|  | d | Kal. | 1 | Festum omnium Sanctorum duplex 1. Classis cum octava | 1102 |
+|  | e | iv | 2 | De octava semid. Commemoratio omnium Fidelium Defunctorum duplex minus | 1107 |
+|  | f | iii | 3 | De octava semiduplex | 1108 |
+|  | g | Prid. | 4 | S. Caroli Episcopi et Confessoris dupl. minus cum comm. octav. et B. Helenae Enselm. Virg. II. Ordinis, ac SS. Vitalis et Agricolae Mart. | 1109 |
+|  | A | Non. | 5 | B. Raynerii Confessoris I. Ordinis dupl. minus cum comm. oct. | 1111 |
+|  | b | viii | 6 | De octava semiduplex | 1111 |
+|  | c | vii | 7 | B. Bernardini a Fossa Conf. I. Ord. duplex minus cum comm. oct. | 1112 |
+|  | d | vi | 8 | Octava omnium Sanctorum dupl. minus cum comm. SS. Quatuor Coronator. Mart. Dominica II. hujus Mensis: Festum Patrocinii B. M. V. duplex majus cum commem. Dominicae. | 1113 / 1115 |
+|  | e | v | 9 | Dedicatio Basilicae Salvatoris dupl. minus cum commem. S. Theodori Mart. (Romae, et in tota Romana Prov. duplex 2. Classis cum commem. S. Theodori in Laud. tantum) | 1115 |
+|  | f | iv | 10 | S. Andreae Avellini Confessoris semiduplex. (In tota Italia, Sardinia, et insulis adjacentibus duplex minus) cum comm. S. Triphonis, Respicii, et Nymphae Mart. | 1116 |
+|  | g | iii | 11 | S. Martini Episcopi et Confess. duplex minus cum commem. S. Mennae Mart. | 1118 |
+|  | A | Prid. | 12 | S. Didaci Conf. I. Ord. duplex 2. Classis | 1121 |
+|  | b | Idib. | 13 | S. Martini I. Papae et Mart. semid. | 1125 |
+|  | c | xviii | 14 | S. Gabrielis Ferretti Confess. I. Ord. duplex minus | 1127 |
+|  | d | xvii | 15 | S. Geltrudis Virg. duplex minus | 1127 |
+|  | e | xvi | 16 | S. Agnetis Virg. Assisiensis II. Ord. duplex majus | 1128 |
+|  | f | xv | 17 | B. Salomeae Virg. duplex minus | 1129 |
+|  | g | xiv | 18 | Dedicatio Basilicarum SS. Apostol. Petri, et Pauli duplex minus | 1130 |
+|  | A | xiii | 19 | S. Elisabeth Hungar. Reg. Viduae III. Ordinis dupl. 2. Classis cum comm. S. Pontiani Papae, et Mart. in Laud. tantum. (Apud Moniales III. Regulae dupl. 1. Classis cum octava, sine comm. S. Pontiani, ut in fine Brev. 127.) | 1131 |
+|  | b | xii | 20 | S. Felicis de Valois Confessoris duplex minus | 1132 |
+|  | c | xi | 21 | Praesentatio B. M. V. dupl. majus | 1133 |
+|  | d | x | 22 | S. Caeciliae Virg. et Mart. dupl. minus | 1134 |
+|  | e | ix | 23 | S. Clementis Papae et Mart. dupl. minus cum comm. S. Felicitatis Martyris | 1137 |
+
+<!-- Epact values are illegible throughout this page at this zoom
+level (a narrow, heavily blurred left column); left blank rather
+than guessed, consistent with the previous two pages. Continues
+[scan p.51]. -->
