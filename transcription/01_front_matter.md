@@ -2522,3 +2522,82 @@ habet locum in Feriis extra Advent., Quadrag., Quatuor Temp.,
 [continues]
 
 <!-- Continues [scan p.56]. -->
+
+<!-- [scan p.56, printed folio XLV] -->
+
+(continuing De Feriis): ...Vigiliis sive cum jejunio, sive absque
+jejunio, Fer. ii. Rogat., nec non extra Feriam, in qua secundum
+Rubricas sit reponendum Officium Dominicae.
+
+2. Offic. Fer. in Advent., Quadrag., Quatuor. Temp. Vigil. et prima
+die Rogationum incipit a Matut.: in aliis vero Feriis per annum,
+inde fit de Feria, ubi desinit Offic. praecedentis diei, ita ut si
+praecedenti die fuerit Dupl., vel Semidupl., Offic. Feriae incipiat
+sequenti die a Matutin.: si praecedenti die fuerit Festum Simplex,
+de Feria fiat a Vesp. illius praecedentis diei inclusive. Similiter
+et quando in Feria iv. et vi. Quatuor Tempor. Septembr., et in Fer.
+iv. Cinerum, ac in Vigil. occurrit aliquod Fest. Simplex, de quo
+fieri debet commemor., tunc praeced. die (nisi fuerit Festum ix.
+Lect.) in Vesp. fit de Feria, ut in Psalt. sine Precibus, cum
+Oratione Dominicae praecedentis, et cum commem. Festi trium
+Lectionum in sequenti Feria occurrentis, ut dicetur infra in
+Rubrica de Concurrentia. Terminatur autem Offic. de Feria,
+subsequente Duplici, vel Semiduplici, ad Nonam: subsequente vero
+Simplici, de quo fieri debeat Offic., ad Capitul. Vesperarum, quia
+inde fit de Festo Simplici, absque ulla deinceps commemoratione
+Feriae.
+
+3. Ad Matutinum dicitur unum tantum Nocturn. cum xii. Psalmis,
+secundum ordinem Feriarum ut in Psalterio, et tribus Lectionibus, ut
+in Proprio de Tempore.
+
+4. Excipiuntur ab hoc ordinario Offic. ferialis tres Feriae majoris
+Hebdom. sanctae, et Feriae Oct. Paschae et Pentecost., in quibus fit
+Offic. ut in propriis locis ponitur.
+
+5. Quomodo ordinandum sit Offic. de Feria ad Matutinum et alias
+Horas, item de Lectionibus, et Respons., et quando dicendae sint
+Preces feriales, ac de aliis quae ad Offic. Feriae pertinent,
+habentur inferius de singulis propriae Rubricae.
+
+## VI. De Vigiliis.
+
+De Vigil. fit Offic., in omnibus Vigil. per annum, quae jejunantur,
+ubi in Kalend. annotatur haec vox Vigilia, nisi in die Vigil.
+occurrat Fest. ix. Lect. vel Octav., tunc enim in Offic. ix. Lect.
+legitur ix. Lect. de Homil. Vigil., et fit commem. de ea ad Laudes
+tantum, cum Antiph. ad Benedictus, et y. Feriae occurr. de Psalt.,
+et Oratione Vigil., praeterquam in illis Festis majoribus, quae
+inferius excipiuntur.
+
+2. Si Vigilia occurrat in Dominica, de ea fit Offic. in Sabbato,
+quod non sit impeditum Offic. ix. Lect.; quia tunc de Vigil. fit
+tantum commem., ut dictum est. Excipitur ab hac regula Vigil.
+Nativit. et Epiphan. Domini; quae si venerint in Dominica, fit de
+illis, ut in propriis rubricis dicitur. Si autem in Vigil. occurrat
+Festum solemne alicujus loci, vel ex solemnioribus infra annum,
+quae inferius in Rubrica de Commemorationibus numerantur (veluti si
+in Vigil. S. Joannis Baptistae venerit Festum Corporis Christi)
+nihil tunc prorsus, nec commem. fit de Vigil., excepta Vigil.
+Epiphan. Idem servetur quando aliqua Vigil. venerit in Advent.
+Quadrag. et Quatuor Temporibus: nulla enim in his Feriis de Vigil.
+fit commemoratio.
+
+3. Officium Vigil. incipit ad Matutinum, sicut dictum est in
+superiori Rubrica de Feriis: terminatur autem ad Nonam, quia
+Vesperae sunt de sequenti Festo.
+
+4. Offic. Vigiliae totum fit de Feria occurr., ut in Psalt., et
+tres Lect. leguntur de Homil. in Evangelium Vigiliae, ut in propriis
+locis assignatur; cum tribus Responsoriis de Feria occurrente,
+ordine in Rubrica de Respons. descripto. Dicuntur Preces feriales,
+et Commemorat. communes, aliaque omnia sicut in Feriis Advent.
+Quadrag. et Quatuor Tempor.: de quibus, et de aliis circa
+ordinandum ejus Offic. habentur inferius propriae Rubricae.
+
+5. Excipitur ab hoc ordinario Vigiliar. quae jejunantur, Vigil.
+Pentecostes, quae cum tribus Noct. sub Offic. Semidupl. celebratur,
+ut ibi, et Vigil. Nativitat. Domini, quae Noct. Feriae excepto, in
+Laudib. [continues]
+
+<!-- Continues [scan p.57]. -->
