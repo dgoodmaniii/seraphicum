@@ -2260,3 +2260,34 @@ than guessed, consistent with the previous two pages. Continues
 |  | e | xix | 14 | S. Gregorii Thaumaturgi Episcopi et Confessoris semiduplex Romae et in tota Pro- [continues] |  |
 
 <!-- Continues [scan p.52]. -->
+
+<!-- [scan p.52, printed folio XLI] -->
+
+(continuing Dec. 14): ...vincia Romana duplex minus cum comm.
+octavae, et Feriae. 620.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+|  | f | xviii | 15 | Octava Immaculatae Conceptionis B. M. Virg. duplex minus cum comm. Feriae | 621 |
+|  | g | xvii | 16 | S. Eusebii Episcopi et Mart. semiduplex cum commem. Feriae | 622 |
+| iv | A | xvi | 17 | B. Margaritae Columnae Virg. II. Ord. duplex minus cum commem. Feriae | 623 |
+| iii | b | xv | 18 | Expectatio Partus B. M. Virg. duplex majus cum commem. Feriae | 624 |
+| ii | c | xiv | 19 | B. Conradi ab Ophyda Conf. I. Ord. duplex minus cum commem. Feriae | 628 |
+| i | d | xiii | 20 | — Vigilia, de qua in Officio nihil | 629 |
+|  | e | xii | 21 | S. Thomae Apostoli duplex 2. Classis cum commemoratione Feriae | 629 |
+| xxix | f | xi | 22 |  |  |
+| xxviii | g | x | 23 | B. Nicolai Factoris Conf. I. Ord. duplex minus cum commem. Feriae | 631 |
+| xxvii | A | ix | 24 | — Vigilia | 632 |
+| xxvi | b | viii | 25 | Nativitas D. N. J. C. duplex 1. Classis cum octava | 634 |
+| 25. xxv | c | vii | 26 | S. Stephani Protomartyris duplex 2. Classis cum octava, et commem. octavae Nativitatis | 145 |
+| xxiv | d | vi | 27 | S. Joannis Apostoli, et Evangelistae duplex 2. Classis cum octava, et commemoratione duarum octavarum | 149 |
+| xxiii | e | v | 28 | SS. Innocentium Martyrum duplex 2. Classis cum octava et commemorat. trium octavarum | 152 |
+| xxii | f | iv | 29 | S. Thomae Cantuariensis Episcopi et Martyr. semiduplex. (In statu Ecclesiastico duplex minus) cum commem. 4. octavarum | 156 |
+| xxi | g | iii | 30 | De Dominica infra octava Nativitatis semid. (vel de ipsa octava) cum commemorat. 4. octavarum | 158 |
+| xx | A | Prid. | 31 | S. Silvestri I. Papae et Confessoris dupl. minus cum commem. 4. octavarum | 163 |
+
+<!-- This completes the Kalendarium (Januarius-December), closed in
+the original with a small decorative printer's ornament (a stemmed,
+shell-like device) centered below the table, reproduced here only
+as this note rather than as an image. Continues [scan p.53] with
+the next section of the front matter. -->
