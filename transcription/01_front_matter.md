@@ -1773,3 +1773,47 @@ Office text later in the book.
 two values on one line (e.g. "25. xxvi", "25. xxiv" for Feb. 4-5),
 reflecting the same dual arabic/roman "25" epact convention explained
 on p.27 and seen in the Paschal tables; reproduced as printed. -->
+
+<!-- [scan p.39, printed folio XXVIII] -->
+
+(continuing Feb. 23's entry from p.38): ...excepto Anno Bissextili
+quia tunc de Vigilia fit die 24. 696.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| v | f | vi | 24 | S. Mathiae Apostoli duplex 2. Classis | 697 |
+| iv | g | v | 25 | B. Sebastiani ab Apparitio Confessoris I. Ordinis duplex minus | 698 |
+| iii | A | iv | 26 | S. Ignatii Episcopi, et Mart. dupl. minus | 700 |
+| ii | b | iii | 27 | B. Eustochii Virg. II. Ord. dupl. minus | 701 |
+| i | c | Prid. | 28 | B. Thomae a Cora Conf. I. Ord. dupl. min. | 702 |
+
+In anno Bissextili Februarius est dierum 29. et Festum S. Mathiae
+Apostoli celebratur die 25. Februarii, et bis dicitur Sexto
+Kalendas, idest die 24. et die 25.; et littera Dominicalis, quae
+assumpta fuit in mense Januario, mutabitur in praecedentem: ut, si
+in Januario Littera Dominicalis fuerit A, mutatur in praecedentem,
+quae est g, etc. et Littera f bis servit 24. et 25.
+
+## MARTIUS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+|  | d | Kal. | 1 | B. Mathiae de Nazaraeis Virginis II. Ordinis duplex minus | 703 |
+| xxix | e | vi | 2 | S. Martinae Virg. et Martyr. semidupl. (Romae duplex minus) | 704 |
+| xxviii | f | v | 3 | S. Titi Episcopi et Confessoris duplex minus | 706 |
+| xxvii | g | iv | 4 | S. Casimiri Confessoris semidupl. cum comm. S. Lucii Papae, et Martyris | 707 |
+| xxvi | A | iii | 5 | S. Joannis Josephi Confessoris I. Ordinis duplex 2. Classis | 707 |
+| 25. xxv | b | Prid. | 6 | S. Coletae Virginis II. Ordinis duplex 2. Classis | 709 |
+| xxiv | c | Non. | 7 | S. Thomae de Aquino Confess. et Ecclesiae Doctoris duplex minus cum comm. SS. Perpetuae et Felicitatis Martyrum | 710 |
+| xxiii | d | viii | 8 | S. Joannis de Deo Confessor. dupl. minus | 711 |
+| xxii | e | vii | 9 | S. Catharinae de Bononia Virginis II. Ordinis duplex 2. Classis | 713 |
+| xxi | f | vi | 10 | SS. Quadraginta Martyr. Semiduplex | 714 |
+| xx | g | v | 11 | S. Franciscae Romanae Viduae dupl. min. | 715 |
+| xix | A | iv | 12 | S. Gregorii I. Papae Confessoris et Ecclesiae Doctoris duplex minus | 717 |
+| xviii | b | iii | 13 | B. Rogerii Confess. I. Ordinis dupl. min. | 718 |
+| xvii | c | Prid. | 14 | B. Petri de Treja Confessoris I. Ordinis duplex minus cum commemor. Translationis S. Bonaventurae Episcopi et Ecclesiae Doctoris | 719 |
+| xvi | d | Idib. | 15 | Commemoratio Sanctorum, quorum Corpora, et Reliquiae in Ecclesiis trium Ordinum sancti Patris nostri Francisci asservantur, duplex minus | 719 |
+| xv | e | xvii | 16 | B. Petri Senensis Confessoris III. Ordinis. duplex minus | 720 |
+| xiv | f | xvi | 17 | S. Patritii Episcopi et Confessoris semiduplex | 722 |
+
+<!-- Continues [scan p.40]. -->
