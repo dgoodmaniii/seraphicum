@@ -1917,3 +1917,44 @@ N. Francisci duplex majus cum commemoratione Dominicae. 779.
 | xvi | g | iii | 13 | S. Petri Regalati Confessoris I. Ordinis duplex 2. Classis | 795 |
 
 <!-- Continues [scan p.42]. -->
+
+<!-- [scan p.42, printed folio XXXI] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xv | A | Prid. | 14 | B. Francisci a Fabriano Conf. I. Ord. dupl. min. cum comm. S. Bonifacii Martyris | 796 |
+| xiv | b | Idib. | 15 | B. Benvenuti a Recineto Confessoris I. Ordinis duplex minus | 797 |
+| xiii | c | xvii | 16 | S. Joannis Nepomuceni Mart. dupl. min. | 798 |
+| xii | d | xvi | 17 | S. Paschalis Baylon Conf. I. Ord. duplex 2. Classis | 799 |
+| xi | e | xv | 18 | S. Felicis a Cantalicio Conf. Ordinis Minorum Cappucinorum duplex majus | 804 |
+| x | f | xiv | 19 | S. Ivonis Confessoris III. Ordinis duplex majus cum comm. S. Pudentianae Virg. | 805 |
+| ix | g | xiii | 20 | S. Bernardini Senensis Conf. I. Ordinis duplex 2. Classis | 807 |
+| viii | A | xii | 21 | S. Venantii Martyris duplex minus | 808 |
+| vii | b | xi | 22 | B. Humilianae Viduae III. Ord. dupl. min. | 810 |
+| vi | c | x | 23 | S. Petri Coelestini Papae et Confessoris duplex minus | 811 |
+| v | d | ix | 24 | B. Mariae Virginis Titulo Auxilium Christianorum duplex majus | 812 |
+| v | e | viii | 25 | Translatio S. P. N. Francisci duplex majus cum comm. S. Urbani Papae et Mart. | 815 |
+|  | f | vii | 26 | S. Philippi Nerii Conf. dupl. min. cum comm. S. Eleutherii Papae et Martyris. (Romae et in tota Romana Prov.) S. Philippi Nerii Conf. duplex 2. Classis cum comm. S. Eleutherii Papae et Mart. in Laud. tantum | 817 |
+|  | g | vi | 27 | S. Mariae Magdalenae de Pazzis Virginis semiduplex (sed in Italia et insulis adjacentibus duplex minus) cum comm. S. Joannis Papae et Martyris | 818 |
+|  | A | v | 28 | S. Gregorii VIII. Papae et Confessoris duplex minus | 819 |
+|  | b | iv | 29 | S. Ubaldi Episcopi et Conf. semiduplex | 820 |
+| xxii | c | iii | 30 | B. Joannis de Prado Mart. I. Ord. dupl. maj. cum comm. S. Felicis Papae et Mart. | 821 |
+| xxviii | d | Prid. | 31 | B. Gherardi a Villamagna Conf. III. Ord. dupl. min. cum comm. S. Petronillae Virg. | 822 |
+
+Feria VI. post octav. Corporis Christi: Festum SS. Cordis D. N. J.
+C. duplex majus. 824.
+
+## JUNIUS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxvii | e | Kal. | 1 | B. Jacobi a Strepa Episcopi et Confess. I. Ord. duplex minus | 829 |
+| 25. xxvi | f | iv | 2 | B. Baptistae Varani Virginis III. Ordinis duplex minus cum commemor. SS. Marcellini, Petri, atque Erasmi Martyrum | 831 |
+| xxv. xxiv | g | iii | 3 | B. Andreae de Hyspello Confessoris I. Ordinis duplex minus | 833 |
+| xxiii | A | Prid. | 4 | S. Francisci Caracciolo Confessoris duplex minus | 834 |
+| xxii | b | Non. | 5 | B. Pacifici a Ceredano Confessoris I. Ordinis duplex minus | 835 |
+
+<!-- The day-4 row's "Prid." prints slightly high, crowded against
+day 3's line, the same spacing artifact noted before; placed on its
+own row here since the Roman dating (Non. = June 5) requires it.
+Continues [scan p.43]. -->
