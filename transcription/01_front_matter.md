@@ -580,3 +580,92 @@ concedant, quam originale sumptum Sac. ejusdem Congregatio-
 <!-- continues [scan p.22]. The red "Loco [cross] Sigilli." line
 appears again here, as on p.20. -->
 
+<!-- [scan p.22, printed folio XI] -->
+
+nis, vel exemplar Typographi Cameralis authenticum, manu Secretarii
+ipsius Sacr. Congregationis firmatum, et sigillo obsignatum, ipsis
+exhibeatur. Quod exemplar in nihilo prorsus immutatum, nihilque in
+eo additum, sive detractum in eo imprimi debeat.
+
+Et si quae ausu temerario contra praesentis Decreti tenorem extra
+Urbem impressa fuerint, ultra poenas ab eadem Sac. Congregatione
+infligendas, omni prorsus fide carere voluit, et declaravit. Mandans
+propterea omnibus et singulis praedictis haereticae pravitatis
+Inquisitoribus, Patriarchis, Archiepiscopis, Episcopis, aliisque
+locorum Ordinariis, ut in sua quisque Dioecesi, vel Provincia
+sedulo pervigilent, ne quidquam contra superius disposita fiat aut
+attentetur.
+
+Utque praesens Decretum, ac omnia et singula in eo contenta, ad
+omnium etiam, quorum specialiter interesset, interest, aut inte-
+
+resse poterit, notitiam ac certam scientiam deducantur, et ne
+aliquis de illius ignorantia excipere possit; voluit pariter, ac
+jussit illud imprimi, ac typis mandari, et pro omnimodo illius
+implemento, ut praefati locorum Ordinarii in locis consuetis, sub
+poenis et censuris, contra transgressores infligendis, publicari
+curent. Die 11 Augusti 1691.
+
+Et facta de praedictis SS. D. N. Innocentio Papae XII. per me
+Secretarium relatione, Sanctitas sua praemissum Decretum approbavit,
+ac debitae executioni demandari praecepit.
+
+Die 19 Oct. ejusdem anni 1691.
+
+A. EPISC. OSTIENSIS
+CARDINALIS CYBO.
+
+Loco ✠ Sigilli.
+
+J. VALLEMANUS SAC. RIT. CONGREG.
+SECRETARIUS.
+
+<!-- This completes the second of the "Generalia Decreta Duo". The
+"A. EPISC. OSTIENSIS CARDINALIS CYBO" and "Loco [cross] Sigilli."
+lines are printed in red ink, as on previous signature blocks. The
+rest of p.22 is blank; continues [scan p.23] with a new section. -->
+
+<!-- [scan p.23, printed folio XII] -->
+
+## FR. BERNARDINUS A MONTEFRANCO
+
+### Regularis Observantiae S. P. N. Francisci
+
+Jam S. Theologiae Lector, Provinciae Seraphicae Ex-Minister,
+Ex-Custos Terrae Sanctae, etc.
+Totius Ordinis Minorum Minister Generalis, Commissarius, Visitator,
+Reformator Apostolicus, humilisque in Domino servus.
+
+Auctoritate Nobis concessa a Pio Papa VI. per suam Constitutionem
+incipientem *Religiosos Ordines*, datam die 6 Septemb. anni 1785
+utentes, vigore praesentium facultatem facimus, ad normam ejusdem
+Constitutionis, Domino Josepho Gismondi, Typographiae Tiberinae
+Urbis Directori, excudendi Breviaria parvula, quae Officium
+continent Trium Ordinum Seraphici sancti Patris nostri Francisci;
+servatis tamen de jure servandis, et facta Nobis subjectis
+facultate, ut ipsis uti possint.
+
+Datum Romae ex Aracoeli die 1. Julii anni 1857.
+
+FR. BERNARDINUS MINISTER GENERALIS.
+
+De mandato P. Suae Rmae
+
+FR. IRENAEUS A PLAN[...]
+
+*Lect. Jubilat. et Secret. Generalis Ordinis.*
+
+<!-- "FR. BERNARDINUS A MONTEFRANCO" (the heading) and "FR.
+BERNARDINUS MINISTER GENERALIS" (the signature) are printed in red
+as a stamp/facsimile-signature device, as are the words "Pio Papa"
+and the small-caps "RELIGIOSOS ORDINES" in the body text -- the
+latter is the incipit of Pius VI's 1785 bull transcribed on pp.17-20
+above, here identified by name for the first time; that earlier
+section is not retroactively amended, but the identification is
+confirmed here. The "FR. IRENAEUS A PLAN[...]" line is itself a
+faint, partly-blurred red stamp overprinting the black text below
+it; the cognomen's ending is illegible and left bracketed rather
+than guessed. Continues [scan p.24]. -->
+
+
+
