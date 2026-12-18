@@ -1153,3 +1153,76 @@ the sentence "Quae cum in Kalendario adscripta sit" (end of p.28)
 continues grammatically here as "... sit diei 4 Octobris" (the
 example being the Dominical letter and date of St. Francis's death
 in 1226, per the earlier example on p.28). Continues [scan p.30]. -->
+
+<!-- [scan p.30, printed folio XIX] -->
+
+quae est Dominica, cum e regione illius sit litera Dominicalis g.
+Ne igitur cum Judaeis conveniamus, qui Pascha celebrant die xiv.
+Lunae, sumenda est litera Dominicalis g, quae sequitur xiv. Lunam,
+nempe ea, quae e regione diei 8 Aprilis collocatur: atque eo anno
+Pascha celebrandum erit die 8 Aprilis. Item anno 1792. Epacta est
+vi., et duplex litera Dominicalis A g, cum annus ille sit
+Bissextilis. Si igitur ab Epacta vi., quae e regione diei 25
+Martii ponitur inter diem 8 Martii, et 5 Aprilis inclusive
+numerentur dies 14; cadet xiv. Luna in diem 7 Aprilis. Et quia tunc
+currit posterior litera Dominicalis, nempe g, quae post diem 7
+Aprilis, id est, post xiv. Lunam, collocata est e regione sequentis
+diei 8 Aprilis, celebrabitur pariter eo anno Pascha die 8 Aprilis.»
+
+Ceterum ut facilius omnia Festa mobilia inveniantur, compositae
+sunt duae sequentes tabulae Paschales, una antiqua, et nova altera.
+Ex antiqua ita Festa mobilia reperientur. In latere sinistro
+tabulae accipiatur Epacta currens, et in linea literarum
+Dominicalium sumatur litera Dominicalis currens, infra tamen
+Epactam currentem, ita ut si litera Dominicalis currens reperiatur
+e regione Epactae currentis, assumenda sit eadem litera
+Dominicalis proxime inferior. Nam e regione hujus literae
+Dominicalis omnia Festa mobilia continentur.
+
+«Exemplum. Anno 1786. Epacta est, * et litera Dominicalis A. Si
+igitur in tabula antiqua sumatur litera Dominicalis A, quae primo
+infra Epactam * occurrit, reperietur e regione hujus literae
+Dominica Septuagesimae die 12 Februarii, dies Cinerum 1 Martii,
+Pascha 16 Aprilis, Ascensio Domini 25 Maji, Pentecostes 4 Junii, et
+Festum Corporis Christi 15 Junii. Dominicae autem inter
+Pentecosten, et Adventum eo anno erunt 25; et Adventus
+celebrabitur die 3 Decembris. Et sic de ceteris. Item anno 1798
+Epacta est xii, et litera Dominicalis g,
+
+quae in tabula reperitur e regione Epactae xii. Quare sumenda est
+alia litera g, quae proxime infra Epactam invenitur: e regione
+cujus invenies Septuagesimam die 4 Februarii, diem Cinerum 21
+Februar., Pascha 8 Aprilis, etc.»
+
+Notandum autem est, quod quemadmodum in anno communi, cadente
+litera Dominicali e regione Epactae in tabula antiqua, sumitur
+eadem litera proxima infra Epactam, ut diximus: ita quoque in anno
+Bissextili, si alterutra duarum literarum Dominicalium, tunc
+currentium, e regione Epactae reperiatur, assumendae sunt aliae
+duae similes literae proxime inferiores, ut Festa mobilia
+inveniantur.
+
+Ex tabula vero Paschali nova ita eadem Festa mobilia reperientur.
+In cellula literae Dominicalis currentis quaeratur Epacta currens.
+Nam e directo omnia Festa mobilia deprehendentur. «Ut anno 1797 in
+cellula literae Dominicalis A, tunc currentis, e regione Epactae
+i., quae eodem anno currit, habetur Septuagesima die 12 Februarii,
+dies Cinerum 1 Martii, Pascha 16 Aprilis, etc.»
+
+Sed sive antiqua, sive nova tabula Paschali utamur, invenienda sunt
+omnia Festa Mobilia in annis Bissextilibus per literam Dominicalem
+posteriorem, quae nimirum currit post Festum S. Mathiae Apostoli;
+ne scilicet ambigamus, utra duarum literarum pro hoc, aut illo
+Festo indagando accipienda sit: ita tamen, ut Septuagesimae, et
+diei Cinerum, inventae in Januario, aut Februario, addatur unus
+dies. Quod ideo fit, quia ante diem S. Matthiae currit prior litera
+Dominicalis, quae in Kalendario posteriorem semper sequitur: post
+Festum autem S. Mathiae in Februario, licet posterior litera
+currat, additur tamen tunc dies intercalaris, ita ut dies 24
+Februar. dicatur 25, et dies 25 dicatur 26, etc. Quod si dies
+Cinerum cadat in Martium, nihil addendum est, quia tunc et litera
+posterior currit, et dies mensis propriis numeris respondent, cum
+
+<!-- Continues [scan p.31]. This page is continuous prose with no
+tables; "De Festis Mobilibus" (begun on p.29) continues through this
+page without a new heading. -->
