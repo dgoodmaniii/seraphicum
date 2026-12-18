@@ -823,3 +823,87 @@ or caption appears in the original beyond the two horizontal rules
 shown. The quoted "Modus alter..." passage is set off with
 guillemets (« ») in the original print, reproduced here literally.
 Continues [scan p.26]. -->
+
+<!-- [scan p.26, printed folio XV] -->
+
+Epactae, quot et Aurei numeri; respondebantque ipsis Aureis
+numeris ante Kalendarii correctionem eo modo, quo in hac tabella
+dispositae sunt.
+
+### Tabella Epactarum respondentium Aureis numeris ante Kalendarii correctionem.
+
+```
+Aur. num.  1.      2.      3.     4.     5.
+Epacta     xi.     xxii.   iii.   xiv.   xxv.
+
+6.       7.       8.        9.    10.   11.   12.
+vi.      xvii.    xxviii.   ix.   xx.   i.    xii.
+
+13.      14.   15.   16.      17.     18.      19.
+xxiii.   iv.   xv.   xxvi.    vii.    xviii.   xxix.
+```
+
+Quia vero Cyclus decennovennalis Aurei numeri imperfectus est, cum
+Novilunia post 19 annos Solares non praecise ad eadem loca redeant,
+ut dictum est; imperfectus etiam erit hic Cyclus 19 Epactarum.
+Quamobrem ita emendatus est, ut in posterum loco Aurei numeri, et
+dictarum 19 Epactarum, utamur 30 numeris Epactalibus ab 1 usque ad
+30 ordine progredientibus, quamvis ultima Epacta, sive quae ordine
+est trigesima, notata numero non sit, sed signo hoc, * propterea
+quod nulla Epacta esse possit 30. Variis autem temporibus ex his 30
+Epactis respondent decem et novem Aureis numeris variae decem et
+novem Epactae, prout Solaris anni ac Lunaris aequatio exposcit:
+quae quidem decem et novem Epactae progrediuntur, ut olim, per
+eumdem num. 11; adduntur que semper 12 illi Epactae, quae respondet
+Aureo num. 19, ut habeatur sequens Epacta respondens Aureo numero
+1, ob rationem paulo ante dictam. Id quod sequens tabella
+perspicuum faciet, quae continet Aureos numeros, et Epactas inter
+se respondentes «ab anno 1700 usque ad annum 1900 exclusive.»
+Quamvis autem vulgares Epactae mutentur in Martio; re ipsa tamen in
+principio anni mutandae sunt, una cum Aureo numero, in cujus locum
+hae nostrae Epactae succedunt.
+
+### «Tabella Epactarum respondentium Aureis numeris ab anno 1700 inclusive usque ad annum 1900 exclusive.»
+
+```
+Aur. num.  10.     11.    12.   13.    14.
+Epacta     ix.     xx.    i.    xii.   xxiii.
+
+15.    16.     17.      18.     19.      1.   2.
+iv.    xv.     xxvi.    vii.    xviii.   *    xi.
+
+3.       4.      5.      6.      7.      8.       9.
+xxii.    iii.    xiv.    xxv.    vi.     xvii.    xxviii.
+```
+
+Itaque si Epacta, quocumque anno proposito, invenienda sit,
+quaerendus est Aureus numerus illius anni in superiori ordine
+illius tabellae, quae illi tempori, in quo propositus annus
+continetur, congruit. Mox enim sub Aureo numero in inferiori ordine
+tabellae reperietur Epacta anni propositi, vel certe hoc signum *.
+Ubi ergo illa Epacta, vel signum * in Kalendario inventum fuerit, eo
+die Novilunium fiet. «(Quo loco est animadvertendum, quod etsi
+perpetuus Epactarum Cyclus, Kalendario Gregoriano adscriptus, ab
+Epacta XXIX. initium ducat in Kalendariis Breviariorum quorumdam;
+revera tamen ab hoc signo * debet incipere. Quapropter in
+Kalendario nostro infra posito, in quo Cyclus Epactarum ex fide
+Breviariorum, quae memorata sunt, descriptus fuit, ad Kalendas
+Januarii hoc signum * censeri debet appositum; Epacta vero XXIX.
+censeri debet adscripta diei 2 ipsius mensis; Epacta XXVIII. diei
+tertiae: atque ita porro usque ad Kalendarii finem quavis Epacta
+diei proxime sequenti apposita putanda est, ut Epactae ope, per
+Aureum numerum, ut supra dictum est, inventae, Novilunia et quae a
+Noviluniis pendent, recte in Kalendario reperiantur.)» Invenietur
+autem Aureus numerus vel ex antecedente canone, vel ex tabella
+Epactarum proposito tempori congruente, tribuendo primum Aureum
+numerum illius tabellae illi anno, a quo usus tabellae incipit, et
+secundum Aureum numerum sequenti anno, etc. Eodem modo
+
+<!-- Both headings on this page ("Tabella Epactarum...") are printed
+in faded red ink, like the headings on p.24; the second one is
+additionally set off with guillemets in the original. The two
+Aureus-numerus/Epacta correspondence tables are reproduced as
+preformatted blocks rather than Markdown tables, to preserve their
+original row groupings (5+7+7 columns on the left table, 5+7+7 on
+the right) exactly as printed, including the asterisk standing in
+for the un-numbered 30th Epacta. Continues [scan p.27]. -->
