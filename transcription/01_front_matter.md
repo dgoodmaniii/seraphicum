@@ -1686,3 +1686,47 @@ match the row's position in the sequence and its data (Indictio 2,
 consistent with 1903=1 and 1905=3), since the surrounding context
 leaves no doubt this is a printing error rather than a different
 year. Continues [scan p.37]. -->
+
+<!-- [scan p.37, printed folio XXVI] -->
+
+# KALENDARIUM
+
+## JANUARIUS
+
+Each day's entry gives: Cyclus Epactae (the Epact value under which
+that day's lunar date can be found, per the computus tables above),
+Littera Dominicalis, the day's name in the Roman calendar (Kalendae/
+Nonae/Idus counted backward), the day of the month, the feast and
+its liturgical rank, and a page number pointing to that feast's full
+Office text later in the book.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| * | A | Kal. | 1 | Circumcisio D. N. J. C. dupl. 2. Classis | 166 |
+| xxix | b | iv | 2 | Octava S. Stephani Protomart. duplex minus cum comm. 2. oct. | 173 |
+| xxviii | c | iii | 3 | Octava S. Joannis Apost. et Evang. dupl. min. cum comm. oct. SS. Innocentium | 175 |
+| xxvii | d | Prid. | 4 | Octava SS. Innocentium dupl. minus | 176 |
+| xxvi | e | Non. | 5 | Vigilia Epiphaniae semid. cum comm. S. Thelesphori Papae, et Mart. | 178 |
+| 25. xxv | f | viii | 6 | Epiphania Domini duplex 1. Classis cum oct. privil. | 182 |
+| xxiv | g | vii | 7 | De octava Epiphaniae semiduplex | 190 |
+| xxiii | A | vi | 8 | De octava semiduplex | 192 |
+| xxii | b | v | 9 | De octava semiduplex | 193 |
+| xxi | c | iv | 10 | De octava semiduplex | 195 |
+| xx | d | iii | 11 | De octava semiduplex cum comm. S. Hygini, Papae, et Mart. | 196 |
+| xix | e | Prid. | 12 | Dominica infra oct. Epiphaniae semid. | 198 |
+| xviii | f | Idib. | 13 | Octava Epiphaniae duplex minus | 201 |
+| xvii | g | xix | 14 | Festum Thriumphi SS. Nominis Jesu duplex 2. Classis cum comm. S. Felicis Presbyt. et Mart. in Laud. tantum | 632 |
+| xvi | A | xviii | 15 | S. Pauli primi Eremitae duplex minus cum comm. S. Mauri Abbatis | 638 |
+| xv | b | xvii | 16 | SS. Berardi, Petri, Accursii, Adjuti, et Othonis Mart. I. Ordinis dupl. 2. Classis | 639 |
+| xiv | c | xvi | 17 | S. Antonii Abbatis duplex minus | 641 |
+| xiii | d | xv | 18 | Cathedra S. Petri Romae duplex majus cum comm. S. Pauli Apostoli et S. Priscae Virg. et Martyris | 641 |
+| xii | e | xiv | 19 | S. Canuti Danorum Regis et Mart. semid. cum comm. SS. Marii, Marthae, Audifacis, et Abacum Martyrum | 645 |
+| xi | f | xiii | 20 | SS. Fabiani, et Sebastiani Martyrum duplex minus | 646 |
+| x | g | xii | 21 | S. Agnetis Virg. et Mart. dupl. minus. (Apud Moniales S. Clarae dupl. majus) | 647 |
+| ix | A | xi | 22 | SS. Vincentii, et Anastasii Mart. semid. (Romae et in tot. Prov. Rom. dupl. min.) | 650 |
+| viii | b | x | 23 | Desponsatio B. M. V. cum S. Joseph dupl. majus cum comm. S. Joseph, ac S. Emerentianae Virginis et Martyris | 650 |
+| vii | c | ix | 24 | S. Timothei Ep. et Mart. dupl. min. | 653 |
+| vi | d | viii | 25 | Conversio S. Pauli Apostoli dupl. majus cum comm. S. Petri Apostoli | 654 |
+| v | e | vii | 26 | S. Polycarpi Ep. et Mart. dupl. minus. | 658 |
+
+<!-- Continues [scan p.38] with the rest of January. -->
