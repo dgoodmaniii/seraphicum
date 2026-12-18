@@ -669,3 +669,75 @@ than guessed. Continues [scan p.24]. -->
 
 
 
+
+<!-- [scan p.24, printed folio XIII] -->
+
+## De Anno et Ejus Partibus
+
+Annus menses habet duodecim, hebdomadas duas et quinquaginta, et
+diem unum: dies vero trecentos sexaginta quinque, et fere sex
+horas; tanto enim temporis intervallo Sol Zodiacum perlustrat.
+Quater autem sex horae singulis quaternis annis diem constituunt:
+hinc annus ille Intercalaris, Bissextus, vel Bissextilis dicitur.
+
+### De Anni correctione, ejusque necessitate, ac Kalendario Gregoriano.
+
+Quod dictum est, Annum continere trecentos et sexagintaquinque
+dies, et fere sex horas, intelligendum est, sex horas non esse
+integras, cum ad earum complementum aliqua minuta deficiant.
+
+Ex quorum minutorum neglectu progressum est, ac si annus ultra dies
+365 contineret integras sex horas; et factum est, ut minuta, quae
+ultra debitam quantitatem annis singulis tribuebantur, tractu
+temporis ita excreverint, ut invicem juncta constituerint dies
+decem, qui causam dederunt, ut Aequinoctium vernum sedem suam
+mutaverit.
+
+Cui malo occurrens Gregorius XIII. non solum Aequinoctium vernum
+restituit in pristinam sedem, a qua jam a Concilio Nicaeno decem
+circiter diebus in anno correctionis 1582 praecedendo recesserat,
+quod a Concilio ad xii. Kalendas Aprilis fuerat constitutum; et xiv.
+Lunam Paschalem suo in loco reposuit: sed viam quoque tradidit, et
+rationem, qua caveretur, ut in posterum et Aequinoctium vernum, et
+xiv. Luna Paschalis a propriis sedibus nunquam removerentur.
+
+Ut enim Aequinoctium vernum ad xii. Kalend. Aprilis restitueretur,
+statuit, ut dicti decem dies in mense Octobr. ipsius an. 1582
+eximerentur, ut post quartam diem Octobr. S. Francisco sacram
+sequens dies non esset quinta, sed decima quinta Octobris. Et ita
+error, qui in praeteritum tot annorum circulis irrepserat, in
+momento temporis fuit correctus.
+
+Ut autem in posterum idem error vitaretur, ne a xii. Kalendas
+Aprilis Aequinoctium vernum recederet; statuit idem Gregorius,
+Bissextum quarto quoque anno (uti mos est) continuari debere,
+praeterquam in centesimis annis, qui quamvis Bissextiles antea
+semper fuerint, qualem etiam esse voluit annum 1600 anno
+correctionis proximum, post eum tamen, qui deinceps consequerentur,
+centesimi non omnes Bissextiles essent, sed in quadrigentis
+quibusque annis primi quique tres centesimi sine Bissexto
+transigerentur; quartus vero quisque centesimus esset Bissextilis:
+ita ut anni 1700, 1800, 1900. Bissextiles non sint, anno vero 2000
+more consueto dies Bissextus intercaletur, Februario dies 29
+continente: idemque ordo intermittendi intercalandique Bissextum
+diem, in quadrigentis quibusque annis perpetuo conservaretur.
+
+### Quatuor Tempora.
+
+Quatuor Tempora celebrantur quarta, et sexta Feria, ac Sabbato post
+tertiam Dominicam Adventus, post primam Dominicam Quadragesimae,
+post Dominicam Pentecostes, post Festum Exaltationis S. Crucis.
+
+### Nuptiae quando celebrari non possint, juxta Decretum Concilii Tridentini.
+
+A Dominica prima Adventus usque in diem Epiphaniae, et a Feria iv.
+Cinerum usque in Octavam Paschatis inclusive, sancta Synodus
+solemnitates Nuptiarum prohibet. In aliis vero temporibus Nuptias
+solemniter celebrari permittit.
+
+<!-- The main heading "DE ANNO ET EJUS PARTIBUS" and the three
+sub-headings ("De Anni correctione...", "Quatuor Tempora.",
+"Nuptiae quando...") are all printed in a faded reddish ink; the
+sub-headings in particular are blurred in the scan, and "ejusque
+necessitate" in the first sub-heading is a confident reconstruction
+of a smudged word, not a crisp read. Continues [scan p.25]. -->
