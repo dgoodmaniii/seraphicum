@@ -3741,3 +3741,76 @@ omissis aliis, quae sunt assignatae [continues]
 
 <!-- The running header on this page prints in red ink. Continues
 [scan p.72]. -->
+
+<!-- [scan p.72, printed folio LXI] -->
+
+(continuing De Lectionibus): ...praecedenti Hebdomadae. Quid autem
+observandum sit cum Mensis, cui quinque Dominicae assignantur, non
+habuerit nisi quatuor, in propriis locis notatur.
+
+9. Lectiones de Scriptura positae in Communi Sanctorum leguntur in
+Festis, ubi assignantur in Proprio Sanctorum per annum. Rursus
+quando aliquod Festum in propria Ecclesia solemniter celebratur.
+Item quando aliquod Festum novem Lectionum occurrit in Quadrag. et
+Quat. Temporibus; in secunda Feria Rogat. et in Vigilia
+Ascensionis, in quibus Feriis in Officio de Tempore non assignantur
+Lectiones de Script. sed de Homil. tunc enim in Festis recurrendum
+est ad Lectiones de Scriptura positas in Communi Sanctorum. Quod si
+in aliquibus ex supradictis Feriis occurrat dies Oct. alicujus
+Festi habentis Octav. tunc in primo Noct. diei Octavae repetantur
+Lectiones, quae in primo Nocturno Festi lectae fuerunt: si vero
+occurrat dies infra Octav. tunc sumantur de Communi. Aliae Lectiones
+secundi et tertii Nocturni positae in Communi Sanctorum, similiter
+leguntur, quando in proprio Sanctorum assignantur, et quando in
+aliqua Ecclesia aliquod Festum celebratur cum ix. Lectionibus, quia
+in ea est solemne, aut consuetum in ea celebrari; quod proprias et
+approbatas de Festo Lectiones non habuerit.
+
+10. Lectiones primi Noctur. leguntur cum titulo libri, ex quo
+sumuntur, nisi aliter in propriis locis notetur. Lectiones etiam
+ii. Noct. quando sunt ex aliquo Sermone, vel Tractatu, leguntur cum
+titulo, et nomine Auctoris, alias minime. Et similiter in tertio
+Noct. praeponitur titulus Auctoris, cujus est Homilia.
+
+11. In fine cujusque Lect. dicitur, *Tu autem, Domine, miserere*
+... et respondetur, *Deo gratias.* Quod etiam fit in Lect.
+brevibus in principio Complet. et in fine Primae post *Pretiosa,*
+praeterquam in triduo majoris Hebdom. ante Pascha, et in Offic.
+Defunct. ut suis locis ponitur.
+
+## XXVII. De Responsoriis post Lectiones.
+
+Responsoria dicuntur ad Matutinum post Lectiones, idest, post
+quamlibet Lectionem dicitur unum Responsorium, ut infra.
+
+2. In Festis ix. Lect. (praeterquam in Festo SS. Innocentium,
+quando non venerit in Dominica) et in Dominicis ab Octav. Paschae
+inclusive, usque ad Advent. exclusive, et a Dominica infra Octav.
+Nativ. inclusive, usque ad Septuag. exclusive, dicuntur octo tantum
+Respons. Et in fine tertii, sexti, et octavi, dicitur *Gloria
+Patri,* cum repetitione partis Respons. quod regulare est in fine
+ultimi Responsorii cujuslibet Nocturni, tam in Officio novem, quam
+trium Lect. excepto tempore Passionis, quo tempore loco *Gloria
+Patri,* repetitur Responsorium a principio: excepto etiam Officio
+Defunct. cujus loco dicitur, *Requiem aeternam,* etc. Qui Versus,
+*Gloria Patri,* quibusdam diebus dicitur in primo Responsorio, ut
+in propriis locis annotatur. Post nonam Lectionem praedictis
+diebus, quando octo tantum dicuntur Responsoria, immediate dicitur
+Hymnus, *Te Deum.*
+
+3. In Dominicis Adv. et in Dominicis a Septuagesima usque ad
+Dominicam Palmarum inclusive, et in triduo ante Pascha, dicuntur
+novem Responsoria, quia tunc non dicitur, *Te Deum.*
+
+4. In Offic. autem trium Lectionum, quando fit de Festo, et in
+Feriis temporis Pasch. quod est inter Dominicam in Albis, et
+Ascens. (excepta Feria ii. Rogationum,) in qua ponitur iii. R.
+dicuntur duo Responsoria, quia post iii. Lect. dicitur, *Te Deum.*
+Quae Responsoria in Festis sumuntur de Communi Sanctorum: et in
+dictis Fer. temporis Paschalis, quando alia propria non
+assignantur, sumuntur de Dominica, in qua primo sunt posita, hoc
+ordine: Secunda, et quinta Feria, primum, et secundum Respons. i.
+Noct. Fer. iii. et vi. primum, et secundum Responsorium ii. Noct.
+Fer. iv. primum, et secundum Responsorium tertii Noct.
+
+<!-- Continues [scan p.73]. -->
