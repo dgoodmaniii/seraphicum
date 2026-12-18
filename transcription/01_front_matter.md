@@ -1958,3 +1958,35 @@ C. duplex majus. 824.
 day 3's line, the same spacing artifact noted before; placed on its
 own row here since the Roman dating (Non. = June 5) requires it.
 Continues [scan p.43]. -->
+
+<!-- [scan p.43, printed folio XXXII] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxi | c | viii | 6 | S. Norberti Episcopi et Confessoris duplex minus | 835 |
+| xx | d | vii | 7 |  |  |
+| xix | e | vi | 8 |  |  |
+| xviii | f | v | 9 | — SS. Primi et Feliciani Martyr. simpl. | 836 |
+| xvii | g | iv | 10 | S. Margaritae Reginae Scotiae Viduae semiduplex | 836 |
+| xvi | A | iii | 11 | S. Barnabae Apostoli duplex majus | 837 |
+| xv | b | Prid. | 12 | B. Guidi Confessoris I. Ordinis duplex majus cum comm. SS. Basilidis, Cyrini, Naboris, et Nazarii Martyrum | 839 |
+| xiv | c | Idib. | 13 | S. Antonii de Padua Confessoris I. Ord. duplex 2. Class. cum oct. | 840 |
+| xiii | d | xviii | 14 | S. Basilii Episcopi et Confessoris duplex minus cum commem. oct. S. Antonii | 845 |
+| xii | e | xvii | 15 | S. Joannis a S. Facundo Confessoris duplex minus cum commemorat. oct. ac SS. Viti, Modesti, atque Crescentiae Martyr. | 846 |
+| xi | f | xvi | 16 | De oct. semiduplex | 848 |
+| x | g | xv | 17 | De octava semiduplex | 849 |
+| ix | A | xiv | 18 | De oct. semiduplex cum comm. SS. Marci, et Marcelliani Mart. | 850 |
+| viii | b | xiii | 19 | B. Michelinae Viduae III. Ordinis duplex minus cum commem. octav. et SS. Gervasii, et Protasii Martyrum | 852 |
+| vii | c | xii | 20 | Octava S. Antonii duplex minus cum comm. S. Silverii Papae, et Martyris | 854 |
+| vi | d | xi | 21 | S. Aloysii Gonzagae Confess. dupl. min. | 855 |
+| v | e | x | 22 | S. Julianae Virginis duplex minus cum comm. S. Paulini Episcopi, et Confessoris | 857 |
+| iv | f | ix | 23 | — Vigilia | 859 |
+| iii | g | viii | 24 | Nativitas S. Joannis Baptistae duplex 1. Classis cum octav. | 860 |
+| ii | A | vii | 25 | S. Gulielmi Abbatis duplex minus cum comm. octavae. (Romae et in tota Romana Provincia S. Gallicani Mart. duplex minus in fine Brev. cum comm. octavae.) | 864 |
+| i | b | vi | 26 | SS. Joannis et Pauli Martyrum duplex minus cum comm. octav. | 865 |
+|  | c | v | 27 | B. Benvenati Confessoris I. Ordinis duplex majus cum comm. oct. | 867 |
+| xxix | d | iv | 28 | S. Leonis II. Papae et Conf. semid. cum comm. oct. et vigil. | 867 |
+| xxviii | e | iii | 29 | SS. Petri et Pauli Apostolorum dupl. 1. Classis cum octav. | 868 |
+| xxvii | f | Prid. | 30 | Commemoratio S. Pauli Apostoli duplex minus cum commem. S. Petri Apost. et oct. S. Joannis | 872 |
+
+<!-- Continues [scan p.44] with Julius. -->
