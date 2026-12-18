@@ -1730,3 +1730,46 @@ Office text later in the book.
 | v | e | vii | 26 | S. Polycarpi Ep. et Mart. dupl. minus. | 658 |
 
 <!-- Continues [scan p.38] with the rest of January. -->
+
+<!-- [scan p.38, printed folio XXVII] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| iv | f | vi | 27 | S. Joannis Chrysostomi Episcopi, Conf. et Eccl. Doct. duplex minus | 659 |
+| iii | g | v | 28 | B. Matthaei ab Agrigento Episcopi, et Conf. I. Ord. duplex minus cum comm. S. Agnetis secundo | 661 |
+| ii | A | iv | 29 | S. Francisci Salesii Episcopi, et Confessoris duplex minus | 662 |
+| i | b | iii | 30 | S. Hyacinthae de Mariscottis Virginis III. Ord. duplex 2. Classis | 663 |
+|  | c | Prid. | 31 | B. Ludovicae de Albertonibus Viduae III. Ordinis duplex minus | 664 |
+
+## FEBRUARIUS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxix | d | Kal. | 1 | B. Andreae de Comitibus. Conf. I. Ord. duplex majus | 666 |
+| xxviii | e | iv | 2 | Purificatio B. M. Virg. duplex 2. Classis | 667 |
+| xxvii | f | iii | 3 | B. Odorici Conf. I. Ord. duplex minus cum comm. S. Blasii Episcopi, et Mart. | 670 |
+| 25. xxvi | g | Prid. | 4 | S. Joseph a Leonissa Conf. Ordinis Cappucinorum duplex majus | 672 |
+| 25. xxiv | A | Non. | 5 | BB. Petri-Baptistae, et Soc. Mart. Japponensium I. et III. Ord. duplex 2. Classis | 673 |
+| xxiii | b | viii | 6 | S. Agathae Virg. et Mart. duplex minus cum comm. S. Dorotheae Virg. et Mart. | 674 |
+| xxii | c | vii | 7 | B. Antonii de Stronconio Confessoris I. Ordinis, duplex majus | 676 |
+| xxi | d | vi | 8 | S. Joannis de Matha Conf. dupl. minus | 677 |
+| xx | e | v | 9 | S. Apolloniae Virg. et Mart. dupl. minus | 679 |
+| xix | f | iv | 10 | S. Scholasticae Virginis duplex minus | 679 |
+| xviii | g | iii | 11 | B. Joannae Valesiae Viduae dupl. majus | 680 |
+| xvii | A | Prid. | 12 | S. Petri Nolasco Conf. dupl. minus | 681 |
+| xvi | b | Idib. | 13 | B. Viridianae Virg. III. Ord. dupl. minus | 682 |
+| xv | c | xvi | 14 | S. Andreae Corsini Episcopi et Conf. duplex minus cum comm. S. Valentini Presbyteri, et Martyris | 682 |
+| xiv | d | xv | 15 | S. Romualdi Abbatis dupl. minus cum comm. Translationis S. Antonii Patavini, ac SS. Faustini, et Jovitae Martyrum | 683 |
+| xiii | e | xiv | 16 | B. Philippae Mareriae Virginis II. Ordinis duplex minus | 684 |
+| xii | f | xiii | 17 | S. Hilarii Episcopi, Confessoris et Eccl. Doct. duplex minus | 686 |
+| xi | g | xii | 18 | S. Marcelli Papae, et Mart. semiduplex cum comm. S. Simeonis Episcopi et Mart. | 687 |
+| x | A | xi | 19 | S. Conradi Conf. III. Ord. dupl. majus | 688 |
+| ix | b | x | 20 | S. Raymundi de Pennafort Conf. semid. | 689 |
+| viii | c | ix | 21 | S. Angelae Mericiae Virginis III. Ord. duplex minus | 691 |
+| vii | d | viii | 22 | S. Margaritae de Cortona Poenitentis III. Ord. duplex 2. Classis | 692 |
+| vi | e | vii | 23 | Cathedra S. Petri Antiochiae dupl. majus cum comm. S. Pauli Apostoli et Vigiliae, excepto [continues] |  |
+
+<!-- Continues [scan p.39]. Note the Epacta column sometimes carries
+two values on one line (e.g. "25. xxvi", "25. xxiv" for Feb. 4-5),
+reflecting the same dual arabic/roman "25" epact convention explained
+on p.27 and seen in the Paschal tables; reproduced as printed. -->
