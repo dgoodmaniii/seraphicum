@@ -3275,3 +3275,78 @@ Versus, Antiph. ad Canticum Benedictus, cum eodem Cantico, et
 Oratio, omnia pro qualitate Offic. de Temp. vel de Festo.
 
 <!-- Continues [scan p.66]. -->
+
+<!-- [scan p.66, printed folio LV] -->
+
+(continuing De Laudibus): 3. Preces, quando dicendae sunt,
+dicuntur ante primam Orationem, commemorat. vero de Cruce, de S.
+Maria, de Apostolis, de Patrono, et de Pace, similiter quando
+dicendae sunt, dicuntur post Orat. nisi alia comm. Festi Simplicis
+occurrat, quae semper praedictas commemorat. praecedit, de quibus
+in propriis Rubr. dicitur.
+
+4. Ante Orationem dicitur *Dominus vobiscum,* et *Oremus.* Post
+ult. Orationem repetitur, *Dominus vobiscum:* deinde *Benedicamus
+Domino,* et V. *Fidelium animae,* *Pater noster,* *Dominus det
+nobis suam pacem,* et Antiph. B. M. ut habetur in fine Complet., si
+tunc discedendum sit a Choro: alioquin in fine ultimae Horae, nisi
+sequatur Missa, vel Offic. Defunct. vel Psalmi Poenitentiales, aut
+Litaniae, ut in propria Rubrica dicetur.
+
+## XV. De Prima.
+
+Ad Primam, *Pater noster, Ave Maria, Credo,* secreto, *Deus in
+adjutorium,* etc. Hymnus, *Jam lucis orto sidere.* Deinde inchoatur
+Antiphona, quae convenit. Sumuntur autem Antiphonae in Festis ad
+omnes Horas ex Laudibus per ordinem, quarta praetermissa, ut
+dicetur infra in Rubr. de Antiphonis. Postea dicuntur Psalmi, qui in
+Dominicis et Feriis dicuntur, ut in Psalterio. In Festis autem, et
+tempore Paschali, tres tantum, ut etiam ibi annotatur.
+
+2. Post Antiphonam dicitur Capitulum, *Regi saeculorum.* In
+feriali Offic. extra tempus Paschale, dicitur Capitulum, *Pacem.*
+Deinde Responsor. breve, *Christe Fili Dei vivi,* etc. post Respons.
+brev. in Offic. Duplici, et infra Octav. statim dicitur Oratio,
+*Domine Deus omnipotens.* In alio Offic. dicitur, *Qui nos ad
+principium,* cum reliquis Precibus, omnia ut in Psalt. ad Vers.
+autem, *Adjutorium,* Hebdomad. signat se signo Crucis, a fronte ad
+pectus. Quando aliquis solus recitat Offic. semel tantum dicit,
+*Confiteor,* omissis illis verbis, *Tibi Pater,* vel *vobis
+fratres,* et *Te pater,* et *vos fratres,* et similiter dicit,
+*Misereatur nostri,* ... *peccatis nostris,* *perducat nos,* quod
+etiam servatur ad Completorium. In feriali Offic. quando dictae sunt
+Preces, ad Laudes, adduntur aliae Preces, ut ibidem in Psalterio.
+
+3. Post Orationem Primae, vel si dicatur Offic. B. Mariae post
+illius Orationem, dicto *Benedicamus,* in Choro legitur
+Martyrologium: deinde dicitur, *Pretiosa,* cum reliquis: quae etiam
+dicuntur ab iis, qui extra Chorum non legerint Martyrologium. In
+fine ad Absolutionem Capituli, in Festis et aliquibus diebus pro
+Lect. brevi dicitur Capitulum Nonae, si adsit proprium, alioquin de
+Communi: alio tempore tam in Dominicis, quam Feriis, Lectio brevis
+Offic. illius temporis in Psalterio assignata.
+
+## XVI. De Horis, Tertia, Sexta, et Nona.
+
+Ad Tertiam, Sextam, et Nonam, ante singulas Horas dicitur, *Pater
+noster, Ave Maria, Deus in adjutorium,* Hymnus, et Psalmi, ut in
+Psalterio: Antiph. secundum Offic. qualitatem ordine, quo supra.
+Dictis Psalmis et Antiphona, dicitur Capitul. et R. br. pro qualitate
+Officii, quae in Dominicis et Feriis, quando non habentur propria
+in Proprio de Tempore, dicuntur ut in Psalterio in Festis, si in
+Proprio Sanctorum non sint propria, sumuntur de Communi. Post R.
+breve dicitur *Dominus vobiscum,* et Oratio, quae habetur in Proprio
+de Temp., si autem fit de Sancto, ut in proprio Sanctorum alioquin
+ut in Communi:
+
+2. Post Orationem repetitur, *Dominus vobiscum,* et dicitur
+*Benedicamus Domino,* *Fidelium animae,* et *Pater noster,* secreto:
+ut infra in Rubricis de Oratione Dominica explicatur.
+
+## XVII. De Vesperis.
+
+Ad Vesperas, *Pater noster, Ave Maria, Deus in adjutorium,* etc.
+Deinde dicuntur quinque Psalmi cum quinque Antiph. ut in Pro-
+[continues]
+
+<!-- Continues [scan p.67]. -->
