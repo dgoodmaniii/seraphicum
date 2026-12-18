@@ -2060,3 +2060,33 @@ catchword, not body text. Continues [scan p.45]. -->
 appears blank between "Non." on day 5 and "iv" on day 10); supplied
 here from the unbroken viii-vii-vi-[v]-iv-iii sequence visible on
 the surrounding rows. Continues [scan p.46]. -->
+
+<!-- [scan p.46, printed folio XXXV] -->
+
+(continuing Aug. 11): ...comm. oct. S. Laurentii, ac SS. Tiburtii,
+et Susannae Martyrum. 955.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xiii | g | Prid. | 12 | S. Clarae Virg. Omnium Clarissarum Institutricis dupl. 1. Classis cum octav. | 956 |
+| xii | A | Idib. | 13 | B. Petri a Molleano Conf. I. Ord. dupl. min. cum comm. oct. S. Clarae, et S. Laurentii, ac SS. Hyppoliti et Cassiani Mart. | 960 |
+| xi | b | xix | 14 | B. Sanctes de Monte Fabrorum Conf. I. Ord. dupl. min. cum comm. oct. S. Clarae, S. Laurentii, et Vig., ac S. Eusebii Conf. | 962 |
+| x | c | xviii | 15 | Assumptio B. M. V. dupl. 1. Class. cum oct. Dominica infra oct. Assumpt.: S. Joachim Patr. B. M. V. dupl. majus cum comm. Dominicae et octav. | 963 / 966 |
+| ix | d | xvii | 16 | S. Rochi Conf. III. Ordinis dupl. majus cum comm. trium oct. Assumpt., S. Clarae, et S. Laurentii | 968 |
+| viii | e | xvi | 17 | Octava S. Laurentii duplex minus cum comm. duar. octav. | 969 |
+| vii | f | xv | 18 | S. Helenae Imperat. Vid. dupl. min. cum comm. duarum oct. et S. Agapiti Martyris | 971 |
+| vi | g | xiv | 19 | S. Ludovici Ep. et Conf. I. Ord. duplex 2. Classis cum comm. trei oct. S. Clarae tantum | 972 |
+| v | A | xiii | 20 | S. Bernardi Abb. et Eccl. Doct. duplex minus cum comm. oct. Assumpt. | 974 |
+| iv | b | xii | 21 | S. Joannae Franciscae Fremiot de Chantal Vid. duplex minus cum comm. oct. | 973 |
+| iii | c | xi | 22 | Octava Assumptionis B. M. V. duplex minus cum comm. SS. Timothei, Hippolyti et Symphoriani Mart. Dominica post Oct. Assumpt.: Festum Purissimi Cordis B. M. V. dupl. majus. | 976 / 978 |
+| ii | d | x | 23 | S. Philippi Benitii Conf. duplex minus cum comm. Vigiliae | 981 |
+| i | e | ix | 24 | S. Bartholomaei Apost. duplex 2. Classis (Romae, ubi celebratur die 25., hodie fit de S. Hyacintho Conf.) cum comm. Vigiliae | 982 |
+|  | f | viii | 25 | S. Ludovici Reg. Franciae Conf. III. Ord. dupl. 2. Classis. (Romae et alibi celebr. die 26.) In III. Ord. extra Claustra dup. 1. Class. cum octav. ut in fine Brev. 124 | 983 |
+| xxvii | g | vii | 26 | S. Hyacinthi Conf. dupl. min. cum comm. S. Zephyrini Papae et Mart. | 985 |
+| xxvi | A | vi | 27 | S. Josephi Calasantii Conf. dupl. minus | 986 |
+| xxv | b | v | 28 | S. Augustini Ep. Conf. et Eccl. Doct. duplex minus cum comm. S. Hermetis Mart. | 988 |
+| xxv | c | iv | 29 | Decollatio S. Joannis Bapt. dupl. majus cum comm. S. Sabinae Mart. | 989 |
+| 25. xxv | d | iii | 30 | S. Rosae Limanae Virg. dupl. minus cum comm. SS. Felicis et Adaucti Mart. | 991 |
+| xxiv | e | Prid. | 31 | S. Raymundi Nonnati Conf. dupl. minus | 992 |
+
+<!-- Continues [scan p.47] with September. -->
