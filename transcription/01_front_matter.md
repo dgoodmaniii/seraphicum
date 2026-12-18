@@ -1873,3 +1873,47 @@ row on p.35 -- and is assigned to day 26 per the cycle, not
 transcribed as a separate entry. Ferial days with no proper Office
 of note are left blank, matching the original. Continues [scan
 p.41]. -->
+
+<!-- [scan p.41, printed folio XXX] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xi | c | xiv | 18 | B. Andreae Hibernon Confessoris I. Ordinis duplex minus | 764 |
+| x | d | xiii | 19 | B. Conradi ab Asculo Confessoris I. Ordinis duplex minus | 766 |
+| ix | e | xii | 20 |  |  |
+| viii | f | xi | 21 | S. Anselmi Episcopi, Confessoris et Ecclesiae Doctor. duplex minus | 767 |
+| vii | g | x | 22 | SS. Soteris et Caji Pontificum et Martyrum semiduplex | 768 |
+| vi | A | ix | 23 | B. Aegydii Confessoris I. Ord. dupl. min. | 768 |
+| v | b | viii | 24 | S. Fidelis Martyris Ordinis Minorum Capuccinorum duplex majus | 770 |
+| iv | c | vii | 25 | S. Marci Evangelistae duplex 2. Classis | 771 |
+| iii | d | vi | 26 | SS. Cleti et Marcellini Pontificum et Martyrum semiduplex | 772 |
+| ii | e | v | 27 | B. Jacobi a Bitecto Confessoris I. Ord. dupl. minus | 773 |
+| i | f | iv | 28 | B. Lucii Confessoris III. Ordinis duplex majus cum commemor. S. Vitalis Martyris | 773 |
+|  | g | iii | 29 | S. Petri Martyris duplex minus | 774 |
+| xxix | A | Prid. | 30 | S. Catharinae Senensis Virg. dupl. min. | 775 |
+
+Dominica tertia post Pascha: Festum Patrocinii S. Joseph Sponsi B.
+M. V. duplex 2. Classis cum comm. Dominicae. 775.
+
+Dominica quinta post Pascha: Dedicatio Basilicae Assisiensis S. P.
+N. Francisci duplex majus cum commemoratione Dominicae. 779.
+
+## MAJUS
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxviii | b | Kal. | 1 | SS. Philippi et Jacobi Apostol. duplex 2. Classis | 780 |
+| xxvii | c | vi | 2 | S. Athanasii Episcopi, Confessoris et Ecclesiae Doctoris duplex minus | 781 |
+| xxvi | d | v | 3 | Inventio S. Crucis dupl. 2. Class. cum comm. SS. Alexandri, Eventii, Theoduli Martyrum, ac S. Juvenalis Episcopi et Confessoris in Laud. tantum | 783 |
+| 25. xxv | e | iv | 4 | S. Monicae Viduae duplex minus | 787 |
+| xxiv | f | iii | 5 | S. Pii V. Papae et Conf. duplex minus | 788 |
+| xxiii | g | Prid. | 6 | S. Joannis ante Portam Latinam duplex majus | 789 |
+| xxii | A | Non. | 7 | S. Stanislai Episcopi et Mart. dupl. min. | 790 |
+| xxi | b | viii | 8 | Apparitio S. Michaelis Archangeli duplex majus | 794 |
+| xx | c | vii | 9 | S. Gregorii Nazianzeni Episcopi Confess. et Eccles. Doct. duplex minus | 792 |
+| xix | d | vi | 10 | S. Antonini Episcopi et Conf. dupl. min. cum comm. SS. Gordiani et Epimachi Mart. | 792 |
+| xviii | e | v | 11 | S. Georgii Martyris semiduplex | 793 |
+| xvii | f | iv | 12 | SS. Nerei, Achillei, Domitillae Virginis, atque Pancratii Martyrum semiduplex | 794 |
+| xvi | g | iii | 13 | S. Petri Regalati Confessoris I. Ordinis duplex 2. Classis | 795 |
+
+<!-- Continues [scan p.42]. -->
