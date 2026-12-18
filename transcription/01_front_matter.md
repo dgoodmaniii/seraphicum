@@ -2116,3 +2116,42 @@ et Susannae Martyrum. 955.
 | vii | A | xv | 17 | Impressio Sacrorum Stigmatum in Corpore S. P. N. Francisci dupl. 2. Classis | 1021 |
 
 <!-- Continues [scan p.48]. -->
+
+<!-- [scan p.48, printed folio XXXVII] -->
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+|  | b | xiv | 18 | S. Josephi a Cupertino Confess. Ord. Conv. duplex minus | 1024 |
+|  | c | xiii | 19 | SS. Januarii Episcopi et Socior. Martyrum duplex minus | 1027 |
+|  | d | xii | 20 | SS. Eustachii, et Socior. Mart. duplex minus cum comm. Vigil. | 1028 |
+|  | e | xi | 21 | S. Matthaei Apost. et Evang. duplex 2. Classis | 1029 |
+|  | f | x | 22 | S. Thomae de Villanova Conf. duplex minus cum comm. SS. Mauritii et Sociorum Martyrum | 1031 |
+|  | g | ix | 23 | Inventio Corporis S. Clarae Virg. duplex minus cum comm. S. Theclae Virginis et Martyris | 1032 |
+|  | A | viii | 24 | S. Pacifici a S. Severino Conf. I. Ord. dupl. 2. Classis | 1037 |
+| xxix | b | vii | 25 | Festum B. M. V. de Mercede duplex majus | 1038 |
+| xxviii | c | vi | 26 | B. Luciae Virginis III. Ordinis duplex minus cum comm. SS. Cypriani, et Justinae Martyrum | 1039 |
+| xxvii | d | v | 27 | S. Elzearii Conf. III. Ord. dupl. majus | 1040 |
+| xxvi | e | iv | 28 | B. Bernardini de Feltria Conf. I. Ordinis duplex minus | 1042 |
+| 25. xxv | f | iii | 29 | Dedicatio S. Michaelis Arcangeli duplex 2. Classis | 1043 |
+| xxiv | g | Prid. | 30 | S. Hieronymi Presbyteri Conf. et Eccl. Doct. duplex minus | 1047 |
+
+## OCTOBER
+
+Dominica, quae vel occurrit in Kalendis, vel prima est post
+Kalendas Octobris: Solemnitas SS. Rosarii B. M. V. duplex majus cum
+comm. Dominicae. 1049.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+| xxii | A | Kal. | 1 | B. Ludovicae a Sabaudia Viduae II. Ordinis duplex minus cum comm. S. Remigii Episcopi et Confessoris | 1050 |
+| xxi | b | vi | 2 | SS. Angelorum Custodum dupl. min. | 1051 |
+| xx | c | v | 3 | SS. Cosmae et Damiani Martyrum semidupl. cum commemorat. Vigiliae S. P. N. Francisci, et Translationis S. Clarae Virg. | 1055 |
+| xix | d | iv | 4 | S. P. N. Francisci Confess. Trium Ordinum Fundatoris duplex 1. Classis cum octava | 1057 |
+|  | e | iii | 5 | B. Joannis a Prima Confessoris I. Ordinis duplex minus cum commem. octavae S. P. N. Francisci, ac SS. Placidi et Socior. Mart. | 1063 |
+|  | f | Prid. | 6 | S. Brunonis Confessoris duplex minus cum commem. octavae. (In Prov. Rom. octav. S. Michaelis Archang. duplex minus cum comm. octav. S. P. N. Francisci. Vide in fine Brev. 135.) | 1064 |
+|  | g | Non. | 7 | S. Henrici Imperatoris et Confessoris semi- [continues] |  |
+
+<!-- The Epacta column is heavily blurred for most of this page
+(days 18-24 of September, and several October rows); left blank
+rather than guessed where no digit was legible even at high zoom.
+Continues [scan p.49]. -->
