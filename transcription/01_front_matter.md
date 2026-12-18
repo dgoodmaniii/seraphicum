@@ -3199,3 +3199,79 @@ exultemus, Pater noster, Ave Maria, Credo, Exaudi, Benedictione
 perpetua) are printed in red ink in the original and are set in
 italics here to mark them, rather than reproducing the color.
 Continues [scan p.65]. -->
+
+<!-- [scan p.65, printed folio LIV] -->
+
+(continuing De Matutino): ...ventu; nisi aliter in Propriis locis
+signetur.
+
+5. In ii. Noct. dicuntur alii tres Psalmi, Antiphonae, Versus,
+*Pater noster,* Absolutio, *Ipsius pietas,* et ei consequentes
+Benedictiones, ut in dicta Dominica prima de Adv.: iii. Lect. de
+aliquo Sermone, aut de vita illius Sancti, de quo fit Offic. et ad
+quamlibet Lectionem unum Responsorium.
+
+6. In iii. Noct. alii tres Psalmi, cum Antiphonis, ut supra: post
+tertiam Antiph. Versus, *Pater noster,* Absolutio, *A vinculis,* et
+Benedictiones consequentes ad singulas Lectiones, quae erunt de
+Homilia Evangelii de Temp. vel de Festo, secundum qualitatem
+Offic., ut in eadem prima Dominica de Adv. ponuntur. Post vii. et
+viii. Lect. dicitur Responsorium Offic. conveniens, idest, post
+quamlibet unum: aliquando autem dicitur etiam post nonam Lect., ut
+suis locis notatur: et in fine ultimi Respons. aut viii. aut ix.
+dicitur, *Gloria Patri,* ut supra, nisi aliter signetur. Si non
+dicitur nonum Responsorium, post ultimam Lectionem dicitur Hymnus,
+*Te Deum.*
+
+7. In Offic. iii. Lect. ad Matutin. *Pater noster, Ave Maria,
+Credo, Domine labia mea,* etc. Invitatorium, et Hymnus in Feriali
+Offic. de Feria, si non sint in Proprio de Temp., dicuntur ut in
+Psalter., in Festis de Festo, ut in Communi Sanctorum: deinde Noct.
+Feriae, ut in Psalter. idest, duodecim Psalmi cum sex Antiphonis,
+et tempore Pasch. cum una Antiphona *Alleluja,* qui dicuntur tam in
+Offic. Feriali, quam in Festis Simplicibus.
+
+8. Post Psalmos et Antiphonas dicitur Versus in feriali Offic., ut
+in Psalter., in Festis ut in Communi Sanctorum, qui in Festis
+sumitur secundum Ferias ex Nocturno Communis, unde sumuntur
+Responsoria, ut dicetur infra in Rubr. de Versibus, et Respons.
+Post Versum dicitur *Pater noster,* Absolutio, et Benedictiones, ut
+habetur infra in Rubr. de Absolutionibus et Benedictionibus. Tres
+Lect. (si non adsit Hom.) singulae in Offic. feriali dicuntur de
+Script. quae eo die occurrit in Proprio de Tempore: si adsit
+Homilia, singulae tres de Homilia. In Festis, prima et secunda de
+eadem Scriptura, tertia de Sancto. Si fuerint duae Lect. de Sancto,
+prima tantum erit de Scriptura, reliquae de Sancto.
+
+9. Post singulas Lectiones in Feriis extra tempus Paschale dicitur
+unum Respons. ita ut dicantur tria Responsoria, temp. vero
+Paschali, et in Festis duo tantum RR. dicuntur, scilicet post i. et
+ii. Lect. tantum. In fine ultimi RR. ii. scilicet, aut tertii
+dicitur, *Gloria Patri,* cum repetitione partis Responsor. nisi
+aliud notetur. Quae Responsoria in Offic. de Sanctis sumuntur ex
+Communi Sanctorum; in feriali Offic. ex Dominicis, quando propria
+per Ferias non distribuuntur, ordine descripto in Rubr. de Respons.
+Quando non dicitur tertium Respons. post tertiam Lect. dicitur
+Hymnus, *Te Deum.*
+
+## XIV. De Laudibus.
+
+Ad Laudes, dicto Hymno, *Te Deum,* vel ultimo Responsor.,
+Hebdomadarius absolute dicit, *Deus in adjutorium,* etc. ut supra,
+et dicuntur Psalm. et Canticum *Benedicite,* vel aliud, ut habetur
+in feriali Offic. extra tempus Pasch. cum Antiph. Offic.
+convenientibus. Qui Psalmi, et Canticum in Dominicis per annum
+(exceptis Dominicis a Septuages. usque ad Dominicam Palmarum
+inclusive) et in feriali Offic. temporis Paschalis, ac in Festis tam
+novem, quam trium Lect. dicuntur de Dominica, ut in Psalt. In
+praedictis vero Dominicis a Septuagesima usque ad Dominicam
+Palmarum inclusive, dicuntur ut suis locis ponitur. In feriali
+Offic. per annum, extra tempus Pasch. dicuntur ut in Psalterio.
+
+2. Antiphonae in Dominicis, quando propriae non assignantur,
+dicuntur, ut in Psalt. in Festis ix. et trium Lect. si non adsint
+propriae, dicuntur de Communi. Post Psalmos dicitur Capit., Hymnus,
+Versus, Antiph. ad Canticum Benedictus, cum eodem Cantico, et
+Oratio, omnia pro qualitate Offic. de Temp. vel de Festo.
+
+<!-- Continues [scan p.66]. -->
