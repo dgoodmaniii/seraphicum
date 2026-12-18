@@ -2965,3 +2965,79 @@ propriam de vita Sancti habuerit: Festum vero ix. Lect. transfertur
 sine ulla amplius commem.
 
 <!-- Continues [scan p.62]. -->
+
+<!-- [scan p.62, printed folio LI] -->
+
+(continuing De Translatione Festorum): ...Festi Simplicis
+praedicti. Quod etiam servatur in commem. occurrent. in Vigil., cum
+de Vigilia veniente in Dominica fit in Sabbato praeced.: tunc enim
+comm. Festi Simpl. non fit in Offic. Vigiliae, sed in Dominica.
+
+## XI. De Concurrentia Officii.
+
+Concurrentia Officii attendenda est semper in ii. Vesper., quomodo
+sit ordinandum Offic. cum sequenti die. Itaque cum dicitur Offic.
+aliquod cum alio concurrere, intelligitur de praecedenti in iii.
+Vesp. cum sequenti in i. Vesp.
+
+2. Duplici ergo in ii. Vesp. concurrente cum alio seq. Duplici
+inprimis, si utraque sint ejusdem solemnitatis, regulariter a
+Capit. fit de sequenti, cum comm. praeced. nisi aliter in propriis
+locis annotetur. Si vero non sint ejusdem solemnitatis, servetur
+differentia in Rubr. de Commemor. et Translatione Festorum
+assignata, ut scilicet Festa majora habeant i. et ii. Vesp.
+integras, cum commemor. minorum, quando de eis fieri debet. Si
+autem post aliquod Festum ex iis, quae in secundo ordine posita
+sunt in Rubr. de Commemor. sequatur immediate aliud ex solemnibus
+majoribus, Vesp. erunt de sequenti, cum commem. praeced. Inter
+Festa aequalis solemnitatis servetur hic ordo, ut Festa Domini
+praeferantur omnibus aliis, et habeant utrasque Vesp. integras;
+sicuti Festa B. Mariae, Festis Sanctorum: item Festa Angelorum et
+Apostolorum, caeteris aliis: et Festa illorum Sanctorum, qui in
+propriis locis vel Ecclesiis solemniter celebrantur, aliis in
+Kalendario descriptis.
+
+3. Duplici vero concurrente cum Festo Semid., cum Dominica, cum
+die infra Oct., cum Festo Simplici, et cum Offic. B. Mariae in
+Sabbato, omnia in ii. Vesp. de Dupl. cum commem. illorum: nisi
+illud Dupl. fuerit de iis, quae excipiuntur in Rubr. de Commemor.
+in quibus aliquae commem. omittuntur. Duplici etiam, et quocumque
+Offic. ix. Lect. concurrente cum Feria, vel potius seq. Feria,
+omnia de Duplici, et nihil de Feria sequenti. Sed si Festum
+celebretur in Advent. et Quadrages., fit semper commem. de Feria,
+ut infra dicetur. Idem dicendum in Festis Simplicibus venientibus
+cum sequenti Festo ix. Lect., de quibus etiam commem. fit non
+ratione concursus, sed quia eodem die occurrunt, ut dictum est in
+Rubr. de Commem.
+
+4. Semiduplici Festo, Dominica, et die infra Octav. concurrentibus
+cum seq. Dupl., omnia de Duplici cum comm. illorum, nisi Dupl.
+fuerit ex numero majorum, quae supra in Rubr. de Commemorat.
+numerata sunt, in quibus nulla fit commem. praeced.: Semid. Festo
+concurrente cum seq. alio Semid., cum Dominica, vel cum die infra
+Oct., a Capit. fit de sequenti, et commem. praeced. nisi aliter
+signetur. Semiduplici autem concurrente cum sequente Festo
+Simplici, vel cum Offic. B. Mariae in Sabbato, omnia de Semid. cum
+commem. sequentis.
+
+5. Dominica concurrente cum seq. Festo Semid. et cum die infra
+Octav. vel cum Festo Simplici: omnia de Dominica cum commem. seq.
+
+6. Die infra Oct. concurrente cum seq. Dominica, vel Semid., a
+Cap. fit de seq. cum commem. Oct. Dies infra Oct. cum Simplici,
+proprie non habet concursum, quia in sequenti die infra Oct. non
+fit de Simplici, nisi commemor. quae et eadem ratione in
+praecedenti die infra Oct. fieri debet.
+
+7. Die Oct. concurrente cum alia die Oct., a Capit. fit de seq.
+cum commem. praeced., excepta Oct. Corporis Christi concurr. cum
+Oct. S. Joannis Baptistae, in qua de seq. fit tantum commem. et
+quando aliter in propriis locis notatur. Die Oct. concurrente cum
+sequenti Duplici minori, etiam translato, a Capitulo fit de seq.,
+cum commem. Oct. (exceptis dieb. octav. Festiv. B. M. V. etiam
+particularibus alicujus Religionis, in quibus de seq. fit tantum
+commemoratio). Concurrente vero cum seq. Duplici majori, etiam
+trans- [continues]
+
+<!-- The running header on this page prints in red ink. Continues
+[scan p.63]. -->
