@@ -3432,3 +3432,81 @@ plurimorum Martyr. ad Matutinum.
 fi- [continues]
 
 <!-- Continues [scan p.68]. -->
+
+<!-- [scan p.68, printed folio LVII] -->
+
+(continuing De Hymnis): ...ne omnium Hymn. dicitur, *Deo Patri sit
+gloria, Et Filio qui a mortuis* etiam in Festis Sanctorum eodem
+tempore Pasch. occurrentium: dummodo Hymn. sint ejusdem metri, nec
+habeant ultim. versum proprium; qui non mutatur, ut supra.
+
+7. In Ascensione autem usque ad Pentec. praeterquam in Hymno,
+*Sanctus humanae Sator,* dicitur, *Jesu tibi sit gloria, Qui victor
+in coelum redis:* similiter etiam in Festis tunc occurrentibus.
+
+8. In Transfiguratione Domini dicitur, *Jesu tibi sit gloria. Qui
+te revelas parvulis.* Aliis temporibus terminantur Hymni, ut suis
+locis ponitur.
+
+## XXI. De Antiphonis.
+
+Ad omnes Horas nocturnas et diurnas semper cum Psalmis dicuntur
+Antiphonae, vel una, vel plures, pro diversitate Officii et
+Horarum.
+
+2. Si de tempore fiat Offic. idest, de Dominica aut Feria,
+dicuntur Antiph. ut in Psalt. quae cum Psalm. positae in Vesp.
+Dominicae et Feriarum, in Completorio, et in Noctur. (etiam quando
+fit in Offic. de Festo iii. Lect. idest, Simplici) numquam
+mutantur, nisi Temp. Paschali, in quo dicitur una tantum Antiph.
+*Alleluja,* excepto etiam tempore Adv. in quo ad Vesp. et Nocturno
+Dominicae ponuntur Antiph. propriae. In Laudib. et aliis Horis
+mutantur pro diversitate temporum, ut in Proprio de Tempore
+habetur: cum vero non assignantur propriae, semper dicuntur, quae
+positae sunt in Psalterio.
+
+3. Antiphonae, quae in Proprio de Temp. in Sabbatis ponuntur ad
+Magnificat pro prima Dominica alicujus mensis sumendae sunt ex ea
+Dominica, quae est proximior Kalendis, vel est in Kalendis illius
+mensis; ut dictum est supra in Rubrica de Dominicis, ac etiam in
+Rubr. mensis Augusti; et semper in Sabbato ponitur Antiph. ad
+Magnificat quae contigua est libro Scripturae in Dominica ponendo.
+
+4. In Festis ix. Lect. ad Vesp. dicuntur Antiph. de Laud. nisi
+propriae in Vesp. assignentur. Ad Horas similiter tam in Offic. de
+Temp. quam de Sanctis, quando habentur propriae in Laudib. et aliae
+propriae non fuerint ad Horas, sumuntur ex Laud., quarta
+praetermissa, hoc ordine: Ad Primam, prima; ad Tertiam, secunda: ad
+Sextam, tertia: ad Nonam, quinta.
+
+5. In Feriis Adv. quae non habent in Laudibus Antiphonas proprias,
+sumuntur ad Horas ex Laudib. Dominicae praeced. Ubi vero in
+Laudibus Feriarum fuerint propriae, sumuntur ex ipsis Laudibus.
+
+6. Temp. Pasch. in Offic. tam ix. quam trium Lect. Psalm.
+cujuslibet Noct. dicuntur sub unica Antiphona, quae Officio
+convenit, ut suis locis ponitur: et in fine omnium Antiph. additur
+*Alleluja,* quando in illis non habetur. A Septuagesima usque ad
+Pascha, ubi habetur *Alleluja,* tacetur; neque aliud ejus loco
+dicitur.
+
+7. In Duplicibus ad Vesp. Matut. et Laud. tantum, Antiph. dicuntur
+ante Psalm. vel Cantica integrae, et post Psal. vel Cantica
+integrae repetuntur: in aliis Horis, et in Offic. non Duplici, in
+principio Psalm. vel Cantici inchoatur tantum Antiph., deinde in
+fine integra dicitur. Et quando Antiph. sumitur ex principio Psalmi
+vel Cantici, et incipit sicut Psalmi vel Canticum, post Antiphonam
+non repetitur principium Psalm. vel Cantici, sed continuatur quod
+sequitur in Psalm. vel Cantico, ab eo loco, ubi secundum ritum diei
+desinit Antiphona, nisi discontinuetur per Alleluja.
+
+8. Antiphonis propriis, tam in Officio de Temp., quam de Sanctis,
+semper cedunt, quae habentur in Psalt. et in Communi Sanctorum.
+
+9. Quando fit aliqua commemor. semper dicitur Antiph. ante Orat.
+cum Versu, quae sumitur ex Officio, quod convenit ei, de quo fit
+commem.; ita ut in Vesp. sumatur Antiphona, quae assignatur ad
+Magnificat, in Laudib. quae ad Benedictus, cum Versibus, qui
+habentur post Hymnum.
+
+<!-- Continues [scan p.69]. -->
