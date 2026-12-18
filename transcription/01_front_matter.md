@@ -1466,3 +1466,85 @@ Only the Litt. Dominic., Cyclus Epactarum, Septuagesima and Dies
 Cinerum columns appear on this page; the table continues with
 further columns (Pascha, Ascensio, etc.) on the next page. Continues
 [scan p.34]. -->
+
+<!-- [scan p.34, printed folio XXIII] -->
+
+## NOVA REFORMATA.
+
+Continuation of the Tabula Paschalis Nova (begun p.33), giving the
+remaining columns: Pascha, Ascensio, Pentecostes, Corpus Christi,
+Dom. post Pentec., Dominica I. Adventus. The seven five-row blocks
+below correspond in order to the seven Dominical-letter blocks on
+p.33 (D, E, F, G, A, B, C).
+
+**D**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 22 Mar. | 30 Apr. | 10 Maji | 24 Maji | 28 | 29 Nov. |
+| 29 Mar. | 7 Maji | 17 Maji | 28 Maji | 27 | 29 |
+| 5 Apr. | 14 Maji | 24 Maji | 4 Junii | 26 | 29 |
+| 12 Apr. | 21 Maji | 31 Maji | 11 Junii | 25 | 29 |
+| 19 Apr. | 28 Maji | 7 Junii | 18 Junii | 24 | 29 |
+
+**E**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 23 Mar. | 1 Maji | 11 Maji | 22 Maji | 28 | 30 Nov. |
+| 30 Mar. | 8 Maji | 18 Maji | 29 Maji | 27 | 30 |
+| 6 Apr. | 15 Maji | 25 Maji | 5 Junii | 26 | 30 |
+| 13 Apr. | 22 Maji | 1 Junii | 12 Junii | 25 | 30 |
+| 20 Apr. | 29 Maji | 8 Junii | 19 Junii | 24 | 30 |
+
+**F**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 24 Mar. | 2 Maji | 12 Maji | 23 Maji | 28 | 1 Dec. |
+| 31 Mar. | 9 Maji | 19 Maji | 30 Maji | 27 | 1 |
+| 7 Apr. | 16 Maji | 26 Maji | 6 Junii | 26 | 1 |
+| 14 Apr. | 23 Maji | 2 Junii | 13 Junii | 25 | 1 |
+| 21 Apr. | 30 Maji | 9 Junii | 20 Junii | 24 | 1 |
+
+**G**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 25 Mar. | 3 Maji | 13 Maji | 24 Maji | 28 | 2 Dec. |
+| 1 Apr. | 10 Maji | 20 Maji | 31 Maji | 27 | 2 |
+| 8 Apr. | 17 Maji | 27 Maji | 7 Junii | 26 | 2 |
+| 15 Apr. | 24 Maji | 3 Junii | 14 Junii | 25 | 2 |
+| 22 Apr. | 31 Maji | 10 Junii | 21 Junii | 24 | 2 |
+
+**A**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 26 Mar. | 4 Maji | 14 Maji | 25 Maji | 28 | 3 Dec. |
+| 2 Apr. | 11 Maji | 21 Maji | 1 Junii | 27 | 3 |
+| 9 Apr. | 18 Maji | 28 Maji | 8 Junii | 26 | 3 |
+| 16 Apr. | 25 Maji | 4 Junii | 15 Junii | 25 | 3 |
+| 23 Apr. | 1 Junii | 11 Junii | 23 Junii | 24 | 3 |
+
+**B**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 27 Mar. | 5 Maji | 15 Maji | 26 Maji | 27 | 27 Nov. |
+| 3 Apr. | 12 Maji | 22 Maji | 2 Junii | 26 | 27 |
+| 10 Apr. | 19 Maji | 29 Maji | 9 Junii | 25 | 27 |
+| 17 Apr. | 26 Maji | 5 Junii | 13 Junii | 24 | 27 |
+| 24 Apr. | 2 Junii | 12 Junii | 22 Junii | 23 | 27 |
+
+**C**
+
+| Pascha | Ascensio | Pentecostes | Corpus Christi | Dom. post Pentec. | Dominica I. Adventus |
+|---|---|---|---|---|---|
+| 28 Mar. | 6 Maji | 16 Maji | 27 Maji | 27 | 28 Nov. |
+| 4 Apr. | 13 Maji | 23 Maji | 3 Junii | 26 | 28 |
+| 11 Apr. | 20 Maji | 30 Maji | 10 Junii | 25 | 28 |
+| 18 Apr. | 27 Maji | 6 Junii | 17 Junii | 24 | 28 |
+| 25 Apr. | 3 Junii | 13 Junii | 24 Junii | 23 | 28 |
+
+<!-- Continues [scan p.35]. -->
