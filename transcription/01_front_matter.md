@@ -1347,3 +1347,122 @@ defect. Given the density and small type of this table, this
 transcription is a careful best-effort read rather than a
 cell-by-cell-verified one; a reader needing exact figures should
 check against the scan image directly. Continues [scan p.33]. -->
+
+<!-- [scan p.33, printed folio XXII] -->
+
+## TABULA PASCHALIS
+
+This table is organized by Dominical Letter (D, E, F, G, A, B, C),
+each with its own block listing the full cycle of Epactae and the
+corresponding Septuagesima and Dies Cinerum dates.
+
+**Litt. Dominic. D**
+
+Cyclus Epactarum:
+```
+23.
+22. 21. 20. 19. 18. 17. 16.
+15. 14. 13. 12. 11. 10. 9.
+8. 7. 6. 5. 4. 3. 2.
+1. *29. 28. 27. 26. 25. 25. 24.
+```
+Septuagesima: 18 Jan. | 25 Jan. | 1 Febr. | 8 Febr. | 15 Febr.
+Dies Cinerum: 4 Febr. | 11 Febr. | 18 Febr. | 25 Febr. | 4 Mar.
+
+**Litt. Dominic. E**
+
+Cyclus Epactarum:
+```
+23. 22.
+21. 20. 19. 18. 17. 16. 15.
+14. 13. 12. 11. 10. 9. 8.
+7. 6. 5. 4. 3. 2. 1.
+*29. 28. 27. 26. 25. 25. 24.
+```
+Septuagesima: 19 Jan. | 26 Jan. | 2 Febr. | 9 Febr. | 16 Febr.
+Dies Cinerum: 5 Febr. | 12 Febr. | 19 Febr. | 26 Febr. | 5 Mar.
+
+**Litt. Dominic. F**
+
+Cyclus Epactarum:
+```
+23. 22. 21.
+20. 19. 18. 17. 16. 15. 14.
+13. 12. 11. 10. 9. 8. 7.
+6. 5. 4. 3. 2. 1.*
+29. 28. 27. 26. 25. 25. 24.
+```
+Septuagesima: 20 Jan. | 27 Jan. | 3 Febr. | 10 Febr. | 17 Febr.
+Dies Cinerum: 6 Febr. | 13 Febr. | 20 Febr. | 27 Febr. | 6 Mar.
+
+**Litt. Dominic. G**
+
+Cyclus Epactarum:
+```
+23. 22. 21. 20.
+19. 18. 17. 16. 15. 14. 13.
+12. 11. 10. 9. 8. 7. 6.
+5. 4. 3. 2. 1. *29.
+28. 27. 26. 25. 25. 24.
+```
+Septuagesima: 21 Jan. | 28 Jan. | 4 Febr. | 11 Febr. | 18 Febr.
+Dies Cinerum: 7 Febr. | 14 Febr. | 21 Febr. | 28 Febr. | 7 Mar.
+
+**Litt. Dominic. A**
+
+Cyclus Epactarum:
+```
+23. 22. 21. 20. 19.
+18. 17. 16. 15. 14. 13. 12.
+11. 10. 9. 8. 6. 5.
+4. 3. 2. 1. *29. 28.
+27. 26. 25. 25. 24.
+```
+Septuagesima: 22 Jan. | 29 Jan. | 5 Febr. | 12 Febr. | 19 Febr.
+Dies Cinerum: 8 Febr. | 15 Febr. | 22 Febr. | 1 Mar. | 8 Mar.
+
+**Litt. Dominic. B**
+
+Cyclus Epactarum:
+```
+23. 22. 21. 20. 19. 18.
+17. 16. 15. 14. 13. 12. 11.
+10. 9. 8. 7. 6. 5. 4.
+3. 2. 1. *29. 28. 27.
+26. 25. 25. 24.
+```
+Septuagesima: 23 Jan. | 30 Jan. | 6 Febr. | 13 Febr. | 20 Febr.
+Dies Cinerum: 9 Febr. | 16 Febr. | 23 Febr. | 2 Mar. | 9 Mar.
+
+**Litt. Dominic. C**
+
+Cyclus Epactarum:
+```
+23. 22. 21. 20. 19. 18. 17.
+16. 15. 14. 13. 12. 11. 10.
+9. 8. 7. 6. 5. 4. 3.
+2. *1. 29. 28. 27. 26. 25.
+25. 24.
+```
+Septuagesima: 24 Jan. | 31 Jan. | 7 Febr. | 14 Febr. | 21 Febr.
+Dies Cinerum: 10 Febr. | 17 Febr. | 24 Febr. | 3 Mar. | 10 Mar.
+
+<!-- In each Dominical-letter block, one of the two adjacent "25"
+entries is printed in bold in the original (the arabic/bold form
+used when the Aureus numerus is >= 12, vs. the plain-type roman form
+for < 12, per the rule given on p.27); not distinguished by weight
+in this plain-text rendering. The asterisk marking the unnumbered
+30th Epacta falls directly before "29" in rows D, E, F (where it
+prints at the end of the preceding line, "1.*", due to the line
+wrap, but marks the same position), and G, B likewise before "29";
+in row A it is also before "29"; but in row C it falls one position
+earlier, before "1" rather than before "29" -- this shift is
+reproduced exactly as printed and double-checked against the scan
+at high zoom, not normalized to match the other rows, since the
+embolismic marker's position is expected to shift between
+Dominical-letter rows. Row A's Epacta list also genuinely omits "7"
+between "8" and "6" (confirmed at high zoom); reproduced as printed.
+Only the Litt. Dominic., Cyclus Epactarum, Septuagesima and Dies
+Cinerum columns appear on this page; the table continues with
+further columns (Pascha, Ascensio, etc.) on the next page. Continues
+[scan p.34]. -->
