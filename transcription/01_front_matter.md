@@ -741,3 +741,85 @@ sub-headings ("De Anni correctione...", "Quatuor Tempora.",
 sub-headings in particular are blurred in the scan, and "ejusque
 necessitate" in the first sub-heading is a confident reconstruction
 of a smudged word, not a crisp read. Continues [scan p.25]. -->
+
+<!-- [scan p.25, printed folio XIV] -->
+
+### De Cyclo decennovenali Aurei numeri.
+
+Cyclus decennovennalis Aurei numeri est revolutio numeri 19
+annorum ab 1 usque ad 19, qua revolutione peracta, iterum ad
+unitatem reditur. V. gr. Anno 1577 numerus Cycli decennovennalis,
+qui dicitur Aureus, est 1, anno sequenti 1578 est 2, et ita deinceps
+in seqq. annis, uno semper amplius usque ad 19, qui Aureus numerus
+cadet in annum 1595; post quem iterum ad unitatem redeundum est,
+ita ut anno 1596 Aureus numerus sit rursus 1, et anno 1597 sit 2,
+etc.
+
+Igitur ut Aureus numerus, quolibet anno proposito, inveniatur,
+composita est sequens tabella Aureorum numerorum, cujus usus
+incipit ab anno correctionis 1582 inclusive, duratque in perpetuum.
+Ex ea enim Aureus numerus cujuslibet anni post annum 1582
+reperietur hoc modo:
+
+```
+ 6.  7.  8.  9. 10.
+11. 12. 13. 14. 15.
+
+16. 17. 18. 19.
+ 1.  2.  3.  4.  5.
+```
+
+Anno 1582 tribuatur primus numerus tabellae, qui est 6: secundus
+autem, qui est 7, sequenti anno 1583; et ita deinceps in
+infinitum, donec ad annum, cujus Aureum numerum quaeris,
+perveniatur; redeundo ad principium tabellae, quotiescumque eam
+percurreris. Nam numerus, in quem annus propositus cadit, dabit
+Aureum numerum quaesitum.
+
+«Modus alter cognoscendi Aureum numerum cujuslibet Anni Domini.»
+
+«Numero anni, de quo quaeris, sive Gregoriana correctione
+posterior, sive anterior sit, adde 1. Summam inde conflatam divide
+per 19. Quod ex hac divisione superest, erit Aureus numerus illius
+anni. Si nihil superest, erit Aureus numerus 19. Exempli gratia:
+Anno 1558 adde 1. Summam 1559 divi-
+
+de per 19. Quod ex divisione superest, nempe 1 (nam numerus
+quotiens in hac inquisitione negligitur), erit Aureus numerus anni
+1558. Similiter anno 1804 adde 1. Summam 1805 partire per 19. Cum,
+divisione peracta, nihil supersit; Aureus numerus anni 1804, erit
+19.
+
+### De Epactis et Noviluniis.
+
+Epacta nihil aliud est, quam numerus dierum, quibus annus Solaris
+communis dierum 365. annum communem Lunarem dierum 354 superat:
+ita ut Epacta primi anni sit 11, cum hoc numero annus Solaris
+communis Lunarem annum communem excedat; atque adeo sequenti anno
+Novilunia contingant 11 diebus prius, quam anno primo. Ex quo fit,
+Epactam secundi anni esse 22, cum eo anno rursum annus Solaris
+Lunarem annum superet 11 diebus, qui additi ad 11 dies primi anni
+efficiunt 22; ac proinde, finito hoc anno, Novilunia contingere 22
+diebus prius, quam primo anno; Epactam autem tertii anni esse 3,
+quia si rursus 11 dies ad 22 adjiciantur, efficietur numer. 33, a
+quo si rejiciantur 30 dies, qui unam Lunationem Embolismalem
+constituunt, relinquentur 3; atque ita deinceps. Progrediuntur enim
+Epactae omnes per continuum augmentum 11 dierum, abjectis tamen 30;
+quando rejici possunt. Solum quando perventum erit ad ultimam
+Epactam Aureo numero 19 respondentem, quae est 29, adduntur 12, ut,
+abjectis 30 ex composito numero 41, habeatur rursus Epacta 11 ut in
+principio. Quod ideo fit, ut ultima Lunatio Embolismica, currente
+Aureo numero 19, sit tantum 29 dierum. Si enim 30 dies contineret,
+ut aliae sex Lunationes Embolismicae, non redirent Novilunia post
+19 annos Solares ad eosdem dies; sed versus calcem mensium
+prolaberentur, contingerentque uno die tardius, quam ante 19 annos.
+De qua re plura invenies in Libro novae rationis restituendi
+Kalendarii Romani. Sunt autem novemdecim,
+
+<!-- The small two-row table of Aureus-numerus values is reproduced
+here as two separate Markdown tables (matching the original's two
+visually separate rows of five and four numbers); no table border
+or caption appears in the original beyond the two horizontal rules
+shown. The quoted "Modus alter..." passage is set off with
+guillemets (« ») in the original print, reproduced here literally.
+Continues [scan p.26]. -->
