@@ -2819,3 +2819,75 @@ variantur, ita ut in Vesp. sumantur ex Laudib., et in Laud. ex
 primis [continues]
 
 <!-- Continues [scan p.60]. -->
+
+<!-- [scan p.60, printed folio XLIX] -->
+
+(continuing De Commemorationibus): ...Vesp. ejusdem Communis, nisi
+aliter assignetur. Et similiter si in secundis Vesp. sanctae
+Agathae, aut alterius sanctae ix. Lection. fieri debeat commem. B.
+Mariae, pro ejus Offic. in sequenti Sabbato celebrando, ne
+repetatur. V. Diffusa stratis dicatur V. Benedicta tu, ex Laudib.
+Si item occurrat, ut eadem sit Oratio Festi, de quo fit Offic. et
+ejus, de quo fit commem., mutetur Oratio pro comm. in aliam de
+Communi. Si de Tempore fiat commemor. de Dominica scilicet, vel
+Feria, Antiphona et Versus ante Orationem eodem modo sumantur ex
+Proprio de Temp. si habuerit proprium, alioquin de Psalterio,
+Oratio vero ex Proprio de Tempore. Si vero plures sunt commem.
+Simplicium, tunc secunda commemor. sumetur ex secundis Vesp. cum
+versu secundi Nocturni, tertia vero commemor. fiet, desumendo
+Antiphonam primam ex tertio Nocturno cum versu ejusdem Nocturni. Ad
+Laudes prima commemor. cum versu erit propria ex i. Vesp., secunda
+commem. fiet cum Antiph. iii. Noctur. et versu assignatis in i.
+Vesp. Tertia autem commem. fiet desumendo Antiph. et versum dicto
+secundo loco in i. Vesp. nempe Antiph. secunda Vesperarum, et versu
+ii. Nocturni.
+
+9. Quando fit commemor. de Dominica, vel Feria, quae habent
+propriam Homiliam: ix. Lect. in Offic. diei novem Lectionum legitur
+de Homilia Dominicae, vel Feriae, quae erit vel prima de Homilia,
+vel tres simul in una Lectione conjunctae.
+
+10. Si in die, in quo fit Offic. ix. Lect. fiat commem. de Festo
+trium Lect., ix. Lectio legitur de Festo trium Lectionum, si
+propriam habuerit: si duas, ex duabus fiat una Lectio, quae sit
+nona in Offic. ix. Lectionum. Quae Lect. de Sancto non legitur,
+quando de eo fit commem. in Dominicis, quae habeat ix.
+Responsorium, nec quando ix. Lectio legenda est de Homilia
+Dominicae, vel Feriae, ut supra; nec in Feriis et aliis diebus,
+quando in Offic. diei leguntur tantum tres Lectiones: nec etiam ix.
+Lectio legitur de die infra Oct. quando de ea fit commem. in
+Dominica, vel aliquo Festo, licet habeat Evangelium proprium et
+Homiliam.
+
+11. Quando contingit fieri plures commemor. servetur hic ordo: De
+Duplici fiat ante Dominic., de Dominica ante Festum Semid., de
+Semid. ante diem infra Octav., de die infra Octav. ante ferias
+Advent., Quatuor Tempor., Vigiliarum, et Rogationum, et de dictis
+Feriis ante Festum simplex. De S. Maria (quando in secundis Vesp.
+Festi ix. Lectionum, quod Fer. vi. celebratum sit, de ea fieri
+debet commem. pro Offic. sequentis Sabbati) fiat ante Festum
+Simplex in Sabbato occurrens. De Festo Simplici fit commem. ante
+Suffragia, seu communes commemor. de Cruce, sancta Maria,
+Apostolis, et Pace, et ante commemorat. cujuscumque Tituli, vel
+Patroni Ecclesiae, quae etiam pro sui dignitate aliis Suffragiis
+praedictis praeponeretur. De quibus Suffragiis, quomodo et quando
+facienda sint, habetur inferius propria Rubrica.
+
+## X. De Translatione Festorum.
+
+Si aliquod Festum Duplex occurrat in Dominicis Adv., et in
+Dominicis a Septuages. usque ad Dominicam in Albis inclusive, in
+Vigilia Nativit. Domini, in die Circumcisionis, in tota Oct.
+Epiphaniae, in Feria iv. Cinerum, in tota majori Hebdomada, et
+infra Oct. Paschae, in Ascensione Domini, in diebus a Vigilia
+Pentecostes, usque ad Festum SS. Trinitatis inclusive, in Festo
+Corporis Christi, et ejus die Oct.; in Festo Assumptionis beatae
+Mariae Virginis, et omnium Sanctorum, transfertur in primam diem
+Festo Duplici, vel Semiduplici non impeditam; exceptis tamen
+Festis Nativit. S. Joannis Baptistae et SS. Apostolorum Petri et
+Pauli, quae in die Oct. Corporis Christi celebrantur; excepto
+quoque Festo quocumque solemni alicujus loci, quod in propria
+tantum Ecclesia, etiam in aliquibus ex supradictis diebus oc-
+[continues]
+
+<!-- Continues [scan p.61]. -->
