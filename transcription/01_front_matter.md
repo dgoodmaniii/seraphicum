@@ -3963,3 +3963,79 @@ sint Preces, et tunc dicitur post illas.
 [continues]
 
 <!-- Continues [scan p.75]. -->
+
+<!-- [scan p.75, printed folio LXIV] -->
+
+(continuing De Oratione): ...habentur in Psalterio, praeterquam in
+triduo ante Pascha: in quo triduo ad omnes Horas usque ad Nonam
+Sabbati sancti inclusive post Psalmum *Miserere,* dicitur Oratio
+diei, ut suo loco ponitur. In aliis Horis regulariter dicitur
+Oratio, quae dicta est in primis Vesperis. In Quadrag. autem,
+Quatuor Temporibus, Vigiliis, et Feria ii. Rogationum, Oratio, quae
+dicta est in Laudibus, dicitur tantum ad Tertiam, Sextam, et Nonam.
+In Vesp. autem sequentibus, si fit de Feria, dicitur vel alia
+propria, ut in Quadrag. vel Dominicae praecedentis, ut in aliis
+Feriis. Quae Oratio praecedentis Dominicae semper dicitur in
+feriali Officio per Hebdomadam, quando propria non assignatur.
+Infra Oct. dicitur Oratio, ut in die Festi, similiter et in die
+Oct. nisi alia propria assignetur.
+
+3. Ante Orationem, etiam quando aliquis solus recitat Officium,
+semper dicitur Versus, *Dominus vobiscum* et respondetur, *Et cum
+spiritu tuo.* Qui Versus non dicitur ab eo, qui non est saltem in
+Ordine Diaconatus, nec a Diacono praesente Sacerdote, nisi de
+illius licentia. Si quis autem ad Diaconatus Ordinem non
+pervenerit, ejus loco dicat, *Domine, exaudi orationem meam,* et
+respondetur, *Et clamor meus ad te veniat.* Deinde dicitur,
+*Oremus,* postea Oratio: quae si unica tantum dicatur, Versus,
+*Dominus vobiscum,* vel, *Domine exaudi,* repetitur finita
+Oratione, postquam fuerit responsum, *Amen:* Sin autem plures
+Orationes dicendae sint, ante quamlibet Orationem dicitur
+Antiphona, et Versus, deinde *Oremus:* et post ultimam Orationem
+repetitur, *Dominus vobiscum;* postea dicitur, *Benedicamus
+Domino,* respondetur, *Deo gratias;* deinde dicitur Versus,
+*Fidelium animae.* Qui versus non dicitur post *Benedicam. Domino,*
+ad Primam ante *Pretiosa,* etc. neque ad Complet. ante Versum,
+*Benedicat* etc. nec quando post aliquam Horam immediate sequitur
+Offic. parvum B. Mariae, vel Offic. Defunct. aut Septem Psalm.
+Poenitentiales, vel solae Litaniae.
+
+4. Si Oratio dirigatur ad Patrem, concluditur, *Per Dominum.* Si
+ad Filium, *Qui vivis, et regnas.* Si in principio Orationis fiat
+mentio Filii, dicatur, *Per eumdem:* si in fine Orationis, dicatur,
+*Qui tecum vivit, et regnat.* Si fiat mentio Spiritus sancti,
+dicatur, *In unitate ejusdem Spiritus sancti,* etc.
+
+5. Quando plures Orationes dicuntur, prima tantum dicitur sub sua
+conclusione, *Per Dominum,* vel aliter, ut supra: Aliae non
+concluduntur, nisi in ultima Oratione, sed unicuique Orationi semper
+praeponitur *Oremus,* praeterquam in Offic. Defunct. in quo alio
+modo, quam ut supra: Orationes dicuntur: item in Litaniis Orationes
+omnes dicuntur conjunctim sub uno, *Oremus,* ut suis locis habetur.
+
+## XXXI. De Hymno, Te Deum.
+
+Hymnus, *Te Deum,* dicitur in omnibus Festis per annum, tam
+trium, quam ix. Lect. et per eorum Oct. excepto Festo SS.
+Innocentium, nisi venerit in Dominica, dicitur tamen in ejus die
+Oct. dicitur etiam in omnibus Dominicis a Pascha Resurrectionis
+inclusive, usque ad Advent. exclusive, et a Nativ. Domini
+inclusive, usque ad Septuages. exclusive, et in omnibus Feriis
+temporis Paschalis, scilicet a Dominica in Albis, usque ad Ascens.
+excepta Fer. ii. Rogationum, in qua non dicitur.
+
+2. Non dicitur autem in Dominicis Adventus, et a Septuagesima usque
+ad Dominicam Palmarum inclusive, neque in Feriis extra tempus
+Paschale.
+
+3. Cum dicitur, omittitur semper nonum, vel tertium Responsorium;
+et statim dicitur post ultimam Lectionem.
+
+4. Cum non dicitur, ejus loco ponitur nonum, vel iii. Responsorium,
+quo dicto, statim inchoantur Laudes. Similiter quando dicitur, *Te
+Deum,* eo Hymno dicto, statim inchoantur Laudes, praeterquam in
+nocte Nativit. Domini, quia tunc dicitur Oratio, praemisso et
+repetito *Dominus vobiscum,* et *Benedicamus Domino,* et *Deo
+gratias* [continues]
+
+<!-- Continues [scan p.76]. -->
