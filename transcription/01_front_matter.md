@@ -1548,3 +1548,76 @@ p.33 (D, E, F, G, A, B, C).
 | 25 Apr. | 3 Junii | 13 Junii | 24 Junii | 23 | 28 |
 
 <!-- Continues [scan p.35]. -->
+
+<!-- [scan p.35, printed folio XXIV] -->
+
+## TABELLA TEMPORARIA
+
+A year-by-year lookup table, 1859-1905, giving for each year its
+Dominical Letter(s), Aureus Numerus, Epacta, Septuagesima, Dies
+Cinerum and Pascha.
+
+| Anni Domini | Litt. Domin. | Aureus Numer. | Epactae | Septuagesima | Dies Cinerum | Pascha |
+|---|---|---|---|---|---|---|
+| 1859 | b | 17 | xxvi | 20 Febr. | 9 Mar. | 24 Apr. |
+| 1860 | A / g | 18 | vii | 5 Febr. | 22 Febr. | 8 Apr. |
+| 1861 | f | 19 | xviii | 27 Jan. | 13 Febr. | 31 Mar. |
+| 1862 | e | 1 | * | 16 Febr. | 5 Mar. | 20 Apr. |
+| 1863 | d | 2 | xi | 1 Febr. | 18 Febr. | 5 Apr. |
+| 1864 | c / b | 3 | xxii | 24 Jan. | 10 Febr. | 27 Mar. |
+| 1865 | A | 4 | iii | 12 Febr. | 1 Mar. | 16 Apr. |
+| 1866 | g | 5 | xiv | 28 Jan. | 14 Febr. | 1 Apr. |
+| 1867 | f | 6 | xxv | 17 Febr. | 6 Mar. | 21 Apr. |
+| 1868 | e / d | 7 | vi | 9 Febr. | 26 Febr. | 12 Apr. |
+| 1869 | c | 8 | xvii | 24 Jan. | 10 Febr. | 28 Mar. |
+| 1870 | b | 9 | xxviii | 13 Febr. | 2 Mar. | 17 Apr. |
+| 1871 | A | 10 | ix | 5 Febr. | 22 Febr. | 9 Apr. |
+| 1872 | g / f | 11 | xx | 28 Jan. | 14 Febr. | 31 Mar. |
+| 1873 | e | 12 | i | 9 Febr. | 26 Febr. | 13 Apr. |
+| 1874 | d | 13 | xii | 1 Febr. | 18 Febr. | 5 Apr. |
+| 1875 | c | 14 | xxiii | 24 Jan. | 10 Febr. | 28 Mar. |
+| 1876 | b / A | 15 | iv | 13 Febr. | 1 Mar. | 16 Apr. |
+| 1877 | g | 16 | xv | 28 Jan. | 14 Febr. | 1 Apr. |
+| 1878 | f | 17 | xxvi | 17 Febr. | 6 Mar. | 21 Apr. |
+| 1879 | e | 18 | vii | 9 Febr. | 26 Febr. | 13 Apr. |
+| 1880 | d / c | 19 | xviii | 25 Jan. | 11 Febr. | 28 Mar. |
+| 1881 | b | 1 | * | 13 Febr. | 2 Mar. | 17 Apr. |
+| 1882 | A | 2 | xi | 5 Febr. | 22 Febr. | 9 Apr. |
+| 1883 | g | 3 | xxii | 21 Jan. | 7 Febr. | 25 Mar. |
+| 1884 | f / e | 4 | iii | 10 Febr. | 27 Febr. | 13 Apr. |
+| 1885 | d | 5 | xiv | 1 Febr. | 18 Febr. | 5 Apr. |
+| 1886 | c | 6 | xxv | 21 Febr. | 10 Mar. | 25 Apr. |
+| 1887 | b | 7 | vi | 6 Febr. | 23 Febr. | 10 Apr. |
+| 1888 | A / g | 8 | xvii | 29 Jan. | 15 Febr. | 1 Apr. |
+| 1889 | f | 9 | xxviii | 17 Febr. | 6 Mar. | 21 Apr. |
+| 1890 | e | 10 | ix | 2 Febr. | 19 Febr. | 6 Apr. |
+| 1891 | d | 11 | xxi | 25 Jan. | 11 Febr. | 29 Mar. |
+| 1892 | c / b | 12 | i | 14 Febr. | 2 Mar. | 17 Apr. |
+| 1893 | A | 13 | xii | 29 Jan. | 15 Febr. | 2 Apr. |
+| 1894 | g | 14 | xxiii | 21 Jan. | 7 Febr. | 25 Mar. |
+| 1895 | f | 15 | iv | 10 Febr. | 27 Febr. | 11 Apr. |
+| 1896 | e / d | 16 | xv | 2 Febr. | 19 Febr. | 5 Apr. |
+| 1897 | c | 17 | xxvi | 14 Febr. | 3 Mar. | 18 Apr. |
+| 1898 | b | 18 | vii | 6 Febr. | 23 Febr. | 10 Apr. |
+| 1899 | A | 19 | xviii | 29 Jan. | 15 Febr. | 2 Apr. |
+| 1900 | g | 1 | xxix | 11 Febr. | 28 Febr. | 15 Apr. |
+| 1901 | f | 2 | x | 3 Febr. | 20 Febr. | 7 Apr. |
+| 1902 | e | 3 | xxi | 26 Jan. | 12 Febr. | 30 Mar. |
+| 1903 | d | 4 | ii | 8 Febr. | 25 Febr. | 12 Apr. |
+| 1904 | c / b | 5 | xiii | 31 Jan. | 17 Febr. | 3 Apr. |
+| 1905 | A | 6 | xxiv | 19 Febr. | 8 Mar. | 23 Apr. |
+
+<!-- Every fourth year here is a leap year and prints two Dominical
+letters (upper/first = Jan.-Feb., lower/second = Mar.-Dec.), except
+1900, correctly shown with a single letter since centurial years not
+divisible by 400 are not leap years under the Gregorian rule -- a
+detail confirmed by checking the table's internal letter sequence
+(which decreases by one each common year and by two, via its two
+letters, across each leap year) all the way down the page, and it
+is fully self-consistent. In several places (1864, 1871/1876, 1882,
+1904/1905) the original prints one year's single letter noticeably
+smaller and crowded against the previous row, apparently for want of
+vertical space next to a two-letter leap-year row; this is a
+typesetting artifact, not a change in the letter itself, and the
+logical/chronological letter is given here rather than a literal
+font-size distinction. Continues [scan p.36]. -->
