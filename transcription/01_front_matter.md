@@ -3814,3 +3814,77 @@ Noct. Fer. iii. et vi. primum, et secundum Responsorium ii. Noct.
 Fer. iv. primum, et secundum Responsorium tertii Noct.
 
 <!-- Continues [scan p.73]. -->
+
+<!-- [scan p.73, printed folio LXII] -->
+
+(continuing De Responsoriis post Lectiones): 5. In aliis Feriis
+extra tempus Pasch. dicuntur tria Responsoria (quia in illis non
+dicitur, *Te Deum*) hoc ordine: Feria ii. et v. tria Respons. i.
+Nocturni, Feria iii. et vi. tria Responsoria ii. Noctur. Fer. iv. et
+Sabbato, quando in eo fit de Feria, tria Responsoria iii. Nocturni
+Dominicae praecedentis, in qua primo sunt posita. Verum quia in
+tertio Nocturno Dominicarum a tertia post Pentecosten inclusive,
+usque ad Adv. exclusive, non habetur nisi unum Respons., dicendum
+infra Hebdom. quod est septimum in Dominica, propterea quod
+Responsorium, *Duo Seraphim,* non dicitur, nisi in praedictis
+Dominicis, ideo Fer. iv. et Sabbato, quando Responsoria sumenda
+erunt ex tertio Noct. primum Responsorium erit, quod est vii.
+Dominicae: secundo et tertio loco dicitur secundum et tertium
+sequentis Fer. idest, post ii. et iii. Lect. dicitur ii. et iii.
+Responsorium, quod est ii. et iii. secundae sequentis Feriae, si
+propria Responsoria habuerit; alioquin si non habuerit propria,
+dicitur ii. et iii. Responsorium primi Noct. ejusdem Dominicae. Ab
+Octav. Epiph. usque ad Septuages. habentur Responsoria propria in
+singulis Feriis; excepto Sabbato, in quo quando fit de Feria,
+dicuntur Responsoria Feriae iv.
+
+6. Sumuntur autem Responsoria ex eo loco, ubi primo sunt posita in
+principio Mensis, vel libri, et repetuntur in aliis sequentibus
+Dominicis illius Mensis, in quibus alia non assignantur, vel donec
+de illo libro legitur, unde sumpta sunt Responsoria. Quae autem in
+prima Hebdom. Mensis posita sunt per Ferias repetuntur eodem ordine
+in eisdem Feriis per sequentes Hebdom. donec alia ponantur. Ubi vero
+non adsunt propria, semper ex Nocturnis Dominicae sumuntur dicto
+ordine.
+
+7. Si Respons. i. Noct. ejus Dominicae, in qua primo ponuntur,
+propter Festum Duplex in ea occurrens, in ipsa Dominica poni non
+possint, ponantur prima die ejus Hebdom. in qua occurrit fieri de
+Fer. et omittantur alia, quae forte in illa Feria propria
+haberentur. Si vero in tota Hebdom. non occurrat dies, in quo fiat
+de Feria illa Resp. ponantur in seq. Hebd. vel Dominica similiter
+non impedita, et dummodo in ea alia Responsoria non sint primo
+ponenda, alioquin eo anno omittantur. Respons. etiam, quae in
+aliquibus Feriis per Hebdom. habentur, si eo die, quo posita sunt,
+non possunt dici propter Festum occurrens, non sunt transferenda in
+aliam diem, sed omittuntur.
+
+8. Tempore Paschali in fine Responsorii ante Versum additur,
+*Alleluja.*
+
+## XXVIII. De Responsoriis brevibus Horarum.
+
+Responsoria brevia dicuntur post Capitulum ad Primam, Tertiam,
+Sextam, et Nonam, et ad Completorium, praeterquam in triduo ante
+Pascha usque ad Nonam Sabbati in Albis inclusive, quibus diebus non
+dicuntur. Ad Primam, et Complet. semper dicuntur eodem modo, ut in
+Psalt. In aliis Horis, quando fit Offic. de Dominica, vel Feria per
+annum, dicuntur, ut habentur in Psalt. In Adv. autem, Quadrag.
+tempore Passionis, et Paschali, ut suis locis habentur propria. In
+Festis similiter, quando non habentur propria, dicuntur in Communi
+Sanctorum.
+
+2. In fine Responsorii brevis dicitur *Gloria Patri.* cum
+repetitione Responsorii, eo modo, quo ordinatur ad Primam in
+Psalterio, praeterquam tempore Passionis: tunc enim non dicitur
+*Gloria Patri* in Officio de Tempore, sed solum repetitur
+Responsorium breve a principio.
+
+3. In R. brevi ad Primam, loco Versus *Qui sedes,* etc. In
+Adventu dicitur, *Qui venturus es in mundum,* tam in Dominicis, et
+Feriis, quam in Festis: excepto Festo Immacul. Concept. B. M. et
+per Oct. in Nativ. Domini usque ad Epiph. etiam in Festis
+occurrentibus, in Festo Corporis Christi, et per Oct. et in omni
+Offic. B. M. tam no- [continues]
+
+<!-- Continues [scan p.74]. -->
