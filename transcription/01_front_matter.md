@@ -1226,3 +1226,63 @@ posterior currit, et dies mensis propriis numeris respondent, cum
 <!-- Continues [scan p.31]. This page is continuous prose with no
 tables; "De Festis Mobilibus" (begun on p.29) continues through this
 page without a new heading. -->
+
+<!-- [scan p.31, printed folio XX] -->
+
+dies intercalaris Februario sit additus. Imo nisi per posteriorem
+literam investigarentur; non inveniretur recte Septuagesima in
+anno Bissextili, currente Epacta xxiv., vel xxv., et litera
+Dominicali d, c; ut in secundo ac tertio exemplo perspicuum fiet pro
+annis 4088, et 3784. Exempli gratia. Anno 2096 Bissextili, Epacta
+erit v. et Litterae Dominicales A g. Si igitur per posteriorem
+literam, quae est g, Festa Mobilia investigentur, reperietur
+Septuagesima die 11 Febr., et dies Cinerum 28 Febr. Si autem
+addatur unus dies, cadet Septuagesima in diem 12 Febr., quae est
+Dominica, et dies Cinerum in diem 29 Febr., quae est Feria iv.
+Pascha autem, et reliqua Festa in eos dies cadent, qui in tabula
+expressi sunt. Item anno 4088 Bissextili, Epacta erit xxiv, et
+Literae Dominicales d, c. Si igitur per literam c, quae posterior
+est, inquirantur Festa Mobilia, invenietur Septuagesima die 21
+Februarii, et, si addatur unus dies, cadet in diem 22 Febr., quae
+est Dominica. Dies autem Cinerum cadet in diem 10 Martii: quare
+nihil additur, etc. Rursus anno 3784. Bissextili Epacta erit xxv.,
+et literae Dominicales d, c. Ergo iterum per posteriorem c
+reperietur Septuagesima die 24 Februarii, hoc est, addita 1 die 22.
+Quod si per priorem literam d in utroque horum duorum annorum
+agendum esset, nihil efficeretur: cum infra Epactas xxiv et xxv.
+litera d indicet Septuagesimam die 15 Februarii; quod falsum esset,
+cum eo anno posterior litera c Pascha offerat die 25 Aprilis, ac
+proinde Septuagesima die 22 Februarii celebranda sit, ut liquido
+constat, si a die Paschae,
+
+Dominicae retro numerentur usque ad Septuagesimam.
+
+In priori porro tabula Paschali antiqua reformata, Epactis ad
+sinistram praeposuimus Aureos numeros eodem ordine, quo ante
+emendationem Kalendarii collocari solebant, ut ex iis Festa Mobilia
+invenirentur. Hoc autem idcirco a nobis factum est, ut Pascha,
+ceteraque, Festa Mobilia a Concilio Nicaeno usque ad annum 1582
+quilibet indagare possit. Eodem autem prorsus artificio ex Aureis
+numeris ita distributis Festa Mobilia eruuntur, quo ex Epactis. Sit
+enim explorandum, exempli causa, quando Festa haec celebrata
+fuerint anno 1450. Quoniam eo anno Aureus num. fuit 7 et Lit.
+Dominicalis d; si Aureus num. 7 in sinistro latere accipiatur, et
+prima litera d infra eum occurrens; reperietur e regione hujus
+literae d Septuagesima die 1 Februarii, dies Cinerum 18 Februarii,
+Pascha die 5 Aprilis etc.
+
+Adventus Domini celebratur semper die Dominico, qui propinquior
+est Festo S. Andreae Apostoli, nempe a die 27 Novembris inclusive
+usque ad diem 3 Decembris inclusive: ita ut littera Dominicalis
+currens, quae reperitur in Kalendario a die 27 Novembris usque ad
+diem 3 Decembris, indicet Dominicam Adventus. Ut, verbi gratia, si
+Littera Dominicalis est g, Dominica Adventus cadet in diem 2
+Decembris; quia ibi est litera g in Kalendario; etc.
+
+Ad finem tandem tabularum Paschalium apposita est tabula
+temporaria multorum annorum, e regione quorum omnia Festa Mobilia
+inveniuntur: quae quidem tabula ex tabulis Paschalibus excerpta
+est, ex quibus infinitae aliae erui possunt pro quibuscumque annis.
+
+<!-- Continues [scan p.32]. This page is continuous prose with no
+tables. -->
