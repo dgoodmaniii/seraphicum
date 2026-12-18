@@ -2891,3 +2891,77 @@ tantum Ecclesia, etiam in aliquibus ex supradictis diebus oc-
 [continues]
 
 <!-- Continues [scan p.61]. -->
+
+<!-- [scan p.61, printed folio L] -->
+
+(continuing De Translatione Festorum): ...currens, scilicet in
+Dominicis ii. iii. et iv. Advent. et Quadrag., Dominica
+Septuagesimae, Sexagesimae, et Quinquagesimae; et diebus infra Oct.
+Epiph. (ut in Rubr. de Commemor. dictum est) celebratur. Si autem
+Festum Purificationis B. M. V. venerit in aliqua Dominica ii.
+Classis, transfertur in Feriam ii. seq., quamvis impeditam.
+Idemque est de Annuntiatione B. M. Si Festum Nativitatis S. Joannis
+Baptistae venerit in die Corporis Christi transfertur in sequentem
+diem, cum commem. Oct., et in ii. Vesper. Corporis Christi fit
+tantum commem. S. Joannis: sequentibus autem diebus fit Offic. de
+eadem Octav. Corporis Christi, cum commem. Oct. S. Joannis. Dies
+autem Octava S. Joannis tunc veniens in die Oct. Corporis Christi,
+non transfertur, sed de illa eo anno fit tantum commem. in
+utrisque Vesp. et Laud. diei Octav. Corporis Christi: et id semper
+servetur quando Festum habens Octav. transfertur: ut non ideo dies
+Octav. transferatur, sed ipsa die de ea fit commem., quae alias
+erat Octav., si Festum non fuisset translatum. Quod si Festum per
+totam suam Octav. transferri contigerit, illo anno celebretur sine
+Octav.: nisi Titularis Ecclesiae privilegio aliter fieri oporteat.
+
+2. Si in die Octav. alicujus Festi habentis Oct. occurrat aliquod
+Festum Dupl. ex majoribus supra in Rubr. de Commemorat. enumeratis,
+fiat de Festo cum commem. diei Octavae: excepta die Oct. Nativitatis
+Domini et Epiphaniae, in quibus non fit de aliquo Festo, sed
+transfertur in primam diem similiter non impeditam. Si autem non
+fuerit ex praedictis Festis, fiat de Oct. et Fest. transferatur ut
+sup.
+
+3. Si aliquod Festum Duplex infra Oct. occurrens alio majori Festo
+Duplici impediatur, transferatur in primam diem similiter non
+impeditam, et in eo fiat commem. de Octav.
+
+4. Si in aliis Dominicis per annum a supradictis occurrat Festum
+Duplex, non transfertur, ut dictum est in Rubr. de Commem.
+
+5. Festum Semiduplex occurrens diebus supradictis, et infra Octav.
+Corporis Christi, et aliis Dominicis per annum, transfertur in
+primam diem simili Offic. non impeditam: occurrens vero in
+Dominicis infra illas Octav., in quibus fit de Festis occurrentib.
+(ut dictum est in Rubrica de Octav.) transfertur in sequentem diem,
+cum commem. Octav., quae si fuerit alio Festo Duplici vel
+Semiduplici impedita, praedictum Festum Semid. veniens in
+Dominica, transfertur post Octav.: ita ut Festum semidupl. infra
+Oct. non transferatur, nisi in proxime sequentem diem.
+
+6. Si duo vel plura Festa novem Lect. simul eodem die veniant,
+fiat Offic. de majori, idest, de Duplic., et Semiduplicia
+transferantur. At si omnia fuerint Duplicia, vel omnia
+Semiduplicia, fiat de digniori, seu solemniori, et quae minoris
+solemnitatis sunt, transferantur.
+
+7. Si plura Festa ix. Lect. transferenda sint, prius transfertur
+Duplex quam Semiduplex, et inter plura Duplicia, quod est magis
+solemne semper prius transfertur et prius celebretur, alioquin si
+sunt aequalia, unum ante aliud transferatur eo ordine, quo erant
+celebranda in propriis diebus.
+
+8. Festum Simpl. numquam transfertur: sed si de eo fieri non
+potest Offic., fiat commem., ut dictum est in Rubr. de
+Commemorationibus. Si autem venerit in illis diebus, in quibus de
+Simplici nulla fit commemor., eo anno non fit de eo amplius.
+
+9. Si aliquod Festum ix. Lect., in quo annotatum est fieri commem.
+alicujus Sancti, transferatur propter advenientem Dominicam, vel
+aliud Festum majus, non tamen transfertur cum illo commem. illius
+Sancti in eo assignata; sed dicta commem. fit die suo in Dominica,
+vel alio Festo, in quo fieri possit, cum ix. Lect. ejusdem, si
+propriam de vita Sancti habuerit: Festum vero ix. Lect. transfertur
+sine ulla amplius commem.
+
+<!-- Continues [scan p.62]. -->
