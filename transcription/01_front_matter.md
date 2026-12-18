@@ -2155,3 +2155,40 @@ comm. Dominicae. 1049.
 (days 18-24 of September, and several October rows); left blank
 rather than guessed where no digit was legible even at high zoom.
 Continues [scan p.49]. -->
+
+<!-- [scan p.49, printed folio XXXVIII] -->
+
+(continuing Oct. 7): ...duplex cum commemoratione octav. S. P. N.
+Francisci, et S. Marci Papae et Confessoris, ac SS. Sergii et
+Sociorum Martyrum. 1069.
+
+| Epact | Litt. Dom. | Dies Mensis | Dies | Feast | Page |
+|---|---|---|---|---|---|
+|  | A | viii | 8 | S. Birgittae Viduae duplex minus cum comm. octavae. Dominica II. Octobris: Festum Maternitatis B. M. V. duplex majus cum comm. Dom. (Si venerit infra octav. S. P. N. Francisci fit de eod. comm.) | 1066 / 1067 |
+| xiv | b | vii | 9 | SS. Dionysii Episcopi, Rustici et Eleutherii Martyrum semidupl. cum comm. oct. | 1070 |
+| xiii | c | vi | 10 | S. Francisci Borgiae Confessoris semiduplex cum comm. oct. | 1072 |
+| vii | d | v | 11 | Octava S. P. N. Francisci duplex min. | 1073 |
+| xi | e | iv | 12 | S. Seraphini de Monte Granario Conf. Ord. Min. Capp. dupl. min. | 1074 |
+|  | f | iii | 13 | SS. Danielis et Sociorum Mart. I. Ordinis duplex 2. Classis | 1075 |
+| x | g | Prid. | 14 | S. Callisti Papae et Mart. dupl. min. | 1076 |
+| viii | A | Idib. | 15 | S. Teresiae Virginis. dupl. min. Dominica III. Octobr.: Festum Puritatis B. M. V. duplex majus cum comm. Dom. | 1077 / 1078 |
+|  | b | xvii | 16 | S. Wenceslai Ducis Bohemiae Martyris semiduplex | 1082 |
+|  | c | xvi | 17 | S. Hedwigis Ducissae Poloniae Viduae semiduplex | 1083 |
+|  | d | xv | 18 | S. Lucae Evangelistae dupl. 2. Classis | 1084 |
+|  | e | xiv | 19 | S. Petri de Alcantara Confessoris I. Ordinis duplex 2. Classis | 1084 |
+|  | f | xiii | 20 | S. Joannis Cantii Confessoris dupl. min. | 1089 |
+|  | g | xii | 21 | SS. Ursulae, et Sociarum Virginum et Martyrum duplex minus (apud Moniales S. Clarae duplex majus) cum comm. S. Hilarionis Abb. | 1091 |
+|  | A | xi | 22 | B. Ladislai de Gielniow Confessoris I. Ordinis duplex minus | 1092 |
+|  | b | x | 23 | S. Joannis a Capistrano Confessoris I. Ordinis duplex 2. Classis | 1093 |
+| xxix | c | ix | 24 | S. Eduardi Regis Confessoris semidupl. | 1095 |
+| xxviii | d | viii | 25 | B. Francisci a Calderola Confessoris I. Ordinis duplex minus cum comm. SS. Chrysanti et Dariae Martyrum | 1096 |
+| xxvii | e | vii | 26 | S. Lini Papae, et Martyris semiduplex cum comm. S. Evaristi Papae et Mart. | 1097 |
+| xxvi | f | vi | 27 | B. Mariae Franciscae a Vulneribus duplex minus cum comm. Vigil. | 1098 |
+| 25. xxv | g | v | 28 | SS. Simonis, et Judae Apostolorum duplex 2. Classis | 1099 |
+| xxiv | A | iv | 29 | In Prov. Rom. B. Francisci a Calderola Conf. I. Ordinis dupl. minus | 1101 |
+| xxiii | b | iii | 30 | B. Bonaventura a Potentia Confessoris Ordinis Min. Conv. semiduplex ad libitum in fine Breviar. |  |
+| xxii | c | Prid. | 31 | B. Thomae a Florentia Conf. I. Ord. duplex minus cum comm. Vigil. | 1101 |
+
+<!-- Epact values are illegible for most of days 13-23 (same
+blurring as the previous page); left blank rather than guessed.
+Continues [scan p.50] with November. -->
