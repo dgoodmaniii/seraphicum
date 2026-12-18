@@ -328,4 +328,74 @@ recitandas tenentur, et tenebuntur, in quibuscumque Provinciis,
 Custodiis, Conventibus, Monasteriis, et Locis tam citra, quam ultra
 montes, et maria, uni-
 
-<!-- continues [scan p.18] -->
+<!-- [scan p.18, printed folio VII] -->
+
+versaque in Orbe degentibus, ut postquam Breviarium, Diurnum,
+Missale et Martyrologium Romano-Seraphicum hujusmodi, ut
+praemittitur, emendata, correcta, et approbata in lucem prodierint,
+ac in suis respective Locis evulgata fuerint, eadem, scilicet
+Breviarium, Diurnum, Missale, et Martyrologium Romano-Seraphicum,
+ita tamen, ne Conventus, aut Religiosi oneri novarum expensarum
+citra necessitatem subjiciantur, ut veterum Librorum usus, donec
+vetustate consumpti fuerint, continuare possint, dummodo servetur
+novissima eorumdem Librorum forma, ideoque ea etiam recitentur
+omnia, quae in eisdem correcta, vel innovata sunt, juxta
+impressionem, curante Ministro Generali praefato, seorsim faciendam,
+hujusmodi correctionum et innovationum, adhibere, iisque omnino uti,
+auctoritate et tenore praefatis in virtute sanctae Obedientiae
+praecipimus, et mandamus. Volumus insuper, ut, pristinis
+Martyrologiis, Kalendariis, Breviariis, Diurnis, ac Missalibus in iis
+dumtaxat, quae huic novissimae ipsorum recognitioni, seu
+reformationi adversantur, abolitis in perpetuum, et suppressis,
+atque ipsorum usu interdicto, ea tamen ratione, quae superius fuit
+expressa, tenor supradictorum Librorum in omnibus servetur. Sublata
+Monialibus Ministro Generali hujusmodi pro tempore existenti
+subjectis, quae vel jam nunc Breviario Fratrum Ordinis Minorum
+sancti Francisci de Observantia nuncupat. utuntur, vel illius usum
+imposterum sponte elegerint, facultate deinceps variandi, non
+obstantibus Litteris fel. rec. Benedicti PP. XIV. Praedecessoris
+Nostri in simili forma Brevis pro approbatione Breviarii, Missalis,
+Kalendarii, et Martyrologii Fratrum Ordinis Minorum sancti Francisci
+Conventualium nuncupat. die decima sexta Februarii Anni 1742
+expeditis, necnon duobus Decretis memoratae Congregationis
+Cardinalium Sacris Ritibus praepositorum, die vigesima tertia Mensis
+Novembris Anni 1686, et die trigesima
+
+Augusti Anni 1687 editis, quibus auctoritate Apostolica per
+praesentes derogamus, iisque in ea, quae superius disposita
+adversantur, derogare intendimus. Monialibus vero S. Clarae, Tertii
+Ordinis S. Francisci, Conceptionistis, Coletanis, de Annuntiata,
+aliisque peculiaris alicujus Breviarii recitationi nullo S. Sedis
+praecepto obstrictis, quae vel sint Instituti conjunctionem aliquam,
+seu connexionem in sui origine, aut progressu cum Ordine Minorum
+habentis, vel Breviario alicujus Instituti Minoritici legitime
+utantur, sive aliquando usae fuerint, necnon personis tertii status
+Tertii Ordinis S. Francisci Choro non obligatis, etiam si Ministri
+Generalis Regulari directioni non subsint, Breviario, Diurno,
+Missali, ac Martyrologio Romano-Seraphicis, ita tamen, ut hactenus
+recensitae, aliaeque omnes personae hanc facultatem habentes, vel
+habiturae, quae usum illorum Librorum jam elegerant, seu eligent, ad
+eosdem Libros, quoad Kalendarium, Rubricas, caeterasque omnes et
+singulas eorum partes, se debeant conformare, perpetuis futuris
+temporibus utendi plenam et amplam facultatem auctoritate et tenore
+praedictis confirmamus, et respective impertimur: sicuti pariter
+Monialibus omnibus, aliisque quibuscumque personis, quae ex Nostro,
+vel ex Apostolicae Sedis vel praecepto, vel facultate iisdem Libris
+utuntur, aut postea utentur, ut Kalendarium respectivae Provinciae,
+seu Custodiae, quod adhibent, seu adhibebunt, per omnia, etiam quoad
+Officia, et quaslibet Officiorum partes, quae Fratribus ipsius
+Provinciae, seu Custodiae concessa, vel concessae fuerint, vel
+imposterum concedentur, sequi libere ac licite possint et valeant,
+auctoritate, et tenore praedictis concedimus: salva tamen semper in
+praemissis auctoritate Congregationis memoratorum Cardinalium Sacris
+Ritibus praepositorum. Necnon, ut nemo tam in Alma Urbe Nostra, ac
+universa Ecclesiastica ditione mediate, vel immediate Nobis, ac
+Successoribus Nostris Romanis Ponti-
+
+<!-- continues [scan p.19]. Note: the left-column lines at the very
+top of p.18 are partly shaved by the scan's inner margin (first few
+letters of several lines are cut off); restored by grammatical
+inference where the word is otherwise unambiguous -- flagged here
+rather than per-word since the inference is routine (e.g.
+"ve-|rsoque" for "universaque", "p[ost]quam"), not guesswork about
+substantive content. -->
