@@ -2402,3 +2402,134 @@ Dei requiéscant in pace.
 ℟. Amen.
 
 <!-- Continues [scan p.145]. -->
+
+<!-- [scan p.145, printed page 20] -->
+
+## IN FERIALI OFFICIO extra tempus Paschale.
+
+### AD PRIMAM.
+
+Pater noster. Ave María. Credo.
+
+℣. Deus in adjutórium. *11.*
+
+*Hymn.* Jam lucis orto sídere. *15.*
+
+*Per Annum, Antiphona.* Beáti qui ámbulant.
+
+*Tempore Adventus, Antiph.* de Laud. Domínicæ, aut ex própriis
+Laudibus.
+
+*Tempore Quadr. Aña.* Vivo ego.
+
+*Tempore Passiónis, Aña.* Líbera me Dómine.
+
+Psalmus. Deus in nómine tuo. *15.*
+
+*Post Psalm.* Deus in nómine tuo: loco Psalmi, Confitémini,
+dícitur unus ex infrascríptis Psalmis, secúndùm Ferias
+distínctis; Sábbato autem dicúntur tantum tres Psalmi sicut in
+Festis.
+
+### FERIA SECUNDA.
+
+Psalmus 23.
+
+Dómini est terra, et plenitúdo ejus: \* orbis terrárum, et
+univérsi qui hábitant in eo.
+
+Quia ipse super mária fundávit eum: \* et super flúmina
+præparávit eum.
+
+Quis ascéndet in montem Dómini: \* aut quis stabit in loco
+sancto ejus?
+
+Innocens mánibus, et mundo corde, \* qui non accépit in vano
+ánimam suam, nec jurávit in dolo próximo suo.
+
+Hic accípiet benedictiónem à Dómino: \* et misericórdiam à Deo
+salutári suo.
+
+Hæc est generátio quæréntium eum, \* quæréntium fáciem Dei
+Jacob.
+
+Attóllite portas príncipes vestras, et elevámini, portæ
+æternáles: \* et introíbit Rex glóriæ.
+
+Quis est iste Rex glóriæ? \* Dóminus fortis, et potens: Dóminus
+potens in prǽlio.
+
+Attóllite portas príncipes vestras, et elevámini, portæ
+æternáles: \* et introíbit Rex glóriæ.
+
+Quis est iste Rex glóriæ? \* Dóminus virtútum ipse est Rex
+glóriæ.
+
+### FERIA TERTIA.
+
+Psalmus 24.
+
+Ad te Dómine levávi ánimam meam: \* Deus meus in te confído, non
+erubéscam.
+
+Neque irrídeant me inimíci mei: \* étenim univérsi, qui sústinent
+te, non confundéntur.
+
+Confundántur omnes iníqua agéntes \* supervácuè.
+
+Vias tuas Dómine demónstra mihi: \* et sémitas tuas édoce me.
+
+Dírige me in veritáte tua, et doce me: \* quia tu es Deus
+salvátor meus, et te sustínui tota die.
+
+Reminíscere miseratiónum tuárum Dómine, \* et misericordiárum
+tuárum, quæ à sæculo sunt.
+
+Delícta juventútis meæ, \* et ignorántias meas ne memíneris.
+
+Secúndùm misericórdiam tuam meménto mei tu: \* propter bonitátem
+tuam Dómine.
+
+Dulcis et rectus Dóminus: \* proptér hoc legem dabit
+delinquéntibus in via.
+
+Díriget mansuétos in judício: \* docébit mites vias suas.
+
+Univérsæ viæ Dómini, misericórdia et véritas, \* requiréntibus
+testaméntum ejus, et testimónia ejus.
+
+Propter nomen tuum Dómine propitiáberis peccáto meo: \* multum
+est enim.
+
+Quis est homo qui timet Dóminum? \* legem státuit ei in via,
+quam elégit.
+
+Anima ejus in bonis demorábitur: \* et semen ejus hæreditábit
+terram.
+
+Firmaméntum est Dóminus timéntibus eum: \* et testaméntum ipsíus
+ut manifestétur illis.
+
+Oculi mei semper ad Dóminum: \* quóniam ipse evéllet de láqueo
+pedes meos.
+
+Réspice in me, et miserére mei: \* quia únicus et pauper sum
+ego.
+
+Tribulatiónes cordis mei multiplicátæ sunt: \* de
+necessitátibus meis érue me.
+
+Vide humilitátem meam, et labórem meum: \* et dimítte univérsa
+delícta mea.
+
+Réspice inimícos meos, quóniam multiplicáti sunt, \* et ódio
+iníquo odérunt me.
+
+Custódi ánimam meam, et érue me: \* non erubéscam quóniam
+sperávi in te.
+
+Innocéntes, et recti adhæsérunt mihi: \* quia sustínui te.
+
+Líbera Deus Israel, \* ex ómnibus tribulatiónibus suis.
+
+<!-- Continues [scan p.146]. -->
