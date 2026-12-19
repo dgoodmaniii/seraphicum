@@ -7293,3 +7293,111 @@ inflammatoriam præparationem.
 est, et qui erat, et qui ventúrus est.*
 
 <!-- Continues [scan p.119]. -->
+
+<!-- [scan p.119, printed folio CXII] -->
+
+<!-- This page continues the devotional preparation-prayers begun
+on the previous page: a responsorial canticle of praise (each
+versicle followed by the refrain "Et laudémus, et superexaltémus
+eum in sæcula"), then St. Francis's "Laudes Dei Altissimi" ("Tu es
+Dóminus Deus..."), a prayer before the Crucifix ("Omnípotens,
+Sanctíssime..."), and an oration to the Virgin Mary. Verse/refrain
+structure and accentuation are preserved as printed. -->
+
+...et laudémus, et superexaltémus eum in sæcula.
+
+Dignus es Dómine, Deus noster accípere laudem, glóriam, et
+honórem, et benedictiónem.
+
+Et laudémus, et superexaltémus eum in sæcula.
+
+Dignus est Agnus, qui occísus est accípere virtútem, et
+divinitátem, et sapiéntiam, et fortitúdinem, et honórem, et
+glóriam, et benedictiónem.
+
+Et laudémus, et superexaltémus eum in sæcula.
+
+Benedicámus Patrem, et Fílium cum sancto Spíritu.
+
+Et laudémus et superexaltémus eum in sæcula.
+
+Laudem dícite Deo omnes servi ejus, et qui timétis Deum pusílli,
+et magni.
+
+Et laudémus, et superexaltémus eum in sæcula.
+
+Laudent illum gloriósum cœli et terra: et omnis creatúra, quæ in
+cœlo est, et super terram, et subtus terram, mare, et terra, et
+ómnia, quæ in eis sunt.
+
+Et laudémus, et superexaltémus eum in sæcula.
+
+Glória Patri, et Fílio, et Spirítui sancto.
+
+Et laudémus, et superexaltémus eum in sæcula.
+
+Sicut erat in princípio, et nunc, et semper, et in sæcula
+sæculórum. Amen.
+
+Et Laudémus, et superexaltémus eum in sæcula.
+
+#### Oratio.
+
+Omnípotens, Sanctíssime, Altíssime, et Summe Deus, summum bonum,
+omne bonum, totum bonum, qui solus es bonus, tibi reddámus omnem
+laudem, omnem glóriam, omnem honórem, omnem benedictiónem, et
+ómnia bona tibi referámus semper. Amen.
+
+Tu es Dóminus Deus: Tu es Deus deórum, qui solus facis
+mirabília.
+
+Tu es fortis: Tu es magnus: Tu est Altíssimus: Tu es Pater
+sanctus, Rex cœli, et terræ.
+
+Tu es Trinus, et Unus Deus: Tu es bonus, omne bonum, summum
+bonum, Dómine Deus, unus, et verus.
+
+Tu es amor et cháritas: Tu es sapiéntia: Tu es humílitas: Tu es
+patiéntia: Tu es pulchritúdo.
+
+Tu es secúritas: Tu es quies: Tu es gáudium: Tu es spes nostra,
+et lætítia: Tu es justítia, et temperántia: Tu es fortitúdo, et
+prudéntia.
+
+Tu es omnes divítiæ ad sufficiéntiam: Tu es mansuetúdo: Tu es
+protéctor: Tu es custos, et defénsor: Tu es refúgium nostrum, et
+virtus.
+
+Tu es fides, Spes, et Cháritas nostra: Tu es magna dulcédo
+nostra: Tu es bónitas infiníta.
+
+Magnus, et admirábilis Dóminus Deus meus omnípotens, pius et
+miséricors Salvátor. Amen.
+
+#### Oratio.
+
+Omnípotens, ætérne, juste, et miséricors Deus, da nobis míseris,
+propter temetípsum semper fácere quod scimus te velle, et semper
+velle, quod tibi placet, ut intérius mundáti, et illumináti, et
+igne sancti Spíritus accénsi, possímus sequi vestígia
+dilectíssimi Fílii tui Dómini nostri Jesu Christi, et ad te,
+Altíssime, sola tua grátia felíciter pervenáire, qui in
+Trinitáte perfécta, et unitáte símplici vivis, et regnas, et
+gloriáris Deus omnípotens, in sæcula sæculórum. Amen.
+
+#### Oratio ad Virginem Mariam.
+
+Ave Dómina sancta, Regína sanctíssima, Dei génitrix María: quæ
+es perpétua virgo eléeta à sanctíssimo Patre de cœlo: quam
+consecrávit cum sanctíssimo Fílio et diléeto, ac Spíritu sancto
+Paráclito: in qua est, et fuit omnis plenitúdo grátiæ, et omne
+bonum: Ave ejus palátium: Ave tabernáculum ejus: Ave domus ejus:
+Ave vestiméntum ejus: Ave Fília, et Ancílla Altíssimi Regis
+Patris cœléstis: Mater sanctíssima Dómini nostri Jesu Christi,
+Sponsa Spíritus sancti: Et te precámur, ut dignéris oráre pro
+nobis, cum sancto Michaéle Archángelo, et ómnibus Virtútibus
+cœlórum, et ómnibus Sanctis, tuum dilectíssimum Fílium Dóminum
+nostrum, et Magístrum: Qui cum eódem Patre,
+[continues]
+
+<!-- Continues [scan p.120]. -->
