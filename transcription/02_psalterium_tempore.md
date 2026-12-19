@@ -511,3 +511,128 @@ quem fecérunt.
 [continues]
 
 <!-- Continues [scan p.130]. -->
+
+<!-- [scan p.130, printed page 5] -->
+
+In láqueo isto, quem abscondérunt, \* comprehénsus est pes
+eórum.
+
+Cognoscétur Dóminus judícia fáciens: \* in opéribus mánuum
+suárum comprehénsus est peccátor.
+
+Convertántur peccatóres in inférnum, \* omnes Gentes, quæ
+obliviscúntur Deum.
+
+Quóniam non in finem oblívio erit páuperis: \* patiéntia
+páuperum non períbit in finem.
+
+Exúrge, Dómine, non confortétur homo: \* judicéntur Gentes in
+conspéctu tuo.
+
+Constítue, Dómine, legislatórem super eos: \* ut sciant Gentes
+quóniam hómines sunt.
+
+Ut quid, Dómine recessísti longe, \* déspicis in
+opportunitátibus, in tribulatióne?
+
+Dum súperbit ímpius, incénditur pauper: \* comprehendúntur in
+consíliis quibus cógitant.
+
+Quóniam laudátur peccátor in desidériis ánimæ suæ: \* et
+iníquus benedícitur.
+
+Exacerbávit Dóminum peccátor: \* secúndùm multitúdinem iræ
+suæ non quæret.
+
+Non est Deus in conspéctu ejus: \* inquinátæ sunt viæ illíus in
+omni témpore.
+
+Auferúntur judícia tua à fácie ejus: \* ómnium inimicórum
+suórum dominábitur.
+
+Dixit enim in corde suo: \* Non movébor à generatióne in
+generatiónem sine malo.
+
+Cujus maledictióne os plenum est, et amaritúdine, et dolo: \*
+sub lingua ejus labor et dolor.
+
+Sedet in insídiis cum divítibus in occúltis, \* ut interfíciat
+innocéntem.
+
+Oculi ejus in páuperem respíciunt: \* insidiátur in abscóndito,
+quasi leo in spelúnca sua.
+
+Insidiátur ut rápiat páuperem: \* rápere páuperem, dùm áttrahit
+eum.
+
+In láqueo suo humiliábit eum: \* inclinábit se, et cadet cùm
+dominátus fúerit páuperum.
+
+Dixit enim in corde suo: Oblítus est Deus, \* avértit fáciem
+suam, ne vídeat in finem.
+
+Exúrge, Dómine Deus, exaltétur manus tua: \* ne obliviscáris
+páuperum.
+
+Propter quid irritávit ímpius Deum? \* dixit enim in corde suo:
+Non requíret.
+
+Vides, quóniam tu labórem et dolórem consíderas: \* ut tradas
+eos in manus tuas.
+
+Tibi derelíctus est pauper: \* órphano tu eris adjútor.
+
+Cóntere bráchium peccatóris, et malígni: \* quærétur peccátum
+illíus, et non inveniétur.
+
+Dóminus regnábit in ætérnum, et in sæculum sæculi: \* períbitis
+Gentes de terra illíus.
+
+Desidérium páuperum exaudívit Dóminus: \* præparatiónem cordis
+eórum audívit auris tua.
+
+Judicáre pupíllo et húmili, \* ut non appónat ultrà magnificáre
+se homo super terram.
+
+Psalmus 10
+
+In Dómino confído: quómodo dícitis ánimæ meæ: \* tránsmigra in
+montem sicut passer?
+
+Quóniam ecce peccatóres intendérunt arcum, paravérunt sagíttas
+suas in pháretra, \* ut sagíttent in obscúro rectos corde.
+
+Quóniam quæ perfecísti destruxérunt: \* justus autem quid
+fecit?
+
+Dóminus in templo sancto suo, \* Dóminus in cœlo sedes ejus.
+
+Oculi ejus in páuperem respíciunt: \* pálpebræ ejus intérrogant
+fílios hóminum.
+
+Dóminus intérrogat justum et ímpium: \* qui autem díligit
+iniquitátem, odit ánimam suam.
+
+Pluet super peccatóres láqueos: \* ignis, et sulphur, et
+spíritus procellárum, pars cálicis eórum.
+
+Quóniam justus Dóminus et justítias diléxit: \* æquitátem vidit
+vultus ejus.
+
+*In Advéntu, Antiph.* Confortáte manus dissolútas: confortámini,
+dícite: Ecce Deus noster véniet, et salvábit nos, allelúja.
+
+*Antiphona* Gaudéte omnes.
+
+*Per Annum, Antiphona* Deus judex justus, fortis et longánimis:
+numquid irascétur per síngulos dies?
+
+*Antiphona* Tu Dómine.
+
+Psalmus 11
+
+Salvum me fac, Dómine, quóniam defécit sanctus: \* quóniam
+diminútæ sunt veritátes à filiis hóminum.
+[continues]
+
+<!-- Continues [scan p.131]. -->
