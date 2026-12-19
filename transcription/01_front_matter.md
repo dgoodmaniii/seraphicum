@@ -7551,3 +7551,8 @@ Si Officium fit de Sancto iii. Lect. prima Benedictio erit:
 3. Ad societátem.
 
 <!-- Continues [scan p.122]. -->
+
+<!-- [scan p.122] Blank page (verso of folio CXIV), apart from
+scan artifacts and the digitization watermark. -->
+
+<!-- Continues [scan p.123]. -->
