@@ -3861,3 +3861,129 @@ Exáudi, Dómine, vocem deprecatiónis meæ, dum oro ad te: \* dum
 [continues]
 
 <!-- Continues [scan p.156]. -->
+
+<!-- [scan p.156, printed page 31] -->
+
+extóllo manus meas ad templum sanctum tuum.
+
+Ne simul trahas me cum peccatóribus: \* et cum operántibus
+iniquitátem ne perdas me:
+
+Qui loquúntur pacem cum próximo suo, \* mala autem in córdibus
+eórum.
+
+Da illis secúndùm ópera eórum, \* et secúndùm nequítiam
+adinventiónum ipsórum.
+
+Secúndùm ópera mánuum eórum tríbue illis: \* redde
+retributiónem eórum ipsis.
+
+Quóniam non intellexérunt ópera Dómini, et in ópera mánuum ejus
+\* déstrues illos, et non ædificábis eos.
+
+Benedíctus Dóminus: \* quóniam exaudívit vocem deprecatiónis
+meæ.
+
+Dóminus adjútor meus, et protéctor meus: \* in ipso sperávit
+cor meum, et adjútus sum.
+
+Et refióruit caro mea: \* et ex voluntáte mea confitébor ei.
+
+Dñus fortitúdo plebis suæ: \* et protéctor salvatiónum Christi
+sui est.
+
+Salvum fac pópulum tuum Dómine, et bénedic hereditáti tuæ: \*
+et rege eos, et extólle illos usque in ætérnum.
+
+*Antiph.* Dóminus defénsor vitæ meæ.
+
+*Antiphona* Adoráte.
+
+Psalmus 28.
+
+Afférte Dómino fílii Dei: \* afférte Dómino fílios ariétum.
+
+Afférte Dómino glóriam et honórem, afférte Dómino glóriam
+nómini ejus: \* adoráte Dóminum in átrio sancto ejus.
+
+Vox Dómini super aquas, Deus majestátis intónuit: \* Dóminus
+super aquas multas.
+
+Vox Dómini in virtúte: \* vox Dómini in magnificéntia.
+
+Vox Dómini confringéntis cedros: \* et confrínget Dóminus
+cedros Líbani:
+
+Et comminúet eas tamquam vítulum Líbani: \* et diléctus
+quemádmodum fílius unicórnium.
+
+Vox Dómini intercidéntis flammam ignis: \* Vox Dómini
+concutiéntis desértum: et commovébit Dóminus desértum Cades.
+
+Vox Dómini præparántis cervos, et revelábit condénsa: \* et in
+templo ejus omnes dicent glóriam.
+
+Dóminus dilúvium inhabitáre facit: \* et sedébit Dóminus Rex in
+ætérnum.
+
+Dóminus virtútem pópulo suo dabit: \* Dóminus benedícet pópulo
+suo in pace.
+
+Psalmus 29
+
+Exaltábo te Dómine quóniam suscepísti me: \* nec delectásti
+inimícos meos super me.
+
+Dómine Deus meus clamávi ad te, \* et sanásti me.
+
+Dómine eduxísti ab inférno ánimam meam: \* salvásti me à
+descendéntibus in lacum.
+
+Psállite Dño sancti ejus: \* et confitémini memóriæ sanctitátis
+ejus.
+
+Quóniam ira in indignatióne ejus: \* et vita in voluntáte ejus.
+
+Ad vésperum demorábitur fletus: \* et ad matutínum lætítia.
+
+Ego autem dixi in abundántia mea: \* Non movébor in ætérnum.
+
+Dómine in voluntáte tua, \* præstitísti decóri meo virtútem.
+
+Avertísti fáciem tuam à me, \* et factus sum conturbátus.
+
+Ad te Dómine clamábo: \* et ad Deum meum deprecábor.
+
+Quæ utílitas in sánguine meo, \* dum descéndo in corruptiónem?
+
+Nunquid confitébitur tibi pulvis, \* aut annuntiábit veritátem
+tuam?
+
+Audívit Dóminus, et misértus est mei: \* Dóminus factus est
+adjútor meus.
+
+Convertísti planctum meum in gáudium mihi: \* conscidísti
+saccum meum, et circumdedísti me lætítia:
+
+Ut cantet tibi glória mea, et non compúngar: \* Dómine Deus
+meus, in ætérnum confitébor tibi.
+
+*Antiphona* Adoráte Dóminum in aula sancta ejus.
+
+*Antiphona* In tua justítia.
+
+Psalmus 30.
+
+In te Dómine sperávi, non confúndar in ætérnum: \* in justítia
+tua líbera me.
+
+Inclína ad me aurem tuam, \* accélera ut éruas me.
+
+Esto mihi in Deum protectórem, et in domum refúgii, \* ut
+salvum me fácias.
+
+Quóniam fortitúdo mea, et refúgium meum es tu: \* et propter
+nomen tuum dedúces me, et enútries me.
+[continues]
+
+<!-- Continues [scan p.157]. -->
