@@ -382,3 +382,132 @@ neque qui salvum fáciat.
 [continues]
 
 <!-- Continues [scan p.129]. -->
+
+<!-- [scan p.129, printed page 4] -->
+
+<!-- Note: throughout the Psalter, the first letter of each psalm
+verse is printed as a decorative red-ink initial (unlike the
+rubric instructions, which are whole phrases in red); this is a
+typographic convention for visual navigation of the verses, not a
+rubric, and is not specially marked in this transcription. -->
+
+Dómine Deus meus, si feci istud, \* si est iníquitas in mánibus
+meis:
+
+Si réddidi retribuéntibus mihi mala, \* décidam méritò ab
+inimícis meis inánis.
+
+Persequátur inimícus ánimam meam, et comprehéndat, et concúlcet
+in terra vitam meam, \* et glóriam meam in púlverem dedúcat.
+
+Exúrge, Dñe, in ira tua: \* et exaltáre in fínibus inimicórum
+meórum.
+
+Et exúrge, Dómine Deus meus, in præcépto, quod mandásti: \* et
+Synagóga populórum circúmdabit te.
+
+Et propter hanc in altum regrédere: \* Dóminus júdicat pópulos.
+
+Júdica me, Dómine, secúndùm justítiam meam, \* et secúndùm
+innocéntiam meam super me.
+
+Consumétur nequítia peccatórum, et díriges justum, \* scrutans
+corda et renes Deus.
+
+Justum adjutórium meum à Dómino, \* qui salvos facit rectos
+corde.
+
+Deus judex justus, fortis et pátiens, \* numquid irascítur per
+síngulos dies?
+
+Nisi convérsi fuéritis, gládium suum vibrábit: \* arcum suum
+tendit, et parávit illum.
+
+Et in eo parávit vasa mortis: \* sagíttas suas ardéntibus
+efféct.
+
+Ecce parturíit injustítiam: \* concépit dolórem, et péperit
+iniquitátem.
+
+Lacum apéruit, et effódit eum: \* et íncidit in fóveam, quam
+fecit.
+
+Convertétur dolor ejus in caput ejus: \* et in vérticem ipsíus
+iniquitas ejus descéndet.
+
+Confitébor Dómino secúndùm justítiam ejus: \* et psallam nómini
+Dómini altíssimi.
+
+Psalmus 8.
+
+Dómine Dóminus noster, \* quàm admirábile est nomen tuum in
+univérsa terra!
+
+Quóniam eleváta est magnificéntia tua \* super cœlos.
+
+Ex ore infántium et lacténtium perfecísti laudem propter
+inimícos tuos, \* ut déstruas inimícum, et ultórem.
+
+Quóniam vidébo cœlos tuos, ópera digitórum tuórum, \* lunam et
+stellas, quæ tu fundásti.
+
+Quid est homo, quòd memor es ejus? \* aut fílius hóminis, quóniam
+vísitas eum?
+
+Minuísti eum paulò minùs ab Angelis, glória et honóre coronásti
+eum: \* et constituísti eum super ópera mánuum tuárum.
+
+Omnia subjecísti sub pédibus ejus, \* oves et boves universas,
+ínsuper et pécora campi:
+
+Vólucres cœli et pisces maris, \* qui perámbulant sémitas maris.
+
+Dómine Dóminus noster, \* quàm admirábile est nomen tuum in
+univérsa terra!
+
+Psalmus 9.
+
+Confitébor tibi Dómine, in toto corde meo: \* narrábo ómnia
+mirabília tua.
+
+Lætábor et exultábo in te: \* psallam nómini tuo, Altíssime.
+
+In converténdo inimícum meum retrórsum, \* infirmabúntur et
+períbunt à fácie tua.
+
+Quóniam fecísti judícium meum et causam meam: \* sedísti super
+thronum, qui júdicas justítiam.
+
+Increpásti Gentes, et périit ímpius: \* nomen eórum delésti in
+ætérnum et in sæculum sæculi.
+
+Inimíci defecérunt frámeæ in finem: \* et civitátes eórum
+destruxísti.
+
+Périit memória eórum cum sónitu: \* et Dñus in ætérnum pérmanet.
+
+Parávit in judício thronum suum: \* et ipse judicábit orbem
+terræ in æquitáte, judicábit pópulos in justítia.
+
+Et factus est Dóminus refúgium páuperi: \* adjútor in
+opportunitátibus, in tribulatióne.
+
+Et sperent in te, qui novérunt nomen tuum: \* quóniam non
+dereliquísti quæréntes te, Dómine.
+
+Psállite Dómino, qui hábitat in Sion: \* annuntiáte inter Gentes
+stúdia ejus.
+
+Quóniam requírens sánguinem eórum recordátus est: \* non est
+oblítus clamórem páuperum.
+
+Miserére mei, Dómine: \* vide humilitátem meam de inimícis meis.
+
+Qui exáltas me de portis mortis, \* ut annúntiem omnes
+laudatiónes tuas in portis fíliæ Sion.
+
+Exultábo in salutári tuo: \* infíxæ sunt Gentes, in intéritu,
+quem fecérunt.
+[continues]
+
+<!-- Continues [scan p.130]. -->
