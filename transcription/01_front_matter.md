@@ -5140,3 +5140,79 @@ solemnitate inferioris ordinis co-
 [continues]
 
 <!-- Continues [scan p.91]. -->
+
+<!-- [scan p.91, printed folio LXXX] -->
+
+...litur: præferetur illud, quod in eadem Ecclesia magis
+solemniter celebratur.
+
+82. Itaque principalis Patronus Loci, utpote festivus de
+Præcepto, ac S. Joachim æque festivus (translatus idcirco in
+Domin. infr. Oct. Assumpt., ne Festa de Præcepto multiplicarentur),
+præferuntur in occursu, prior ille Titulari propriæ Ecclesiæ, hic
+S. Rocho æqualis ritus: nisi priori casu obstet in Titulari
+insignis dignitas, vel in casu utroque solemnitas major, ut supra.
+
+83. IV. Festi proprietas: quæ si in utroque reperitur ex
+occurrentibus Festis: illud præfertur, quod magis proprium est.
+Primum e. g. locum obtinet Officium peculiaris propriæ Ecclesiæ;
+secundum, Religionis; tertium, Diœceseos; quartum, Nationis;
+postremum denique locum, Officium universalis Ecclesiæ. Itidemque
+Officium Civitatis anteferetur Officio Diœcesis; Officium
+Provinciæ Officio Nationis.
+
+84. Quod si ex duobus Officiis, quæ spectant ad eamdem classem
+Officiorum peculiaris Ecclesiæ (quorum nempe utrumque peculiari
+titulo aliquo, e. g. specialis Indulti, insignis Reliquiæ, aut
+alio simili, seu ambobus communi, seu diverso, in ea Ecclesia
+celebretur), unum insuper spectet ad classem aliam, ut ad Officia
+Religionis; alterum vero ad aliam nullam, vel ad classem aliam,
+aliasve inferiores, ut puta ad Officia Diœcesis, vel Nationis, vel
+utriusque, vel simul etiam ad Officia universalis Ecclesiæ; illud
+huic præferendum erit in occupatione diei. Idemque dicendum de
+duobus Officiis Religionis, vel Diœcesis, vel Nationis (quæ
+scilicet ambo speciali, seu specialibus titulis, ut supra, in
+Religione, vel Diœcesi, vel Natione recitantur); si unum ad aliam
+sequentem classem, alterum ad aliam, aliasve inferiores illa, vel
+ad aliam nullam pertineat.
+
+85. V. Natalitia dies. In hac enim alterutrum occurrentium
+Festorum existens, præponitur alteri, cui dies illa est solummodo
+assignata.
+
+86. VI. Dignitas exigua, quam habet Martyr Pontifex præ Martyre
+tantum, Martyr præ Confessore tantum, Papa præ Episcopo, Episcopus
+præ Confessore tantum, etc.
+
+87. VII. Recitationis Officii major antiquitas: nisi constet, hanc
+majorem antiquitatem non fuisse legitimam. In dubio autem de
+majori, minorive antiquitate; præferatur illius Officium, qui
+prius ex hac vita migravit.
+
+88. Ex qualitatibus enumeratis subsequens quælibet nullo prorsus
+modo attenditur, nisi præcedentes æquales omnino sint in Officiis
+occurrentibus, vel respective, nulli eorum competant. Alioquin
+Officium illud, in quo aliqua ex antecedentibus qualitatibus major
+est, seu reperitur, anteferri omnino debet: quantumcumque qualitas
+subsequens, vel subsequentes etiam simul omnes præcellant in
+altero, aliisve, in quibus præcedens illa minor est, vel deest.
+Sic e. g. insignis dignitas nullo modo attenditur, nisi æqualis
+sit ritus. Sic pariter solemnitatis, de qua n. 81, et seq. dictum
+est, nulla penitus ratio habetur, nisi tum æquali, sit ritus, tum
+æqualis, vel nulla insignis dignitas. Nam si alter e Sanctis,
+quorum Festa simul occurrunt, vel altiori gaudeat ritu, vel
+insignem habeat dignitatem; alter vero vel sit ritus inferioris,
+vel, etsi æqualis sit ritus, tamen insignem dignitatem non habeat,
+aut habeat minorem: ille præferendus erit isti, quamvis hujus
+Festum solemnitate maxima in ea Ecclesia celebretur, sitque etiam
+Festum ipsius Ecclesiæ maxime proprium, etc. Eodemque modo de
+aliis supradictis qualitatibus dicendum est.
+
+89. Quod autem hic, et alibi in Rubr. Gen. dicitur de
+transferendis, seu reponendis impeditis Festis; intelligendum est
+intra annum communem, qui in 31 Decembris desinit. Nam quæ Festa
+propter impedimentum sive accidentarium, sive perpetuum intra
+annum communem celebrari nequeunt, in sequentem annum tran-
+[continues]
+
+<!-- Continues [scan p.92]. -->
