@@ -7401,3 +7401,64 @@ nostrum, et Magístrum: Qui cum eódem Patre,
 [continues]
 
 <!-- Continues [scan p.120]. -->
+
+<!-- [scan p.120, printed folio CXIII] -->
+
+...et Spíritu sancto vivit, et regnat in sæcula sæculórum. Amen.
+
+*Hucusque sanctus P. N. Franciscus.*
+
+### ORATIO
+
+#### DICENDA ANTE DIVINUM OFFICIUM.
+
+Aperi, Dómine, os meum ad benedicéndum nomen sanctum tuum: munda
+quoque cor meum ab ómnibus vanis, pervérsis, et aliénis
+cogitatiónibus: intelléctum illúmina, afféctum inflámma; ut
+digne, atténte, ac devóte hoc Officium recitáre váleam, et
+exaudíri mérear ante conspéctum divínæ Majestátis tuæ. Per
+Christum Dóminum nostrum.
+
+Amen.
+
+Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris
+laudes Deo persólvisti, has tibi horas persólvo.
+
+#### Laudes ad terminandam recitationem cujusvis partis Divini Officii.
+
+Licet enim san. mem. Leo X plura, in favorem Fratrum Minorum
+sancti Francisci, pro vera intelligentia, et observantia
+præinsert. capitis *Doléntes*, concesserit, ac declaraverit, quæ
+continentur a litteris Cardinalis Laurentii, tituli Sanctorum
+Quatuor Coronatorum, ejusdem Pontificis ad sigillandam
+authenticationem deputato Palatio Apostolico, die prima
+Septembris 1518. expeditis, quæque per sequentes Privilegiorum,
+etiam vivæ vocis oraculo concessorum, approbationes, et
+confirmationes, nec non per Breve fel. record. Urbani VIII anni
+1635. Alias, incipiens, reddita sunt firmiora: adest tamen alia
+ipsiusmet Leonis Pontificis expressa concessio, qua plenariam
+remissionem omnium defectuum, in qualibet hora Divini Officii
+humana fragilitate commissorum, omnibus et singulis elargitus
+est, qui in fine Orationem dixerint a sancto Bonaventura
+dispositam; tenoris, qui sequitur.
+
+Sacrosánctæ et individuæ Trinitáti, crucifíxi Dómini nostri Jesu
+Christi humanitáti, beatíssimæ et gloriosíssimæ, semperque
+vírginis Maríæ fecúndæ integritáti: et ómnium Sanctórum
+universitáti, sit sempitérna laus, honor, virtus et glória ab
+omni creatúra, nobísque remíssio ómnium peccatórum per infiníta
+sæcula sæculórum. ℟. Amen.
+
+℣. Beáta víscera Maríæ vírginis, quæ portavérunt ætérni Patris
+Fílium.
+
+℟. Et beáta úbera, quæ lactavérunt Christum Dóminum.
+
+Pater noster, Ave María.
+
+Pro felíci statu Suæ Sanctitátis, et Ecclésiæ sanctæ Dei.
+
+<!-- A printer's ornament (a stylized flourish/dash, not text)
+appears below this point on the scan page. -->
+
+<!-- Continues [scan p.121]. -->
