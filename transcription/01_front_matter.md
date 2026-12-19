@@ -4120,3 +4120,78 @@ as a gathering signature) appears mid-column on this page, between
 sections 1 and 2 of De Oratione Dominica; not part of the body text.
 A stray "c" at the foot of the page is a catchword, as elsewhere.
 Continues [scan p.77]. -->
+
+<!-- [scan p.77, printed folio LXVI] -->
+
+(continuing De Precibus): ...dicuntur consuetae de Dominica, sed
+flexis genibus. Dicuntur autem Preces flexis genibus ab Hebdomadario
+usque ad V. *Dominus vobiscum,* ante primam Orationem: a
+circumstantibus autem usque ad Versum, *Benedicamus Domino,* post
+ultimam Orationem.
+
+5. In Vigiliis Preces Feriales dicuntur tantum ad Matutinum, et
+per Horas; ad Vesp. vero sequentes non dicuntur, quia inde fit de
+Festo. Quod si post Vigiliam sancti Mathiae sequatur primus dies
+Quadrag. in Vesp. dicuntur Preces feriales, quamvis dicenda sit
+Oratio Dominicae praecedentis, et non Vigiliae. Quod etiam
+servatur, quando in Feria vi. et Sabbato Quatuor Temporum
+Septembris fit Officium de Feria, cum in eis non occurrat Festum
+ix. Lect. tunc enim in Vesp. Fer. vi. dicuntur Preces, quamvis
+dicenda sit Oratio Dominicae praecedentis, non autem Feriae Quatuor
+Temporum.
+
+6. Psalmus, *Miserere,* dicitur cum Precibus ad Vesperas tantum, et
+Psalmus *De profundis,* ad Laudes. In Officio Defunctorum dicuntur
+Psalmi, qui in eo Officio designantur.
+
+## XXXV. De Commemorationibus seu Suffragiis Sanctorum.
+
+Commemorationes communes, seu Suffragia de Sanctis quae habentur
+in Psalter. post Vesper. Sabbati, dicuntur in fine Vesper. et
+Laudum, ab Oct. Epiph. usque ad Dominicam Passionis exclusive, et
+ab Oct. Pentec. usque ad Adventum exclusive, in Dominicis, Feriis
+et Festis (nisi Officium sit Duplex, vel infra Octavas, etiamsi de
+Dominica, vel Semidupl. infra eas fiat) et illis adjungitur commem.
+de Patrono, vel Titulo Ecclesiae, ante, vel post commem. de S.
+Maria, et de Apostolis, pro dignitate illius: ita tamen, ut semper
+ultimo loco ponatur commem. de Pace: et ante illas in feriali Offic.
+fit commem. de Cruce, quae habetur in Psalt. post Laudes Feriae ii.
+
+2. Tempore Paschali fit alia commem. de Cruce, ut ibi ponitur in
+Laudibus Feriae ii. post Dominicam in Albis et ea solum tunc
+dicitur, non tamen in Duplicibus, neque infra Octavas.
+
+3. Si facienda sit commem. alicujus Festi occurrentis, semper fit
+ante ipsa Suffragia consueta, etiam ante commem. de Cruce.
+
+4. Commemoratio de S. Maria, non fit cum aliis, quando dicitur
+ejus Officium parvum, nec quandocumque fit Officium de ea.
+
+## XXXVI. De Antiphonis B. Mariae in fine Officii.
+
+Antiphonae B. Mariae positae in fine Psalterii post Completorium,
+singulae dicuntur pro temporis diversitate, ut ibi annotatur,
+praeterquam in triduo majoris Hebdomadae ante Pascha.
+
+2. Dicuntur autem extra Chorum, tantum in fine Completorii, et in
+fine Matutini, dictis Laudib. si tunc terminandum sit Officium:
+alioquin, si alia subsequatur Hora, in fine ultimae Horae. In Choro
+autem semper dicuntur, quandocumque terminata aliqua Hora
+discedendum est a Choro.
+
+3. Numquam vero dicuntur post aliquam Horam, quando subsequitur
+cum Officio diei Offic. Defunctorum, vel Septem Psalmi
+Poenitentiales, aut Litaniae, praeterquam post Completorium, in quo
+semper dicuntur, etiamsi praedicta subsequantur: neque etiam
+dicuntur, quando post aliquam Horam immediate subsequitur Missa:
+dicuntur autem flexis genibus (praeterquam in diebus Dominicis, a
+primis Vesperis Sabbati, et toto tempore Paschali) Hebdomadario
+tamen ad Orationem surgente.
+
+## XXXVII. De Officio parvo B. Mariae, et aliis.
+
+De Officio parvo B. Mariae, de Officio Defunctorum, de Septem
+Psalmis Poenitentialibus et Litaniis, et de Psalmis Gradualibus,
+[continues]
+
+<!-- Continues [scan p.78]. -->
