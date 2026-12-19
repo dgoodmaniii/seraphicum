@@ -2533,3 +2533,129 @@ Innocéntes, et recti adhæsérunt mihi: \* quia sustínui te.
 Líbera Deus Israel, \* ex ómnibus tribulatiónibus suis.
 
 <!-- Continues [scan p.146]. -->
+
+<!-- [scan p.146, printed page 21] -->
+
+### FERIA QUARTA.
+
+Psalmus 25.
+
+Júdica me Dómine, quóniam ego in innocéntia mea ingréssus sum:
+\* et in Dómino sperans non infirmábor.
+
+Proba me Dómine, et tenta me: \* ure renes meos et cor meum.
+
+Quóniam misericórdia tua ante óculos meos est: \* et complácui
+in veritáte tua.
+
+Non sedi cum concílio vanitátis: \* et cum iníqua geréntibus non
+introíbo.
+
+Odívi ecclésiam malignántium: \* et cum ímpiis non sedébo.
+
+Lavábo inter innocéntes manus meas: \* et circúmdabo altáre tuum
+Dómine.
+
+Ut áudiam vocem laudis, \* et enárrem univérsa mirabília tua.
+
+Dómine diléxi decórem domus tuæ, \* et locum habitatiónis
+glóriæ tuæ.
+
+Ne perdas cum ímpiis Deus ánimam meam, \* et cum viris
+sánguinum vitam meam:
+
+In quórum mánibus iniquitátes sunt: \* déxtera eórum repléta
+est munéribus.
+
+Ego autem in innocéntia mea ingréssus sum: \* rédime me, et
+miserére mei.
+
+Pes meus stetit in diréćto: \* in ecclésiis benedícam te
+Dómine.
+
+### FERIA QUINTA.
+
+Psalmus 22.
+
+Dóminus regit me, et nihil mihi déerit: \* in loco páscuæ ibi me
+collocávit.
+
+Super aquam refectiónis educávit me: \* ánimam meam convértit.
+
+Dedúxit me super sémitas justítiæ, \* propter nomen suum.
+
+Nam et si ambulávero in médio umbræ mortis, non timébo mala: \*
+quóniam tu mecum es.
+
+Virga tua, et báculus tuus, \* ipsa me consoláta sunt.
+
+Parásti in conspéctu meo mensam, \* advérsus eos qui tríbulant
+me.
+
+Impinguásti in óleo caput meum: \* et calix meus inébrians
+quàm præclárus est!
+
+Et misericórdia tua subsequétur me \* ómnibus diébus vitæ meæ.
+
+Et ut inhábitem in domo Dómini, \* in longitúdinem diérum.
+
+### FERIA SEXTA.
+
+Psalmus 21.
+
+Deus Deus meus réspice in me: quare me dereliquísti? \* longè à
+salúte mea verba delictórum meórum.
+
+Deus meus clamábo per diem, et non exáudies: \* et nocte, et
+non ad insipiéntiam mihi.
+
+Tu autem in sancto hábitas, \* Laus Israel.
+
+In te speravérunt patres nostri: \* speravérunt, et liberásti
+eos.
+
+Ad te clamavérunt, et salvi facti sunt: \* in te speravérunt, et
+non sunt confúsi.
+
+Ego autem sum vermis, et non homo: \* oppróbrium hóminum, et
+abjéctio plebis.
+
+Omnes vidéntes me, derisérunt me: \* locúti sunt lábiis, et
+movérunt caput.
+
+Sperávit in Dómino, erípiat eum, \* salvum fáciat eum, quóniam
+vult eum.
+
+Quóniam tu es, qui extraxísti me de ventre: \* spes mea ab
+ubéribus matris meæ. In te projéctus sum ex útero:
+
+De ventre matris meæ Deus meus es tu, \* ne discésseris à me:
+
+Quóniam tribulátio próxima est: \* quóniam non est qui ádjuvet.
+
+Circumdedérunt me vítuli multi: \* tauri pingues obsedérunt me.
+
+Aperuérunt super me os suum, \* sicut leo rápiens et rúgiens.
+
+Sicut aqua effúsus sum: \* et dispérsa sunt ómnia ossa mea.
+
+Factum est cor meum tamquam cera liquéscens \* in médio ventris
+mei.
+
+Aruit tamquam testa virtus mea, et língua mea adhǽsit fáucibus
+meis: \* et in púlverem mortis deduxísti me.
+
+Quóniam circumdedérunt me canes multi: \* concílium
+malignántium obsédit me.
+
+Fodérunt manus meas et pedes meos: \* dinumeravérunt ómnia
+ossa mea.
+
+Ipsi verò consideravérunt et inspexérunt me: \* divisérunt sibi
+vestiménta mea, et super vestem meam misérunt sortem.
+
+Tu autem Dómine ne elongáveris auxílium tuum à me: \* ad
+defensiónem meam cónspice.
+[continues]
+
+<!-- Continues [scan p.147]. -->
