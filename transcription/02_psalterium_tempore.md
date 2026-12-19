@@ -1904,3 +1904,136 @@ Bonum est speráre in Dómino, \* quàm speráre in princípibus.
 [continues]
 
 <!-- Continues [scan p.141]. -->
+
+<!-- [scan p.141, printed page 16] -->
+
+Omnes Gentes circuiérunt me: \* et in nómine Dómini quia ultus
+sum in eos.
+
+Circumdántes circumdedérunt me, \* et in nómine Dómini quia
+ultus sum in eos.
+
+Circumdedérunt me sicut apes, et exarsérunt sicut ignis in
+spinis: \* et in nómine Dómini, quia ultus sum in eos.
+
+Impúlsus evérsus sum ut cáderem: \* et Dóminus suscépit me.
+
+Fortitúdo mea, et laus mea Dóminus: \* et factus est mihi in
+salútem.
+
+Vox exultatiónis, et salútis, \* in tabernáculis justórum.
+
+Déxtera Dómini fecit virtútem: déxtera Dómini exaltávit me: \*
+déxtera Dómini fecit virtútem.
+
+Non móriar, sed vivam: \* et narrábo ópera Dómini.
+
+Castígans castigávit me Dóminus: \* et morti non trádidit me.
+
+Aperíte mihi portas justítiæ, ingréssus in eas confitébor
+Dómino: \* hæc porta Dómini, justi intrábunt in eam.
+
+Confitébor tibi, quóniam exaudísti me: \* et factus es mihi in
+salútem.
+
+Lápidem, quem reprobavérunt ædificántes, \* hic factus est in
+caput ánguli.
+
+A Dómino factum est istud: \* et est mirábile in óculis
+nostris.
+
+Hæc est dies, quam fecit Dóminus: \* exultémus, et lætémur in
+ea.
+
+O Dómine, salvum me fac, o Dómine, benè prosperáre: \* benedíctus
+qui venit in nómine Dómini.
+
+Benedíximus vobis de domo Dómini: \* Deus Dóminus, et illúxit
+nobis.
+
+Constitúite diem solémnem in condénsis, \* usque ad cornu
+altáris.
+
+Deus meus es tu, et confitébor tibi: \* Deus meus es tu, et
+exaltábo te.
+
+Confitébor tibi, quóniam exaudísti me: \* et factus es mihi in
+salútem.
+
+Confitémini Dómino quóniam bonus: \* quóniam in sæculum
+misericórdia ejus.
+
+Psalmus 118.
+
+Beáti immaculáti in via, \* qui ámbulant in lege Dómini.
+
+Beáti, qui scrutántur testimónia ejus: \* in toto corde
+exquírunt eum.
+
+Non enim qui operántur iniquitátem, \* in viis ejus ambulavérunt.
+
+Tu mandásti \* mandáta tua custodíri nimis.
+
+Utinam dirigántur viæ meæ, \* ad custodiéndas justificatiónes
+tuas.
+
+Tunc non confúndar, \* cùm perspéxero in ómnibus mandátis tuis.
+
+Confitébor tibi in directióne cordis: \* in eo, quòd dídici
+judícia justítiæ tuæ.
+
+Justificatiónes tuas custódiam: \* non me derelínquas
+usquequáque.
+
+In quo córrigit adolescéntior viam suam? \* in custodiéndo
+sermónes tuos.
+
+In toto corde meo exquisívi te: \* ne repéllas me à mandátis
+tuis.
+
+In corde meo abscóndi elóquia tua: \* ut non peccem tibi.
+
+Benedíctus es Dómine: \* doce me justificatiónes tuas.
+
+In lábiis meis \* pronuntiávi ómnia judícia oris tui.
+
+In via testimoniórum tuórum delectátus sum, \* sicut in ómnibus
+divítiis.
+
+In mandátis tuis exercébor: \* et considerábo vias tuas.
+
+In justificatiónibus tuis meditábor: \* non oblivíscar sermónes
+tuos.
+
+Retríbue servo tuo, vivífica me: \* et custódiam sermónes tuos.
+
+Revéla óculos meos: \* et considerábo mirabília de lege tua.
+
+Incola ego sum in terra: \* non abscóndas à me mandáta tua.
+
+Concupívit ánima mea desideráre justificatiónes tuas, \* in omni
+témpore.
+
+Increpásti supérbos: \* maledícti qui declínant à mandátis
+tuis.
+
+Aufer à me oppróbrium et contémptum: \* quia testimónia tua
+exquisívi.
+
+Etenim sedérunt príncipes et advérsùm me loquebántur: \* servus
+autem tuus exercebátur in justificatiónibus tuis.
+
+Nam et testimónia tua meditátio mea est: \* et consílium meum
+justificatiónes tuæ.
+
+Adhæsit paviménto ánima mea: \* vivífica me secúndùm verbum
+tuum.
+
+Vias meas enuntiávi, et exaudísti me: \* doce me justificatiónes
+tuas.
+
+Viam justificatiónum tuárum ínstrue me: \* et exercébor in
+mirabílibus tuis.
+[continues]
+
+<!-- Continues [scan p.142]. -->
