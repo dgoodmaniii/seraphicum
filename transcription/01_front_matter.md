@@ -6796,3 +6796,76 @@ ac de facto impedita non sit, Officium cele-
 [continues]
 
 <!-- Continues [scan p.112]. -->
+
+<!-- [scan p.112, printed folio CI] -->
+
+...bretur: sin aliter celebretur in proxima die post illam pro
+eodem Officio similiter non impedita (si ante illam, ut supra, ne
+in casibus quidem secundi generis modo dictis ipsum sic a Missa
+sejunctum persolvi possit) Missæ vero satisfiat eo modo, ac die,
+de quibus in Rubr. pecul. Missal. loc. cit.
+
+228. Quæ tamen in duobus num. præc. dicta sunt, ea accipi debent,
+tanquam factu optima; ideoque facienda, si fieri commode possint.
+Alias poterit Officium in die sequenti, quæ pro Missa proxime
+impedita non est, una cum Missa ipsa persolvi; si hæc quidem
+ejusmodi sit, ut in sequentem diem juxta dictas Rubr. pecul.
+Missal., loc. cit., transferri debeat, vel possit. Nam si Missa
+non est hujusmodi; tunc Officium (si non persolvitur in
+præcedenti die simul cum Missa, ut num. 226) erit omnino in die
+sua persolvendum si hæc pro ipso impedita non est; secus in
+præcedente, vel sequente, pro eodem proxime non impedita.
+
+229. Quod autem dictum est supra de istiusmodi onerum
+translatione: id in casu impedimenti de facto, quod oriatur ex
+pluribus oneribus, quæ impleri omnia ea die non possint, debet
+certa lege peragi. Lex autem erit, ut in occupatione diei
+præferantur illa, quæ eamdem diem assignatam habent ab iis, qui
+eadem præscripserunt; ac de cetero pariter justitiæ (ubi hæc
+locum habet) vel æquitatis ordo religiose servetur.
+
+230. Dies porro impediti pro Officio a Missa de Requie, ut
+supra, sejuncto, ut et pro Officio quolibet, cui hæc adjuncta non
+est, sive alicui, sive nulli diei certæ addicto; sunt, soli, et
+omnes, qui sequuntur; excepto Officio in die obitus, quod
+sejunctum quoque a Missa cantata, potest in diebus omnibus, in
+quibus hæc (juxta Rubr. pecul. Missal. ad num. 2 Tit. V),
+solemniter etiam persolvi.
+
+231. I. Dominicæ (non quidem anticipatæ), ac dies alii supra
+(num. 219) primo, ac secundo loco commemorati; minime vero dies
+solemnes, de quibus num. 221, dummodo tamen Conventualis Missa,
+et Officia divina non impediantur. II. Dies, in qua occurrit
+Duplex aliquod 1, vel 2 Class., quomodocumque alterutrum in ea
+celebretur: non vero dies, in qua reponitur, nisi in hac
+celebretur solemnius in respectiva Ecclesia præ Duplicibus
+inferioris ritus. III. Octavæ privilegiatæ, videlicet
+Epiphaniæ, Paschæ, Pentecost., et SS. Corporis Christi tantum.
+IV. Tota major Hebdomada. V. Tandem Vigiliæ Nativit. Domini, et
+Pentecost. non autem Epiphaniæ.
+
+232. Hi tamen enumerati dies impediti non sunt, nisi quod
+attinet ad Officium canendum, vel recitandum publice in corpore
+eorumdem dierum. Quapropter in ipsis quoque diebus Officium idem
+in Choro post absolutas Vesperas, et Complector. (licet hoc
+dicatur statim post illas), solemniter quoque, persolvi poterit,
+ac persolvatur, si commode fieri potest: excepto tamen tempore
+Expositionis, de qua num. 219, ac diebus solemnioribus, iis
+nempe, in quibus, secundum pecul. Rubr. Missal. loco supr. cit.,
+vetitæ sunt Missæ solemnes de Requie, præsente etiam Corpore.
+
+233. Quoties autem vel SS. Sacramentum manet, ut supra
+expositum; vel dies aliqua ex ante dictis solemnioribus agitur;
+vel in die alia ex reliquis num. 231 recensitis Officium diei
+post Complector. (ut num. præc.) non possit: fiat, ut supra:
+nimirum Officium illud anticipetur, si anticipatio locum in eo
+habet, et fieri commode possit; alias protrahatur; utroque autem
+casu (si diei certæ sit addictum) omnino in primam diem non
+impeditam. Quod si facultas habeatur satisfaciendi Officio voce
+submissa; hoc modo illud recitari poterit, ac recitetur in
+memoratis quoque diebus solemnioribus (quamvis nulli statæ diei
+addictum sit,) absolutis Horis Canonicis, necnon (si sit quidem
+diei illi addictum) supra dicta etiam Expositione durante, hora
+tamen, qua minor esse populi frequentia solet.
+
+<!-- Continues [scan p.113]. -->
