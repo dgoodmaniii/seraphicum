@@ -6568,3 +6568,82 @@ rendered here in ordinary roman without special markup, since
 these are examples rather than quoted liturgical incipits. -->
 
 <!-- Continues [scan p.109]. -->
+
+<!-- [scan p.109, printed folio XCVIII] -->
+
+207. Apud nos de eo, iisve conjunctim, de quo vel quibus vi
+Rubricæ supr. num. 12, et infra num. 244 Officium dupl. i. Class.
+in Festo Tituli respectivæ Ecclesiæ fit; faciendum est quoque in
+eadem Ecclesia Suffragium; minime vero de alio Titulari
+quocumque, ac ne de Loci quidem Patrono.
+
+208. Quod si alicubi consuetudo vigeat faciendi præterea
+Suffragium de Patrono Loci, vel de hoc solummodo; servari illa in
+primo ex his casibus debebit; in secundo poterit. In casu tamen
+utroque de illo tantum, illisve conjunctim, ex Patronis
+particularibus, aut (si ita ferat consuetudo eadem) ex
+universalibus, agendum erit Suffragium, de quo, quibusve ritu
+duplici i. Classis celebratur Officium vi Rubricæ supra num. 17,
+et infra num. 244.
+
+209. Commemoratio ista Titularis, vel Patroni, vel utriusque ut
+supra, fieri debet loco suo secundum ordinem dignitatis, de quo
+num. 126. Si Sanctus alteruter, vel uterque sit Apostolus, alius
+a SS. Petro et Paulo; post hos de illo Commemoratio fiet. Quod si
+nulla præmineat dignitate insigni; post Commemorationem Seraphici
+Patris, et ante illam de ceteris Sanctis Ordinis; ac si tum de
+Titulari, tum de Patrono Suffragium agitur; prius agetur de illo,
+cui, si ambo occurrant; vel occurrerent eadem die, debetur in
+ipsa respectiva Ecclesia, vel deberetur prælatio.
+
+210. Ubi Ecclesia est in honorem S. Crucis dicata; in Officio
+quidem semiduplex adjiciendum est aliis, secundum ordinem
+dignitatis, Suffragium hujus Tituli; ordinarium nempe Crucis
+suffragium Officii ferialis: at in feriali Officio aliud nullum
+ordinario ante dicto addi potest. Contra autem si SS. Salvatori,
+seu Redemptori dicato Ecclesia sit; hujus Tituli Commemoratio in
+Officio etiam feriali ordinariis ceteris adjungi debet; servata
+tamen in casu hoc, et in aliis quibuscumque (comprehenso proinde
+in his ipsiusmet SS. Trinitatis Suffragio) in feriali Officio
+Suffragio Crucis prælatione.
+
+211. Pro Suffragio S. Mariæ prout sub Immaculatæ suæ
+Conceptionis Mysterio totius Sacræ Religionis nostræ singularis,
+et unica Patrona est, ac prout etiam (sive ipsamet absolute, sive
+sub eodem, aliove Mysterio Purificationis, Annunciationis,
+Assumptionis, etc.) Titularis est respectivæ Ecclesiæ; alia
+Commemoratio nulla adjungi potest consuetæ illi, *S. Maria,
+succurre etc.* Verum hæc ipsa, ob illam Patronatus, aut etiam
+Tituli, causam, etiam cum dicitur Officium parvum, prætermitti
+non potest, sed eo solum casu de quo mox.
+
+212. Ordinarium pariter de SS. Apost. Petro et Paulo Suffragium
+unicum adhibendum est in Ecclesiis, quarum uterque, vel
+alteruter, licet sub ratione aliqua peculiari (puta S. Petri ad
+Vincula, Conversionis S. Pauli etc.), Titularis est. Quod idem
+dictum sit de Suffragio S. P. N. Francisci in Ecclesiis in ejus
+honorem, ipsiusve Sacr. Stigmatum Deo dicatis.
+
+### Ad N. 4.
+
+213. Suffragium supradictum de S. Maria omitti debet in
+Sabbato, quo Officium votiv. Immaculatæ Conceptionis recitetur.
+Hoc ipsum dicendum de Suffragio Sancti cujuslibet in casu simili.
+Sic Suffragium S. P. N. Francisci omittitur, dum fit Officium
+votiv. Sacr. Stigmatum. Itemque Suffragium Omnium Sanctorum
+omittitur in Ecclesia in eorumdem honorem dicata, quoties in ea
+Ecclesia de ipsorum Vigilia recitatur Offic.: ut et quoties in
+eadem de eadem Vigilia in Offic. semiduplici commem. fit.
+Utroque autem casu hoc (sicut etiam cum alias in eadem Titulari
+Ecclesia agitur de Omnibus Sanctis Suffragium) non ideo reliqua
+consueta Suffragia omitti possunt.
+
+De aliis quibusdam ad hunc Tit. pertinentibus vid. supr. Tit.
+præc.
+
+### Ad Tit. XXXVII. De Offic. parv. B. M. V. et aliis N. 1.
+
+214. Præter Officia Defunctorum, quæ hic in Rubr. General.
+[continues]
+
+<!-- Continues [scan p.110]. -->
