@@ -636,3 +636,121 @@ diminútæ sunt veritátes à filiis hóminum.
 [continues]
 
 <!-- Continues [scan p.131]. -->
+
+<!-- [scan p.131, printed page 6] -->
+
+Vana locúti sunt unusquísque ad próximum suum: \* lábia dolósa,
+in corde et corde locúti sunt.
+
+Dispérdat Dóminus univérsa lábia dolósa, \* et linguam
+magníloquam.
+
+Qui dixérunt: Linguam nostram magnificábimus, lábia nostra à
+nobis sunt, \* quis noster Dóminus est?
+
+Propter misériam ínopum, et gémitum páuperum \* nunc exúrgam,
+dicit Dóminus.
+
+Ponam in salutári: \* fiduciáliter agam in eo.
+
+Elóquia Dómini, elóquia casta: \* argéntum igne examinátum,
+probátum terræ, purgátum séptuplum.
+
+Tu, Dómine, servábis nos: et custódies nos \* à generatióne hac
+in ætérnum.
+
+In circúitu ímpii ámbulant: \* secúndùm altitúdinem tuam
+multiplicásti filios hóminum.
+
+Psalmus 12.
+
+Usquequò, Dómine, obliviscéris me in finem? \* Usquequò avértis
+fáciem tuam à me?
+
+Quámdiu ponam consília in ánima mea, \* dolórem in corde meo per
+diem?
+
+Usquequò exaltábitur inimícus meus super me? \* réspice, et
+exáudi me, Dómine Deus meus.
+
+Illúmina óculos meos, ne unquam obdórmiam in morte: \* nequándo
+dicat inimícus meus: Prævalui advérsus eum.
+
+Qui tríbulant me exultábunt, si motus fúero: \* ego autem in
+misericórdia tua sperávi.
+
+Exultábit cor meum in salutári tuo: cantábo Dómino, qui bona
+tríbuit mihi: \* et psallam nómini Dómini altíssimi.
+
+Psalmus 13.
+
+Dixit insípiens in corde suo: \* Non est Deus.
+
+Corrúpti sunt, et abominábiles facti sunt in stúdiis suis: \*
+non est qui fáciat bonum, non est usque ad unum.
+
+Dóminus de cœlo prospéxit super fílios hóminum, \* ut vídeat si
+est intélligens, aut requírens Deum.
+
+Omnes declinavérunt, simul inútiles facti sunt: \* non est qui
+fáciat bonum, non est usque ad unum.
+
+Sepúlchrum patens est guttur eórum: linguis suis dolóse agébant,
+\* venénum áspidum sub lábiis eórum.
+
+Quorum os maledictióne et amaritúdine plenum est: \* velóces
+pedes eórum ad effundéndum sánguinem.
+
+Contrítio et infelícitas in viis eórum, et viam pacis non
+cognovérunt: \* non est timor Dei ante óculos eórum.
+
+Nonnè cognóscent omnes qui operántur iniquitátem, \* qui
+dévorant plebem meam sicut escam panis?
+
+Dóminum non invocavérunt, \* illic trepidavérunt timóre, ubi non
+erat timor.
+
+Quóniam Dóminus in generatióne justa est, consílium ínopis
+confudístis: \* quóniam Dóminus spes ejus est.
+
+Quis dabit ex Sion salutáre Israel? \* cùm avérterit Dóminus
+captivitátem plebis suæ, exultábit Jacob, et lætábitur Israel.
+
+Psalmus 14.
+
+Dómine, quis habitábit in tabernáculo tuo? \* aut quis
+requiéscet in monte sancto tuo?
+
+Qui ingréditur sine mácula, \* et operátur justítiam:
+
+Qui lóquitur veritátem in corde suo, \* qui non egit dolum in
+lingua sua:
+
+Nec fecit próximo suo malum, \* et oppróbrium non accépit
+advérsus próximos suos.
+
+Ad níhilum dedúctus est in conspéctu ejus malígnus: \* timéntes
+autem Dóminum glorífícat.
+
+Qui jurat próximo suo, et non décipit, \* qui pecúniam suam non
+dedit ad usúram, et múnera super innocéntem non accépit.
+
+Qui facit hæc, \* non movébitur in ætérnum.
+
+*In Adventu, Antiphona* Gaudéte omnes et lætámini; ecce quia
+véniet Dñus ultiónis, addúcet retributiónem: ipse véniet, et
+salvábit nos.
+
+℣. Ex Sion spécies decóris ejus.
+℟. Deus noster manifésté véniet.
+
+*Per Annum, Antiphona* Tu, Dómine, servábis nos, et custódies
+nos.
+
+℣. Memor fui nocte nóminis tui, Dómine.
+℟. Et custodívi legem tuam.
+
+*In Quadrages.* ℣. Ipse liberávit me de láqueo venántium.
+℟. Et à verbo áspero.
+
+<!-- Continues [scan p.132]. -->
