@@ -2659,3 +2659,131 @@ defensiónem meam cónspice.
 [continues]
 
 <!-- Continues [scan p.147]. -->
+
+<!-- [scan p.147, printed page 22] -->
+
+Erue à frámea Deus ánimam meam: \* et de manu canis únicam meam.
+
+Salva me ex ore leónis: \* et à córnibus unicórnium humilitátem
+meam.
+
+Narrábo nomen tuum frátribus meis: \* in médio Ecclésiæ laudábo
+te.
+
+Qui timétis Dóminum laudáte eum: \* univérsum semen Jacob
+glorificáte eum.
+
+Tímeat eum omne semen Israel: \* quóniam non sprevit, neque
+despéxit deprecatiónem páuperis.
+
+Nec avértit fáciem suam à me: \* et cùm clamárem ad eum exaudívit
+me.
+
+Apud te laus mea in ecclésia magna: \* vota mea reddam in
+conspéctu timéntium eum.
+
+Edent páuperes, et saturabúntur, et laudábunt Dóminum qui
+requírunt eum: \* vivent corda eórum in sæculum sæculi.
+
+Reminiscéntur et converténtur ad Dóminum \* univérsi fines
+terræ:
+
+Et adorábunt in conspéctu ejus \* univérsæ famíliæ Géntium.
+
+Quóniam Dómini est regnum: \* et ipse dominábitur Géntium.
+
+Manducavérunt et adoravérunt omnes pingues terræ: \* in
+conspéctu ejus cadent omnes qui descéndunt in terram.
+
+Et ánima mea illi vivet: \* et semen meum sérviet ipsi.
+
+Annuntiábitur Dómino generátio ventúra: \* et annuntiábunt cœli
+justítiam ejus pópulo qui nascétur, quem fecit Dóminus.
+
+*Sábbato nihil additur, ut supra in Rubrica. 20.*
+
+*Deinde dícitur Psalm.* Beáti immaculáti. *16.*
+
+*Per Annum, Antiphona* Beáti qui ámbulant in lege tua Dómine.
+
+*Temp. Advent., Antiph ex Laud. Domínicæ, aut ex própriis
+Laudib.*
+
+*Tempore Quadrages. Antiphona* Vivo ego, dicit Dóminus, nolo
+mortem peccatóris, sed ut magis convertátur, et vivat.
+
+*Temp. Passiónis, Antiph.* Líbera me, Dómine, et pone me juxta
+te: et cujúsvis manus pugnet contra me.
+
+Capítulum. Zach. 8. 19.
+
+Pacem et veritátem dilígite, ait Dóminus omnípotens.
+
+℟. Deo grátias.
+
+℟. breve. Christe Fili Dei vivi, Miserére nobis. *Et repetitur:*
+Christe Fili Dei vivi, miserére nobis.
+
+℣. Qui sedes ad déxteram Patris.
+℟. Miserére nobis. ℣. Glória Patri, et Fílio, et Spirítui
+sancto.
+
+℟. Christe Fili Dei vivi, miserére nobis.
+
+℣. Exúrge, Christe, ádjuva nos.
+℟. Et líbera nos propter nomen tuum.
+
+Kyrie eléison. Christe eléison. Kyrie eléison.
+
+Pater noster. secreto.
+
+℣. Et ne nos indúcas in tentatiónem.
+℟. Sed líbera nos à malo.
+
+Credo in Deum. secreto usque ad ℣. Carnis resurrectiónem.
+℟. Vitam ætérnam. Amen.
+
+℣. Et ego ad te Dómine clamávi.
+℟. Et manè orátio mea prævéniet te.
+
+℣. Repleátur os meum laude.
+℟. Ut cantem glóriam tuam, tota die magnitúdinem tuam.
+
+℣. Dómine avérte fáciem tuam à peccátis meis.
+℟. Et omnes iniquitátes meas dele.
+
+℣. Cor mundum crea in me Deus.
+℟. Et spíritum rectum ínnova in viscéribus meis.
+
+℣. Ne projícias me à fácie tua.
+℟. Et Spíritum sanctum tuum ne áuferas à me.
+
+℣. Redde mihi lætítiam salutáris tui.
+℟. Et spíritu principáli confírma me.
+
+*Quando ad Laudes non sunt dictæ Preces feriáles, statim dicit.*
+Adjutórium nostrum, et Confíteor Deo. *18.*
+
+*Quando autem ad Laudes dictæ sunt Preces feriáles inférius
+pósitæ post Laud. Feriæ ii., tunc ad Primam prædíctæ Preces, et
+sequéntes dicúntur flexis génibus.*
+
+℣. Eripe me Dómine ab hómine malo.
+℟. A viro iníquo éripe me.
+
+℣. Eripe me de inimícis meis, Deus meus.
+℟. Et ab insurgéntibus in me líbera me.
+
+℣. Eripe me de operántibus iniquitátem.
+℟. Et de viris sánguinum salva me.
+
+℣. Sic psalmum dicam nómini tuo in sæculum sæculi.
+℟. Ut reddam vota mea de die in diem.
+
+℣. Exáudi nos Deus salutáris noster.
+℟. Spes ómnium fínium terræ et in mari longè:
+
+℣. Deus in adjutórium meum in-
+[continues]
+
+<!-- Continues [scan p.148]. -->
