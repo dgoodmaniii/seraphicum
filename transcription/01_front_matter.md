@@ -5216,3 +5216,84 @@ annum communem celebrari nequeunt, in sequentem annum tran-
 [continues]
 
 <!-- Continues [scan p.92]. -->
+
+<!-- [scan p.92, printed folio LXXXI] -->
+
+...sferri non possunt, tametsi in ipso Mense Decembri, ejusque fine
+occurrant, ac sint ritus duplex, etiam majoris: sed de illis sola
+in diebus propriis fieri commemoratio debet, ut num. 59.
+
+### Ad N. 7.
+
+90. Priorem etiam repositionem Festis translatis attribuunt eæ
+ipsæ qualitates tres, quæ in concursu integritatem tribuunt
+Vesperarum; et quidem sine discrimine ullo, ita ut omnia, quæ a
+num. 125 ad 130 dicuntur (exceptis iis, quæ pertinent ad dies
+octavas, et infra oct., in quibus repositionum leges locum non
+habent), hic dicta esse putanda sint.
+
+91. Ubi vero Festa sint ut n. 132; eo solum casu est
+inspiciendum, utrum illa ab eadem die, an a diebus diversis
+translata sint. Ac si ab eadem die, reponi debent eo ipso ordine,
+qui num. 83, et seq. præscribitur: si autem a diversis, eo ipso
+ordine, quo in proprio respectivo Calendario sunt descripta,
+etiamsi dies, in quibus descripta sunt, natalitii non sint, sed
+assignati, quin utroque casu aliud quidcumque vel debeat, vel
+possit attendi.
+
+92. Dies porro non impediti, in quibus eadem reponi possunt (et
+consequenter, excepto solum casu, de quo num. 122, etiam debent),
+sunt solummodo I. illi, in quibus nullum occurrit Officium
+duplex, vel semiduplex, ex præcepto recitandum, vel simplex
+alicujus ex Feriis a Rubr. Gen. commemoratis (hoc Titulum num. 1
+post init., et post Tab. Occurr. num. 1). II. Dies infra eas
+octavas, de quibus num. 51, et sequent.
+
+93. His legibus ex parte non subsunt (præter Semiduplex, ut num.
+78), Festa hæc, quæ sequuntur. Ac I. Festum Nativ. S. Joann. Bapt.
+eo casu, de quo in Rubr. Gen. agitur (hoc Tit. num. 1, circa
+med.): alioque simili juxta num. 30. Transfertur autem in seq.
+diem 25 Junii solum Officium. In eamque transfertur, tametsi in
+ipsa Duplex occurrat, quod sit itidem 1 Class., simulque
+dignitatis majoris; ut
+
+<!-- Faint printer's signature mark here, as on earlier gatherings:
+"BREV. ROM. SERAPH." -->
+
+Festum illud, festorum omnium Legis Gratiæ prænuntium sua die 24
+Junii commemorationem saltem in Vesp. habeat. Cetera vero Festa e
+solemnioribus, etiamsi Festo hoc S. Joannis digniora, si eidem
+Festo Corporis Christi occurrant, sequi debent communes prædictas
+repositionum leges.
+
+94. II. Festum Annuntiationis B. M. V. Quod cum incidit vel (1) in
+alterutrum ex duobus diebus ultimis majoris Hebdomadæ; vel (2) in
+alium ex diebus præcedentibus ejusdem Hebdomadæ, aut in Hebdom.
+Paschalem; vel (3) in Dominicam aliquam Quadragesimæ ante Palmarum
+Dominicam, aut in festum per hoc idem tempus occurrens, quod
+secundum occurrentiæ regulas præferri debeat: transfertur, primo
+quidem casu, et secundo, in Feriam 2 post Dominicam in Albis:
+tertio casu in diem statim sequentem.
+
+95. Transfertur autem in dies paulo ante dictas, tamquam in dies
+proprias et fixas, pari cum privilegio, ac partim quoque majori,
+quam quo gaudet dies sua 25 Mart.: quo nempe providetur, quoad
+fieri rationabiliter potest, ut vel eadem die sua commemorationem
+in Vesp. habeat: vel e sede sua omnino pulsum, minus saltem, quoad
+ejus fieri potest, oberret, minusque procul a die tanti peracti
+Mysterii abducatur.
+
+96. Itaque in memoratis casibus arcenda sunt e subrogatis diebus
+prædictis, et in dies alios protrahenda festa, non modo translata
+etsi duplicia primæ Class., majorisque dignitatis, atque
+occurrentia inferioris, vel æqualis ritus, ac dignitatis: sed et
+occurrentia, in primo casu quæcumque, ut de translatis paulo ante
+dictum est, in reliquis casibus alia omnia ritu paria, etsi
+dignitate majora. At si in iisdem reliquis casibus occurrat in
+subrogatis diebus Festum aliquod ritus duplicis primæ Clas., uti
+etiam si in tertio ex iisdem casibus occurrat Dominica
+privilegiata: transferetur ulterius Annuntiationis officium in
+diem proxime sequentem, simili Dominica, vel
+[continues]
+
+<!-- Continues [scan p.93]. -->
