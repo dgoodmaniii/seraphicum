@@ -6179,3 +6179,79 @@ obliga-
 [continues]
 
 <!-- Continues [scan p.104]. -->
+
+<!-- [scan p.104, printed folio XCIII] -->
+
+...toria dispositio est, cur sint adhibendæ Lectiones ex uno
+potius, quam ex altero Communis loco. Nihilominus admodum
+congruit, ut si is immatura morte præreptus fuerit, maxime vero
+si simul sit unus ex illustrioribus; legantur potius ex primo
+loco: alias autem e secundo, præsertim si ille insuper, in
+humanis agens, paupertatem professus fuerit, vel ejusdem amor
+contemptusque divitiarum una fuerit ex Virtutibus, quæ in ipso
+splendidius emicuerunt.
+
+171. Quod vero spectat ad Virgines; debent in Offic. Virg. non
+Mart. adhiberi Lectiones, *De Virginibus. non Confitebor.* sicut
+contra in Offic. Martyrum non Virg. adhibendæ istæ, non illæ
+sunt. In Officio autem Virg. et Mart. etsi locum habent utræque;
+tamen congruit, ut Lection., *De Virginibus.* solis Virg. non
+Mart. reserventur.
+
+172. In Ecclesiis S. Mariæ Angelorum, in quibus de hoc Titulo
+agitur 2 Aug., ut supra num. 139, in ii. Noct. recitabuntur
+Lectiones ii. Noct. Nativitatis ejusdem B. M. V.; mutato in
+earumdem Lectionum prima verbo *Natali* in *Festivitate*. In
+Festo autem Dedicationis Sac. Patriarch. Basilicæ Assisien.
+Lectiones ii. Noct. erunt de Comm. Dedicationis, omissis
+Lectionib. propriis, ex concessione SS. D. N. Pii PP. VI. ut in
+Decreto per S. R. C. edito 22 Decembr. 1784.
+
+173. In Martyrum Officiis, quæ Lectionibus ii., vel iii.
+Nocturni vel utriusque, propriis carent; dum eadem a Tempore
+Paschali extra id Tempus transferuntur, Lectiones illæ sumuntur,
+si Officium est de pluribus, ex Communi plur. Mart. primo loco;
+si de uno, ex Communi unius Mart. primo pariter loco. Quod si
+occurrunt istiusmodi Officia extra Tempus Paschale, et ad
+Paschale transferuntur; desumuntur ex Communi Mart. Tempore
+Pasch. secundo loco, si de pluribus sit Officium; si vero de uno,
+ex primo loco ejusdem Communis: nisi aliter in propriis locis
+notetur (quæ clausula est ubique subaudienda).
+
+174. In Officiis votivis Lect. i. Nocturni erunt semper de
+Scriptura occurrente. Lectiones autem ii. ac iii. Noct., ut in
+propriis Festis. Ac si forsitan quandoque contingat, ut
+hujusmodi Officiorum aliquod, vel aliqua pluries fieri infra
+annum possint; recitentur (ubi suppetunt) Lectiones ii. ac iii.
+Noct. dierum Octavæ, suo quidem ordine. Excipitur Officium
+votivum SS. Corporis Christi, in quo servabitur distributio illa,
+quæ in Breviario habetur infra Octav. Festi ejusdem Sacratiss.
+Corporis. Ubi vero Lectiones Octavæ, quæ in hoc Breviario sunt,
+non sufficiant, vel in eo non suppetant, nisi Lectiones Festi,
+hæ ipsæ iterentur.
+
+### Ad N. 3.
+
+175. De Sanctis, ac Beatis, seu per se, seu per accidens
+simplicibus, (si tamen habeant Lectiones ii. Noct. proprias de
+vita, et gestis suis, vel unam saltem) recitanda est diebus eorum
+propriis nona Lectio in Officio occurrente (conflata ex omnibus,
+si plures sunt, ante dictis Lectionibus propriis in modum unius).
+Quæ præscriptio servanda semper est, dummodo Officium occurrens 1
+sit novem Lectionum. 2 Nono careat Responsorio. 3 Non recitetur
+idem ea die, in qua dicenda sit nona Lectio Dominicæ, vel
+Vigiliæ, aut alterius Feriæ. 4 Ejusmodi sit, ut illorum
+respective commemorationem, saltem in Laudibus, patiatur. Quæ
+autem Officia commemorationem patiantur Simplicium per accidens;
+dictum est num. 59: quæ vero per se Simplicium; habetur in Rubr.
+Gen. (Tit. IX. num. 4, et seq.)
+
+176. Quamobrem utriusque generis Simplicium nonam Lectionem
+admittunt Dominica vacans, et Dominica in Albis, pariterque
+Dominica infra Oct. SS. Corporis Christi: tum Vigilia Pentecostes,
+et Vigilia quoad solum jejunium, ut supra num. 44, anticipata:
+Feriæ item Adventus (inclusis illis, in quas incidunt Vigiliæ S.
+Thomæ, ac S. Andreæ, exclusis autem, ut supra, Feriis 4 Temp.);
+[continues]
+
+<!-- Continues [scan p.105]. -->
