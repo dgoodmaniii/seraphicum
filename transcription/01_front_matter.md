@@ -7556,3 +7556,8 @@ Si Officium fit de Sancto iii. Lect. prima Benedictio erit:
 scan artifacts and the digitization watermark. -->
 
 <!-- Continues [scan p.123]. -->
+
+<!-- [scan p.123] Blank page, apart from scan artifacts and the
+digitization watermark. -->
+
+<!-- Continues [scan p.124]. -->
