@@ -2787,3 +2787,134 @@ sequéntes dicúntur flexis génibus.*
 [continues]
 
 <!-- Continues [scan p.148]. -->
+
+<!-- [scan p.148, printed page 23] -->
+
+ténde. ℟. Dómine ad adjuvándum me festína.
+
+℣. Sanctus Deus, Sanctus fortis, Sanctus immortális. ℟. Miserére
+nobis.
+
+℣. Bénedic ánima mea Dómino.
+℟. Et ómnia quæ intra me sunt, nómini sancto ejus.
+
+℣. Bénedic ánima mea Dómino.
+℟. Et noli oblivísci omnes retributiónes ejus.
+
+℣. Qui propitiátur ómnibus iniquitátibus tuis. ℟. Qui sanat
+omnes infirmitátes tuas.
+
+℣. Qui rédimit de intéritu vitam tuam. ℟. Qui corónat te in
+misericórdia, et miseratiónibus.
+
+℣. Qui replet in bonis desidérium tuum. ℟. Renovábitur, ut
+áquilæ, juvéntus tua.
+
+℣. Adjutórium nostrum in nómine Dómini.
+℟. Qui fecit cœlum, et terram.
+
+*Deinde Hebdomadárius facit Confessiónem* Confíteor *etc., et
+réliqua, ut supra ad Primam. 18.*
+
+### IN FERIALI OFFICIO.
+
+*Temp. Pasch., et in Fest. per Ann. Post Psal.* Deus in nómine
+tuo, *dicúntur tantum Psalm.* Beáti immaculáti, *et R(etribue).
+15. Deinde Antíphona competens et réliqua, ut supra in
+Dominica. 17. sed in Duplícibus, et infra Octávas non dicúntur
+preces. Dicto* Benedicámus Dómino, *dícitur Prima de beáta
+María, si dicénda est; póstea légitur Martyrológium in Choro.
+Deinde dícitur* ℣. Pretiósa, *cum réliq. 19.*
+
+*Ad Absolutiónem Capítuli in Festis dícitur Capítulum Nonæ.*
+
+### AD TERTIAM.
+
+Pater. Ave. Deus in adjutórium.
+
+Hymnus.
+
+Nunc sancte nobis Spíritus,
+Unum Patri cum Fílio,
+Dignáre promptus íngeri
+Nostro refúsus péctori.
+
+Os, língua, mens, sensus, vigor
+Confessiónem pérsonent,
+Flamméscat igne cháritas,
+Accéndat ardor próximos.
+
+Præsta, Pater píissime,
+Patríque compar Unice,
+Cum Spíritu Paráclito,
+Regnans per omne sæculum.
+Amen.
+
+*In Dominicis per Annum, et tempore Paschali, Antiphona.*
+Allelúja.
+
+*In feriáli Officio, per Annum. Antiphona* Deduc me.
+
+*Temp. Advéntus, Antiph. de Laudib. Domin., aut ex própriis
+Laud.*
+
+*Tempore Quadrages. Antiphona* Advenérunt nobis.
+
+*Tempore Passiónis, Antiphona* Judicásti Dómine.
+
+Psalmus.
+
+Legem pone mihi, Dómine, viam justificatiónum tuárum: \* et
+exquíram eam semper.
+
+Da mihi intelléctum, et scrutábor legem tuam: \* et custódiam
+illam in toto corde meo.
+
+Deduc me in sémitam mandatórum tuórum: \* quia ipsam vólui.
+
+Inclína cor meum in testimónia tua: \* et non in avarítiam.
+
+Avérte óculos meos, ne vídeant vanitátem: \* in via tua
+vivífica me.
+
+Státue servo tuo elóquium tuum, \* in timóre tuo.
+
+Amputa oppróbrium meum, quod suspicátus sum: \* quia judícia
+tua jucúnda.
+
+Ecce concupívi mandáta tua: \* in æquitáte tua vivífica me.
+
+Et véniat super me misericórdia tua Dómine; \* salutáre tuum
+secúndùm elóquium tuum.
+
+Et respondébo exprobrántibus mihi verbum: \* quia sperávi in
+sermónibus tuis.
+
+Et ne áuferas de ore meo verbum veritátis usquequáque: \* quia
+in judíciis tuis supersperávi.
+
+Et custódiam legem tuam semper, \* in sæculum et in sæculum
+sæculi.
+
+Et ambulábam in latitúdine: \* quia mandáta tua exquisívi.
+
+Et loquébar in testimóniis tuis in conspéctu regum, \* et non
+confundébar.
+
+Et meditábar in mandátis tuis, \* quæ diléxi.
+
+Et levávi manus meas ad mandáta tua, quæ diléxi: \* et exercébar
+in justificatiónibus tuis.
+
+Memor esto verbi tui servo tuo, \* in quo mihi spem dedísti.
+
+Hæc me consoláta est in humilitáte mea: \* quia elóquium tuum
+vivificávit me.
+
+Supérbi iníquè agébant usquequáque: \* à lege autem tua non
+declinávi.
+
+Memor fui judiciórum tuórum à
+[continues]
+
+<!-- Continues [scan p.149]. -->
