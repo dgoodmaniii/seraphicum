@@ -1500,3 +1500,138 @@ Benedícite lux, et ténebræ Dómi-
 [continues]
 
 <!-- Continues [scan p.138]. -->
+
+<!-- [scan p.138, printed page 13] -->
+
+...no: \* benedícite fúlgura, et nubes Dómino.
+
+Benedícat terra Dóminum: \* laudet et superexáltet eum in
+sæcula.
+
+Benedícite montes, et colles Dómino: \* benedícite univérsa
+germinántia in terra Dómino.
+
+Benedícite fontes Dómino: \* benedícite mária, et flúmina
+Dómino.
+
+Benedícite cete et ómnia, quæ movéntur in aquis, Dómino: \*
+benedícite omnes vólucres cœli Dómino.
+
+Benedícite omnes béstiæ et pécora Dómino: \* benedícite filii
+hóminum Dómino.
+
+Benedícat Israel Dóminum: \* laudet et superexáltet eum in
+sæcula.
+
+Benedícite sacerdótes Dómini Dómino: \* benedícite servi Dómini
+Dómino.
+
+Benedícite spíritus, et ánimæ justórum Dómino: \* benedícite
+sancti, et húmiles corde Dómino.
+
+Benedícite, Ananía, Azaría, Mísael Dómino: \* laudáte, et
+superexaltáte eum in sæcula.
+
+Benedicámus Patrem, et Fílium cum sancto Spíritu: \* laudémus
+et superexaltémus eum in sæcula.
+
+Benedíctus es Dómine in firmaménto cœli: \* et laudábilis, et
+gloriósus, et superexaltátus in sæcula.
+
+*Hic non dicitur Glória Patri, neque Amen. In aliis Canticis
+dicunt.*
+
+*Tempore Paschali, Antiph.* Surréxit Christus de sepúlchro, qui
+liberávit tres púeros de camíno ignis ardéntis, allelúja.
+
+*Antiphona* Allelúja.
+
+*Per Annum, Antiph.* Tres púeri jussu regis in fornácem missi
+sunt, non timéntes flammam ignis, dicéntes: Benedíctus Deus.
+
+*Antiphona* Allelúja.
+
+Psalmus 148.
+
+Laudáte Dóminum de cœlis: \* laudáte eum in excélsis.
+
+Laudáte eum omnes Angeli ejus: \* laudáte eum omnes virtútes
+ejus.
+
+Laudáte eum sol et luna: \* laudáte eum omnes stellæ, et lumen.
+
+Laudáte eum cœli cœlórum: \* et aquæ omnes, quæ super cœlos
+sunt, laudent nomen Dómini.
+
+Quia ipse dixit, et facta sunt: \* ipse mandávit, et creáta
+sunt.
+
+Státuit ea in ætérnum, et in sæculum sæculi: \* præcéptum
+pósuit, et non præteríbit.
+
+Laudáte Dóminum de terra, \* dracónes, et omnes abýssi.
+
+Ignis, grando, nix, glácies, spíritus procellárum: \* quæ
+fáciunt verbum ejus:
+
+Montes, et omnes colles: \* ligna fructífera, et omnes cedri.
+
+Béstiæ, et univérsa pécora: \* serpéntes, et vólucres pennátæ.
+
+Reges terræ, et omnes pópuli: \* príncipes et omnes júdices
+terræ.
+
+Júvenes et vírgines, senes cum junióribus laudent nomen Dómini:
+\* quia exaltátum est nomen ejus solíus.
+
+Conféssio ejus super cœlum, et terram: \* et exaltávit cornu
+pópuli sui.
+
+Hymnus ómnibus sanctis ejus: \* filiis Israel, pópulo
+appropinquánti sibi.
+
+*Hic non dicitur Glória Patri.*
+
+Psalmus 149.
+
+Cantáte Dómino cánticum novum: \* laus ejus in Ecclésia
+sanctórum.
+
+Lætétur Israel in eo, qui fecit eum: \* et fílii Sion exúltent
+in rege suo.
+
+Laudent nomen ejus in choro: \* in tympano, et psaltério
+psallant ei.
+
+Quia beneplácitum est Dómino in pópulo suo: \* et exaltábit
+mansuétos in salútem.
+
+Exultábunt Sancti in glória: \* lætabúntur in cubílibus suis.
+
+Exaltatiónes Dei in gútture eórum: \* et gládii ancípites in
+mánibus eórum:
+
+Ad faciéndam vindíctam in natiónibus: \* increpatiónes in
+pópulis.
+
+Ad alligándos reges eórum in compédibus: \* et nóbiles eórum in
+mánicis férreis.
+
+Ut fáciant in eis judícium conscríptum: \* glória hæc est
+ómnibus sanctis ejus.
+
+*Hic non dicitur Glória Patri.*
+
+Psalmus 150.
+
+Laudáte Dóminum in sanctis ejus: \* laudáte eum in firmaménto
+virtútis ejus.
+
+Laudáte eum in virtútibus ejus: \* laudáte eum secúndùm
+multitúdinem magnitúdinis ejus.
+
+Laudáte eum in sono tubæ: \* laudáte eum in psaltério, et
+cíthara.
+[continues]
+
+<!-- Continues [scan p.139]. -->
