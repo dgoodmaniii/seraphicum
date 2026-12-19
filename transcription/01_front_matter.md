@@ -6484,3 +6484,87 @@ Festi Decollationis, mutato in hac verbo *Festivitas*, in
 [continues]
 
 <!-- Continues [scan p.108]. -->
+
+<!-- [scan p.108, printed folio XCVII] -->
+
+...rum, et Beatorum nomina propria, sive hæc simplicia sint, sive
+duplicia, ut Petrus Cœlestinus, Joanna Francisca, etc.: tum etiam
+dignitas Præcursoris, Baptistæ, Apostoli, Evangelistæ, Martyr.,
+Pontific., Confess., Virgin., atque etiam Regis, Reginæ. Ceterum,
+quacumque consuetudine non obstante, quæ, licet Bulla Piana
+antiquior, abusus est; expungi I. debent ab Orationibus Patriæ
+(S. Mariæ Magdalenæ Oratione excepta); uti de Cortona, de Paula,
+Nepomucenus, a Capistrano, etc. itemque Regnorum nomina, quibus
+Sancti, dum viverent, imperarunt; ut Danorum, Scotorum, etc. II.
+Cognomina (late sumpto vocabulo hoc) ut puta de Matha, Nolascus,
+Quintus, (in Orat. S. Pii), a S. Facundo, Gualbertus, Benitius,
+Nonnatus, a Cruce, etc. Quapropter omnia prædictorum generum
+additamenta tum in Breviariis, Missalibus, etc. in posterum
+imprimendis omitti debent, tum ex eam impressis deleri, neque
+alias ullatenus in Orationibus usurpari.
+
+### Ad Tit. XXXIII. De Symb. etc. N. 2.
+
+201. Ubi Festum SS. Trinitatis Octavam habet; Symbolum S.
+Athanasii recitare non licet, nisi in ipso die festo, et in die
+Octava.
+
+### Ad Tit. XXXIV. De Precib. N. 2.
+
+202. Quod in Rubr. Gen. hoc num. de Duplicibus dicitur, intelligi
+debet (ut in Tit. seq. N. 1), si Offic. ipsum diei sit duplex;
+non autem in casu, de quo num. 59. Quod autem dicitur (hic, et
+in cit. Tit. sequenti num. 1.) de Officio Dominicæ infra Octavas;
+intelligendum est de illis etiam Privilegiatis Dominicis, in
+quibus juxta num. 136. de die Oct., et infra Oct. fieri commem.
+debet. Limitandum vero est non modo quoad Dominic. Quadr., ac
+diem Ciner. ut num. 49; sed et quoad Officium anticipatum
+Dominicæ ii. post Epiphan., et alterius cujuslibet anticipatæ, in
+quo utpote feriali Officio, dicendæ semper sunt Preces
+(Dominicales quidem, nisi forte Officium istud anticipetur in
+Vigilia, juxta Rubr. Gen. hic num. 3. et 5.) itemque Suffragia,
+ceteraque ad præscriptum earumdem Rubr. General. (Tit. seq., ac
+37); omissa occurrentis, si quæ sit, diei infr. Oct.
+commemoratione in Laudibus.
+
+203. In Officio, quod quacumque de causa cum exteriori pompa,
+quantacumque ea sit, celebretur, ut cum Processione solemni,
+Indulgentia, expositione SS. Sacramenti etc., atque etiam cum
+Populorum concursu, non licet omittere Preces, vel Suffragia,
+quæ ipsius Officii ritus postulet. Nec licet pariter ab Officio
+illa sejungere, ac postea supplere; sed cum ipsomet Officio, quod
+integrant, dici debent omnino.
+
+204. In casibus num. 135 enumeratis, in quibus juxta num. 136
+fieri de Oct. commemoratio nequit, dici debent in ii. Vesp.
+Suffragia, et in sequenti Complector. Dominicales Preces; quando
+ratio temporis secundum Rubr. Gen. (hoc num. 2, ac Tit. seq.)
+illa, vel istas, vel utraque patitur. Quod servari debet in
+quarto etiam ex iisdem casibus in Completorio, si Vesperæ fuerint
+dimidiæ, aut etiam integræ de S. Eusebio, quamquam in ejus
+Officio ad Primam, ratione diei infra Octav., de qua ibi, non
+fuerunt recitatæ Preces.
+
+### Ad N. 5.
+
+205. In secundo ex casibus num. præc. memoratis, et alias,
+quando in Fer. iii ante Ciner. Vesperæ de ipsa Feria iii.
+dicuntur; si ea die occurrat Vigilia, dicendæ sunt in illis Vesp.
+juxta Rubr. Gen. hic num. 3, et 5 (etiam si non jejunetur),
+feriales Preces, ultra Suffragia, et ad Complector. consuetæ
+Preces flexis pariter genibus.
+
+### Ad Tit. XXXV. De Comm. seu Suffr. SS. N. 1.
+
+206. Commemorationibus communibus, quæ in Rubr. Gen., et hic
+infra exprimuntur, aliæ nulla adjici potest.
+
+<!-- Note: in N.200 (continued from the previous page) and here,
+a list of saints' bynames and royal/national appellations to be
+excised from the Orations (e.g. "de Cortona", "a Capistrano",
+"Danorum, Scotorum", "a Cruce") is printed in a plain, non-bold
+roman type set off against the surrounding bold body text;
+rendered here in ordinary roman without special markup, since
+these are examples rather than quoted liturgical incipits. -->
+
+<!-- Continues [scan p.109]. -->
