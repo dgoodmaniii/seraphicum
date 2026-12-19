@@ -4390,3 +4390,77 @@ consecrationis, aliisve similibus, in quibus hujusmodi Ti-
 [continues]
 
 <!-- Continues [scan p.81]. -->
+
+<!-- [scan p.81, printed folio LXX] -->
+
+(continuing N.12): ...tulares, respectivae Ecclesiae accurate
+nominantur omnes, nominatur primus. De altero autem, seu aliis, in
+cujus simul, seu quorum honorem Ecclesia benedicta, vel consecrata
+postremo fuerit, fieri quidem debet in altero, seu aliis respectivis
+diebus; sed ritu solum duplex majus, nisi legitima alia de causa
+(quae exceptio alibi quoque et supra, et infra censeri debet
+adjecta) ritus altior debeatur.
+
+13. Eodem ritu de Titulari Cathedralis Ecclesiae fieri debet in
+Coenobiis cunctis, quae in Dioecesi sunt; nempe de uno tantum, ut
+num. praec., praeterquam in casu num. 244. Cathedralis porro
+nomine hic veniunt etiam quasi Cathedrales Ecclesiae, quae ab
+Episcopi jurisdictione exemptae; suam ipsae jurisdictionem quasi
+Episcopalem in certo Territorio obtinent.
+
+14. De Dedicatione vero ipsius Cathedralis, vel quasi Cathedralis
+Ecclesiae ritu solum duplex secundae Classis agendum est in
+Conventu, seu Conventibus tantum, qui aut in civitate ipsa, vel
+oppido sunt, in qua vel quo Ecclesia illa, vel haec existit; aut in
+civitatis, oppidive suburbiis, aliisque locis quibuslibet ad
+aliquam civitatis, oppidive Paroeciam pertinentibus; non autem si
+in aliis Dioecesis partibus constituti sint.
+
+15. Ubi plures sunt Cathedrales aeque principaliter unitae, itaut
+adhuc sint separatae, ac solum ab uno eodemque regantur Episcopo;
+in Conventibus, qui in unaquaque ex unitis Dioecesibus siti sunt,
+de suae tantum Cathedralis Titulari ac Dedicatione, ut supra, fieri
+debet. Quod pariter de Patrono (de quo infra num. 18) dicendum
+est. Itidemque si Cathedra ex una in aliam Ecclesiam translata sit;
+de hujus, non de illius Titulari ac Dedicatione recitetur.
+
+16. Quod attinet ad Officia Patronorum (quo nomine hic illi solum
+intelligendi, qui vel ante Decretum Urbanum 23 Mart. 1630, uti
+tales celebrantur, vel post editum Decretum, idem, ad ipsius
+praescriptum electi, approbatique fuere); in unaquaque nostra
+Provincia et Congregatione celebrandum est ritu duplici primae
+Class. Officium de Patrono, quem illa habeat: veluti de sancto
+Michaele Archang. in utraque Alma Romana Provincia Min. Observ., et
+Ref., de sancto Ludovico Rege in Tertio Ordine extra Claustra, etc.
+
+17. Ritu eodem fieri debet Officium de duobus tantum principalibus
+Locorum Patronis (ubi autem hi plures sunt, de duobus
+principalioribus), quorum nempe dies festus de praecepto agitur vi
+Constitutionis Urbanae (incipient. Universa 22 Dec. 1642.); uno
+videlicet particulari, universali altero (excepto, quoad utrumque
+casu infra num. 244.)
+
+18. De particulari scilicet Civitatis Episcopalis Patrono fieri
+debet in Conventibus cunctis, qui in Dioecesi sunt. Excipitur
+dumtaxat casus, quo Locus aliquis (dummodo et ejusdem ille sit
+Dioecesis, et intra ipsius Loci spiritualem districtum Coenobium
+situm sit) suum colat peculiarem principalem Patronum: tunc enim in
+eo Coenobio de Patrono Civitatis Episcopalis nihil.
+
+19. Agendum praeterea de principali universali Patrono Ditionis
+totius (quo Ditionis vocabulo hic, et infra intelligitur Dominium
+universum Supremi cujuslibet Principis temporalis; sicut Provinciae
+nomine insignis pars ipsius Dominii, sive illa sit Regnum, sive
+Ducatus, Comitatus etc.). Quod si Ditionis Provincia, in qua
+positum Coenobium est, suum colit distinctum principalem Patronum;
+de hoc fieri debet, de Patrono vero Ditionis nihil. De alterutro
+autem universali Patrono fieri debet in omnibus solisque
+Conventibus constitutis in Locis, quae in spiritualibus ad aliquam
+Ditionis ejusdem, vel Provinciae Dioecesim pertinent.
+
+20. Ubi rationabilibus de causis dubitetur, quisnam ex Patronis
+pluribus vel Ditionis, vel Provinciae, vel Civitatis, etc., Patroni
+principalis ritu colendus sit; vel utrum principalis ritu coli
+debeat Patronus potius Civitatis Episco- [continues]
+
+<!-- Continues [scan p.82]. -->
