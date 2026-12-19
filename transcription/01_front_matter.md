@@ -5777,3 +5777,81 @@ how such red section-heading rubrics (as distinct from body-text
 rubrics) have been handled throughout this gathering. -->
 
 <!-- Continues [scan p.99]. -->
+
+<!-- [scan p.99, printed folio LXXXVIII] -->
+
+138. Festi S. Mathiæ, aliorumque Festorum quæ in anno communi
+diebus 24, 25, 26, 27, et 28 Februarii occurrunt, in anno
+intercalari dies proprii sunt dies 25, 26, 27, 28, et 29 ipsius
+Mensis.
+
+139. In Ecclesiis nostris, quarum Titularis est S. Maria
+Angelorum, si de hoc Titulo fieri hactenus consuevit die 2
+Augusti, servandum quidem est solitum; sed Officium cum Missa
+dicendum, prout in Festo S. Mariæ ad Nives, præter Lectiones 2
+Noct., de quibus infra in propria Rubr. (num. 17). Eodemque casu
+non est alia die agendum de Dedicat. Sac. Basilicæ Portiunculæ, in
+cujus Officii locum Officium Titularis prædictum die 2 Augusti
+subrogatum manet. Si autem de Titulo illo fieri consuevit in
+Festo Assumptionis ejusdem Deiparæ; servandum item est solitum;
+ac die 2 Augusti agendum de Consecratione Sac. Basilicæ, prout in
+aliis Ecclesiis Ordinis.
+
+140. Ubi nova Officia universo Ordini (sive speciatim, sive
+communiter cum aliis Ecclesiasticis Cœtibus) concedantur; si
+certa ac distincta Concessionis notitia opportune pervenerit:
+adeo ut imprimi illa in Calendariis possint, debebunt respective
+ab iis, ad quos pertinebit, publicari, et in ipsis Calendariis
+poni, atque ab omnibus recitari. Hæc eadem de Officio dicta sint,
+quod concedatur (ad formam quidem Rubricæ num. 27 in fin.) toti
+alicui Congregationi, Cœtui, vel Provinciæ: quod si accidat, ut
+notitia Officii sive universalis, sive peculiaris, ut supra, post
+impressionem perveniat Calendarii annui respectivæ Provinciæ; aut
+quamvis antea pervenerit, Officium tamen in Calendario ipso
+recensitum forte non fuerit, utroque casu Officium idem, etsi
+scripto fuerit a Superioribus promulgatum, eo anno, ad
+confusiones vitandas, nec in Choro, nec privatim ulli liceat
+recitare.
+
+141. At ubi concessio alicui tantum, vel aliquibus Provinciæ
+Conventibus facta sit: etsi certa, ac distincta ipsius notitia
+perveniat post editum Calendarium, tamen si pervenit ante diem
+propriam (ut supra n. 114 et seq.) ipsius Officii, vel ante diem,
+in quam idem eo anno fortasse transferendum sit; debebit illud eo
+ipso anno ante prædictam diem (una cum diei ipsius designatione,
+aliisque in ejus recitatione servandis) scripto, affligendo in
+idoneo respectivi Cœnobii loco, publicari, ac publicatum
+recitari.
+
+142. Quod vero attinet ad proprias Lectiones, Orationes, etc.;
+sive toti Ordini communes, sive peculiares, quæ pro Officio jam
+existente in Calendario Ordinis vel respectivo concedantur, et
+opportuno tempore perveniat; eæ quamquam nec in Calendario
+notatæ, nec alias publicatæ sint (quæ tamen et ipsæ, cum
+publicatæ recitari debeant, in tempore sunt publicandæ): poterunt
+nihilominus in Choro, atque etiam licet in Choro dictæ non sint,
+a privatim recitante, cui illarum exemplum fide dignum suppetat,
+in eodem Officio adhiberi. Hoc tamen, itemque illa, quæ hoc
+numero ac duobus præc. dicta sunt de novis Officiis. Lectionibus,
+etc. publicandis, recitandisque; intelligi de iis debent, quæ vel
+concessa fuerint præceptivis verbis, vel fuerint jam a Superioribus
+acceptata; videlicet a Capitulo Gen., vel a P. Ministro Gen., si
+toti Ordini concessa sint; aut, si sint peculiaria, vel ab
+eorumdem alterutro, vel Superioribus respectivis, num. 28.
+commemoratis.
+
+143. Officia de quibus initio dictum est (ad num. 1. Tituli I.),
+quoad Lect. Antiph. ceteraque omnia (servatis tamen iis, quæ vi
+ritus ex Rubricis servanda sunt) recitari debent juxta ordinem
+Breviarii nostri. Si autem in hoc illa 9 Lectionum Officia non
+extant, recitanda sunt juxta ordinem respectivi Communis, retenta
+quidem in casu hoc Oratione, vel Lectione, vel utraque, quam, vel
+quas Sanctus aliquis, in nostro Breviario simplex, proprias in
+ipso habeat.
+
+144. Nihil proinde ab alterutro respectivo ordine discrepans
+adhiberi in iisdem Officiis potest: nisi eo solum casu, quo certo
+constet, vel saltem ex Juris regulis
+[continues]
+
+<!-- Continues [scan p.100]. -->
