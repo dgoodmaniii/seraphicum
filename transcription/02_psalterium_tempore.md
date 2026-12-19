@@ -4242,3 +4242,131 @@ Dóminus.
 [continues]
 
 <!-- Continues [scan p.159]. -->
+
+<!-- [scan p.159, printed page 34] -->
+
+Custódit Dóminus ómnia ossa eórum: \* unum ex his non
+conterétur.
+
+Mors peccatórum péssima: \* et qui odérunt justum, delínquent.
+
+Rédimet Dóminus ánimas servórum suórum: \* et non delínquent
+omnes qui sperant in eo.
+
+*Antiphona* Rectos decet collaudátio.
+
+*Antiphona* Expúgna.
+
+Psalmus 34.
+
+Júdica, Dómine, nocéntes me: \* expúgna impugnántes me.
+
+Apprehénde arma et scutum: \* et exúrge in adjutórium mihi.
+
+Effúnde frámeam, et conclúde advérsus eos, qui persequúntur me:
+\* dic ánimæ meæ: Salus tua ego sum.
+
+Confundántur et revereántur, \* quæréntes ánimam meam.
+
+Avertántur retrórsum, et confundántur \* cogitántes mihi mala.
+
+Fiant tamquam pulvis ante fáciem venti: \* et Angelus Dómini
+coárctans eos.
+
+Fiat via illórum ténebræ et lúbricum: \* et Angelus Dómini
+pérsequens eos.
+
+Quóniam gratis abscondérunt mihi intéritum láquei sui: \*
+supervácuè exprobravérunt ánimam meam.
+
+Véniat illi láqueus, quem ignórat, et cáptio, quam abscóndit,
+apprehéndat eum: \* et in láqueum cadat in ipsum.
+
+Anima autem mea exultábit in Dómino: \* et delectábitur super
+salutári suo.
+
+Omnia ossa mea dicent: \* Dómine, quis símilis tibi?
+
+Erípiens ínopem de manu fortiórum ejus: \* egénum et páuperem à
+diripiéntibus eum.
+
+Surgéntes testes iníqui, \* quæ ignorábam, interrogábant me.
+
+Retribuébant mihi mala pro bonis: \* sterilitátem ánimæ meæ.
+
+Ego autem cùm mihi molésti essent, \* induébar cilício.
+
+Humiliábam in jejúnio ánimam meam: \* et orátio mea in sinu
+meo convertétur.
+
+Quasi próximum, et quasi fratrem nostrum, sic complacébam: \*
+quasi lugens, et contristátus sic humiliábar.
+
+Et advérsùm me lætáti sunt, et convenérunt: \* congregáta sunt
+super me flagélla, et ignorávi.
+
+Dissipáti sunt, nec compúncti, tentavérunt me, subsannavérunt
+me subsannatióne: \* frenduérunt super me déntibus suis.
+
+Dómine, quando respícies? \* restítue ánimam meam à malignitáte
+eórum, à leónibus únicam meam.
+
+Confitébor tibi in ecclésia magna, \* in pópulo gravi laudábo
+te.
+
+Non supergáudeant mihi qui adversántur mihi iníquè, \* qui
+odérunt me gratis, et ánnuunt óculis.
+
+Quóniam mihi quidem pacíficè loquebántur: \* et in iracúndia
+terræ loquéntes, dolos cogitábant.
+
+Et dilatavérunt super me os suum: \* dixérunt: Euge, éuge,
+vidérunt óculi nostri.
+
+Vidísti, Dómine, ne síleas: \* Dómine, ne discédas à me.
+
+Exúrge et inténde judício meo: \* Deus meus, et Dóminus meus in
+causam meam.
+
+Júdica me secúndùm justítiam tuam, Dómine Deus meus, \* et non
+supergáudeant mihi.
+
+Non dicant in córdibus suis: Euge, éuge, ánimæ nostræ: \* nec
+dicant: Devorávimus eum.
+
+Erubéscant et revereántur simul, \* qui gratulántur malis meis.
+
+Induántur confusióne et reveréntia \* qui magna loquúntur super
+me.
+
+Exúltent et læténtur qui volunt justítiam meam: \* et dicant
+semper: Magnificétur Dóminus, qui volunt pacem servi ejus.
+
+Et lingua mea meditábitur justítiam tuam, \* tota die laudem
+tuam.
+
+Psalmus 35.
+
+Dixit injústus, ut delínquat in semetípso: \* non est timor Dei
+ante óculos ejus.
+
+Quóniam dolósè egit in conspéctu ejus: \* ut inveniátur
+iníquitas ejus ad ódium.
+
+Verba oris ejus iníquitas, et dolus: \* nóluit intellígere, ut
+benè ágeret.
+
+Iniquitátem meditátus est in cubíli suo: \* ástitit omni viæ
+non bonæ, malítiam autem non odívit.
+
+Dómine in cœlo misericórdia tua: \* et véritas tua usque ad
+nubes.
+[continues]
+
+<!-- Note: the printed heading at this psalm reads "Psalmus 3"
+(the scan shows no final digit); by content (Vulgate "Dixit
+injustus, ut delinquat in semetipso") this is Psalm 35, and is
+numbered as such here — likely a printing defect dropping the
+final "5" rather than an intentional "3". -->
+
+<!-- Continues [scan p.160]. -->
