@@ -5697,3 +5697,83 @@ across this gathering and is rendered here in plain text per the
 established convention (only body-text rubrics are italicized). -->
 
 <!-- Continues [scan p.98]. -->
+
+<!-- [scan p.98, printed folio LXXXVII] -->
+
+...tenditur dignitas, ut puta si concurrat Patrocinium S. Joseph
+cum Festo quocumque ex illis, de quibus num. 128: utroque casu
+illi integræ in respectiva nostra Ecclesia debebuntur Vesperæ,
+quod supradicta solemnitate in ipsa celebretur; sola vero
+commemoratio alteri, quamquam et ipsum aliquantum solemniter
+colatur in eadem Ecclesia, ac in loco insuper Festivitatem habeat
+ex præcepto Ecclesiæ.
+
+132. Ceterum concurrentibus Officiis, in quibus nec ritus, nec
+dignitatis insignis discrimen occur.; neque etiam solemnitatis
+prædictæ, ita ut vel neutrum, vel utrumque solemnitate magna,
+etiamsi inæquali, colatur in Ecc. ipsa; semper Vesperæ dicendæ
+sunt a Cap. de seq. cum commem. præcedentis.
+
+133. Verumtamen si hæc ipsa æqualia modo dicta Officia sint de uno
+eodemque; non debent eo casu inchoari Vesperæ usque ad Capitulum
+de Officio præc., de quo per commemorationem (ut supra num. 35, et
+seq.) absolvi non possunt. Quapropter, nisi sint Officia Domini
+(de quibus num. 57); e.g. Inventionis S. Crucis, ac Dedicationis
+Ecclesiæ Catedralis, in quibus dimidiandæ adhuc sunt Vesperæ cum
+commemoratione præcedentis. Vesperæ integræ debentur Inventionis
+SS. Crucis cum commemoratione Dedicationis (vide notata ad num.
+125). In aliis quibuscumque integræ recitentur Vespere de
+sequenti (de quo, si essent Sanctorum diversorum Officia, potior
+diceretur pars, nempe Capitulum) sine comm. præced.
+
+134. Leges hactenus explicatæ (quod etiam dicendum de legibus
+occurrentiæ, et repositionis) in quibuscumque Officiis æque
+servari debent; etiamsi Officia, quæ secundum illas post, habenda
+sint, Officia Patronorum, vel Titularium, quæ in propriis locis,
+vel Ecclesiis celebrantur, aut aliud Officium quodcumque.
+
+### Ad N. 5 et 10.
+
+135. Cum dies Octava occurrit in Dominica privileg., in Fer. IV
+Ciner., in Vigilia Pentec. in die 17 Decem. tunc in præcedenti
+die (nisi die hoc recitatum sit de Officio duplici, vel
+semiduplici a die septima infra Octav. diverso) Vesperæ dici
+debent in 1 casu de Sabbato ut in Psalter., a Capit. de Dominica;
+in 2 integræ de Feria III; in 3 integræ de Feria VI; in 4 integræ
+de S. Eusebio, vel si Duplex, aut Semiduplex sequatur, secundum
+concurrentiæ leges.
+
+136. Nullo autem ex his casibus fieri de Octava commemoratio
+potest; præterquam si in primo casu occurrat eadem in aliqua ex
+tribus privilegiatis Dominicis ante Quadrages., aut in Dominica
+Adventus prima, vel secunda, vel tertia cadente ante diem 17
+Decembris. Nam tunc in utrisque Vesp. et Laudibus debet Octavæ
+commemoratio fieri. Ac si vi aut specialis dispositionis S.
+Sedis, aut consuetudinis, de qua num. 48, privilegium habeatur
+celebrandi Octavam aliquam, seu aliquas temporibus vetitis; fieri
+pariter eodem modo Octavæ commemoratio debet in Dominica tertia,
+in quamlibet diem incidat, et in quarta Advent.: nec non in Vesp.
+Feriæ VI in tertio casu: in quarto autem Vesperæ erunt de Octava.
+
+### Ad Tit. XI de ord. Offic. etc. N. 1.
+
+137. Ad rite ordinandum quotidianum Officium haberi præ oculis
+debent I, præmissum Calendarium Ordinis una cum Appendicibus
+respectivæ Provinciæ, et Conventus ad Calendarium idem: necnon
+Tabula Festorum mobilium. II. Hæ nostræ Rubricæ, quæ omnino ut
+jacent servari debebunt, suppletis dumtaxat iis, quæ in ipsis
+desinit, ex Rubricis generalibus, Decretisque Sac. Rit.
+Congregationis hucusque editis, et ex Rubric. pecul. anni 1696,
+ut infra num. 157. III. Ejusdem Sac. Congr. Decreta posthac
+edenda. Quorum si forte aliquod alicui ex nostris Rubricis
+adversari videatur, expendendum diligenter erit, num illud re
+ipsa secundum Juris principia particulari eidem Rubricæ deroget.
+VI. Rubricæ, quæ in hoc Breviario suis locis insertæ leguntur.
+
+<!-- Note: as on the preceding page, the section headings ("Ad N. 5
+et 10.", "Ad Tit. XI de ord. Offic. etc. N.") and running head are
+printed in red ink; rendered here in plain text, consistent with
+how such red section-heading rubrics (as distinct from body-text
+rubrics) have been handled throughout this gathering. -->
+
+<!-- Continues [scan p.99]. -->
