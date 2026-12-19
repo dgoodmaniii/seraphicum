@@ -1635,3 +1635,141 @@ cíthara.
 [continues]
 
 <!-- Continues [scan p.139]. -->
+
+<!-- [scan p.139, printed page 14] -->
+
+Laudáte eum in týmpano, et choro: \* laudáte eum in chordis, et
+órgano.
+
+Laudáte eum in cymbalis benesonántibus: laudáte eum in cymbalis
+jubilatiónis: \* omnis spíritus laudet Dóminum.
+
+Glória Patri.
+
+*Temp. Pasch., et per Annum, Antiph.* Allelúja, allelúja,
+allelúja.
+
+*Sequens Cap. dicitur in Dominicis, a II. post Epiph. usque ad
+Septuagésimam, et a Domin. III. post Pentec. usque ad Adventum.*
+
+Capítulum. Apoc. 7. 12.
+
+Benedíctio, et cláritas, et sapiéntia, et gratiárum áctio,
+honor, virtus, et fortitúdo Deo nostro in sæcula sæculórum.
+Amen.
+
+℟. Deo grátias.
+
+*Sic respondétur in fine ómnium Capitulórum.*
+
+*Quando ad Noct. dícitur Hymnus Primo die, quo, ad Laudes dícitur
+sequens*
+
+Hymnus.
+
+Ætérne rerum Cónditor,
+Noctem diémque qui regis,
+Et témporum das témpora,
+Ut álleves fastídium.
+
+Noctúrna lux viántibus,
+A nocte noctem ségregans,
+Præco diéi jam sonat,
+Jubárque solis évocat.
+
+Hoc excitátus Lúcifer
+Solvit polum calígine:
+Hoc omnis errónum cohors
+Viam nocéndi déserit.
+
+Hoc nauta vires cólligit,
+Pontíque mitéscunt freta:
+Hoc, ipsa petra Ecclésiæ,
+Canénte, culpam díluit.
+
+Surgámus ergo strénuè,
+Gallus jacéntes éxcitat,
+Et somnoléntos íncrepat,
+Gallus negántes árguit.
+
+Gallo canénte, spes redit,
+Ægris salus refúnditur,
+Mucro latrónis cónditur,
+Lapsis Fides revértitur.
+
+Jesu, labántes réspice,
+Et nos vidéndo córrige:
+Si réspicis, labes cadunt,
+Fletúque culpa sólvitur.
+
+Tu lux refúlge sénsibus,
+Mentísque somnum díscute:
+Te nostra vox primum sonet,
+Et vota solvámus tibi.
+
+Deo Patri sit glória,
+Ejúsque soli Fílio,
+Cum Spíritu Paráclito,
+Nunc, et per omne sæculum.
+Amen.
+
+*Per Annum,* ℣. Dóminus regnávit, decórem índuit.
+℟. Induit Dóminus fortitúdinem, et præcínxit se virtúte.
+
+*A Septuagésima usque ad Quadr.* ℣. Dómine, refúgium factus es
+nobis.
+℟. A generatióne, et progénie.
+
+*Quando ad Nocturn. dic. Hymn. Nocte surgéntes, ad Laud. dícitur*
+
+Hymnus.
+
+Ecce jam noctis tenuátur umbra,
+Lux et auróra rútilans corúscat:
+Súpplices rerum Dóminum canóra
+Voce precémur.
+
+Ut reos culpæ miserátus, omnem
+Pellat angórem, tríbuat salútem,
+Donet et nobis bona sempitérnæ
+Múnera pacis.
+
+Præstet hoc nobis Déitas beáta
+Patris, ac Nati, paritérque sancti
+Spíritus, cujus résonat per omnem
+Glória mundum. Amen.
+
+*Per Annum,* ℣. Dóminus regnávit, decórem índuit.
+℟. Induit Dóminus fortitúdinem, et præcínxit se virtúte.
+
+*In Adv. Hymnus.* En clara.
+℣. Vox clamántis in desérto: Paráte viam Dómini.
+℟. Rectas fácite sémitas ejus.
+
+*In Quadrag. Hymn.* O sol salútis.
+℣. Angélis suis Deus mandávit de te.
+℟. Ut custódiant te in ómnibus viis tuis.
+
+*Temp. Pass. Hymn.* Lustra sex.
+℣. Eripe me de inimícis meis, Deus meus.
+℟. Et ab insurgéntibus in me líbera me.
+
+*Temp. Pasch. Hymn.* Auróra cœlum purpúrat.
+℣. In resurrectióne tua, Christe, all.
+℟. Cœli, et terra læténtur, allelúja.
+
+Cánticum Zacharíæ. Lucæ 1. 68.
+
+Benedíctus Dóminus Deus Israel, \* quia visitávit, et fecit
+redemptiónem plebis suæ:
+
+Et eréxit cornu salútis nobis: \* in domo David púeri sui.
+
+Sicut locútus est per os sanctórum, \* qui à sæculo sunt,
+prophetárum ejus:
+
+Salútem ex inimícis nostris, \* et de manu ómnium, qui odérunt
+nos.
+[continues]
+
+<!-- Continues [scan p.140]. -->
