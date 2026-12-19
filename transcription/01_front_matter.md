@@ -5855,3 +5855,87 @@ constet, vel saltem ex Juris regulis
 [continues]
 
 <!-- Continues [scan p.100]. -->
+
+<!-- [scan p.100, printed folio LXXXIX] -->
+
+...præsumi possit, quod fuerit illud ipsum vel speciatim, vel
+generatim pro utroque Clero illius Loci approbatum, aut saltem,
+si sermo sit quidem de Sanctis, quos certum sit fuisse vere,
+proprieque canonizatos juxta ecclesiasticam respectivi temporis
+disciplinam, simulque in Breviario nostro 9 Lectionem Officium non
+habentibus, (de quibus insuper fiat ob rationem utrique Loci
+Clero communem, uti Concessionis utrique factæ, Patronatus Loci,
+etc.) nisi certo constet, vel præsumi, ut supra, possit, quod pro
+sæculari Clero ejusdem Loci approbatum fuerit sine clausula
+*tantum* vel simili; retenta tamen in hoc casu postremo Oratione
+propria, quæ in nostro Breviario extet, Sancti simplicis, ut
+supra, omissa autem Lectione, si Lect. 2 Noct. propriæ habeantur
+pro ante dicto Clero approbatæ.
+
+145. Ceterum, seclusa S. Sedis concessione, quæ de Jure, ut
+supra, itemque in aliis casibus respective sufficiat; si
+Calendarium annuum in assignandis aut prædictorum, aut aliorum
+quorumcumque Lectionibus, vel commemorationibus, aut in alio
+quocumque capite vel a Rubricis Generalibus, vel ab his nostris,
+vel ab hoc Breviario discrepet, Rubricis, et Breviario standum
+est.
+
+146. Ac universim, non licet a Rubricarum, vel Breviarii
+dispositionibus unquam recedere ex cujuscumque auctoritate
+(præterquam S. Sedis id permittentis vel generatim, vel
+speciatim), et ex causa quacumque, licet pietatis, aut etiam
+gravissima.
+
+147. Itaque si, exempli causa, Legatum aliquod relictum sit cum
+onere, ut Hæres, Legatarius, etc. celebrari per nos faciat
+Officium aliquod sub ritu vel altiori, vel cum Octava, quem neque
+vi Rubricarum, neque alias a S. Sede habet; eo casu, premissa ad
+normam Apostolicarum, et Ordinis Constitutionum protestatione de
+nullo prorsus jure Conventus, ejusve Syndici super Legato eodem;
+si postea Hæres, Legatarius, aliusve gravatus a Testatore ex
+libera voluntate sua celebrationem Officii nostratibus commiserit,
+poterit quidem ab ipsis, servatis reliquis ex earumdem
+Constitutionum præscripto servandis, Officium illud celebrari
+solemnius quod spectat ad pompam extrinsecam, numquam vero quod
+attinet ad Ecclesiasticum ritum.
+
+148. Multo autem minus fas est relinquere Officium diei pro
+Officio alio quocumque.
+
+149. Neque vi generalis communicationis Privilegiorum,
+Concessionum, Facultatum, etc. quamvis amplissime, recitare licet
+Officium, aut Officii partem (ut Orationem, Lectiones, etc.),
+aliis concessum, seu concessam. Nulla enim circa Officium, et
+quæ ad illud pertinet, ex capite communicationis prædictæ
+extensio admitti potest, ne inter ordines quidem Fratrum, et
+Monialium S.P.N. Francisci. Etsi ceteroquin Officia, Lectiones,
+aliæque Officii partes, quæ concessa sunt, et in posterum
+concedantur Fratribus vel totius Ordinis nostri, ut n. seq.: vel
+totius alicujus Provinciæ, aut Custodiæ, sive communiter cum
+nonnullis Provinciis aliis, sive speciatim, priora quidem
+recitare debent a Monialibus etiam, aliisque Personis omnibus,
+quæ, Breviario nostro ex Apostolicæ Sedis vel precepto, vel
+facultate utentes Calendarium Ordinis sequi debent; posteriora
+autem recitari ab iisdem possunt, si utantur etiam Calendario
+respectivæ Provinciæ, vel Custodiæ.
+
+150. Nulla insuper ex eodem communicationis capite circa
+prædicta fieri potest extensio inter unius ejusdemque Fratrum,
+vel Monialium Ordinis diversas Congregationes, Cœtus, Familias;
+ut puta inter nostri Ordinis Familias Transmontanam, et
+Cismontanam, aut inter Observantes, Reformatos, Excalceatos,
+Recollectos. Quæ tamen, postulante Patre Ministro Gener., aut
+Patre Procuratore Generali totius Ordinis, concessa sunt, et
+concedentur in posterum Ordin. Min. Observantium, aut Ordini Min.
+Observantium, et Reformatorum, ea sunt, et erunt intelligenda
+nostris Fratribus omnibus tum Regularis, tum Strictioris
+Observantiæ dire-
+[continues]
+
+<!-- Note: in N.150, the Order-names "Min. Observantium" /
+"Min. Observantium, et Reformatorum" are printed in a lighter,
+reddish-tinted type distinguishing them as proper names of
+Franciscan branches, overlapping slightly with the surrounding
+bold roman type; rendered here in plain roman text. -->
+
+<!-- Continues [scan p.101]. -->
