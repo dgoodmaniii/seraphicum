@@ -2155,3 +2155,123 @@ tértia die resurréxit à mórtuis.
 [continues]
 
 <!-- Continues [scan p.143]. -->
+
+<!-- [scan p.143, printed page 18] -->
+
+Ascéndit ad cœlos, sedet ad déxteram Dei Patris omnipoténtis: \*
+inde ventúrus est judicáre vivos, et mórtuos.
+
+Ad cujus advéntum omnes hómines resúrgere habent cum corpóribus
+suis, \* et redditúri sunt de factis própriis ratiónem.
+
+Et qui bona egérunt, ibunt in vitam ætérnam: \* qui verò mala, in
+ignem ætérnum.
+
+Hæc est fides Cathólica: \* quam nisi quisque fidéliter,
+firmitérque credíderit, salvus esse non póterit.
+
+Glória Patri.
+
+*Antiph.* Allelúja, allelúja, allelúja.
+
+*Tempore Paschali additur aliud allelúja.*
+
+Capítulum. I. Tim. 1. 17.
+
+Regi sæculórum immortáli, et invisíbili, soli Deo honor et
+glória in sæcula sæculórum. Amen.
+
+℟. Deo grátias.
+
+℟. breve. Christe Fili Dei vivi, Miserére nobis. *Et repetitur:*
+Christe Fili Dei vivi, miserére nobis.
+
+℣. Qui sedes ad déxteram Patris.
+℟. Miserére nobis.
+
+℣. Glória Patri, et Fílio, et Spirítui sancto.
+℟. Christe Fili Dei vivi, miserére nobis.
+
+℣. Exúrge, Christe, ádjuva nos.
+℟. Et líbera nos propter nomen tuum.
+
+*Sequentes Preces non dicúntur in Duplícibus, nec infra Octávas,
+sed tunc dicto R(esponsorio) brevi, dícitur Dóminus vobíscum, et
+Orátio, Dómine Deus, ut infra.*
+
+Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.
+*secreto usque ad* ℣. Et te nos indúcas in tentatiónem.
+
+℟. Sed líbera nos à malo. *Credo in Deum, secr. usque ad* ℣.
+Carnis resurrectiónem.
+
+℟. Vitam ætérnam. Amen.
+
+℣. Et ego ad te Dómine clamávi.
+℟. Et manè orátio mea prævéniet te.
+
+℣. Repleátur os meum laude.
+℟. Ut cantem glóriam tuam, tota die magnitúdinem tuam.
+
+℣. Dómine avérte fáciem tuam à peccátis meis.
+℟. Et omnes iniquitátes meas dele.
+
+℣. Cor mundum crea in me Deus.
+℟. Et spíritum rectum ínnova in viscéribus meis.
+
+℣. Ne projícias me à fácie tua.
+℟. Et Spíritum sanctum tuum ne áuferas à me.
+
+℣. Redde mihi lætítiam salutáris tui.
+℟. Et spíritu principáli confírma me.
+
+℣. Adjutórium nostrum in nómine Dómini.
+℟. Qui fecit cœlum, et terram.
+
+*Deinde Hebd. facit confessiónem.*
+
+Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto
+Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis
+Petro et Paulo, beáto P. N. Francísco, ómnibus Sanctis, et vobis
+fratres: quia peccávi nimis cogitatióne, verbo, et ópere: mea
+culpa, mea culpa, mea máxima culpa. Ideò precor beátam Maríam
+semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem
+Baptístam, sanctos Apóstolos Petrum et Paulum, beátum P. N.
+Francíscum, omnes Sanctos, et vos fratres, oráre pro me ad
+Dóminum Deum nostrum.
+
+*Chorus respondet:*
+
+Misereátur tui omnípotens Deus, et dimíssis peccátis tuis,
+perdúcat te ad vitam ætérnam.
+
+℟. Amen.
+
+*Deinde repetit confessiónem: et ubi dícitur, vobis fratres, et
+vos fratres, dicátur, tibi pater, et te pater.*
+
+*Facta confessióne a Choro Hebdomadárius dicit:*
+
+Misereátur vestri omnípotens Deus, et dimíssis peccátis véstris,
+perdúcat vos ad vitam ætérnam. ℟. Amen.
+
+Indulgéntiam, absolutiónem, et remissiónem peccatórum nostrórum
+tríbuat nobis omnípotens et miséricors Dóminus. ℟. Amen.
+
+*Et prosequitur* ℣. Dignáre Dómine die isto.
+℟. Sine peccáto nos custodíre.
+
+℣. Miserére nostri Dómine.
+℟. Miserére nostri.
+
+℣. Fiat misericórdia tua, Dómine, super nos.
+℟. Quemádmodum sperávimus in te.
+[continues]
+
+<!-- Note: the Confiteor on this page includes "beáto P. N.
+Francísco" (Blessed our Father Francis) after the Apostles Peter
+and Paul, matching the Franciscan-specific addition to the
+Confiteor prescribed in the Rubricae Peculiares, N. 158 (scan
+p.102, folio XCI) earlier in this book. -->
+
+<!-- Continues [scan p.144]. -->
