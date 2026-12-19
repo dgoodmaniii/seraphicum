@@ -5613,3 +5613,87 @@ its several occurrences on this page; rendered here in italics per
 the established convention for red-ink text. -->
 
 <!-- Continues [scan p.97]. -->
+
+<!-- [scan p.97, printed folio LXXXVI] -->
+
+...tur, ritu simplici, sicut alia per se Simplicia, de quibus in
+Rubr. hic, et alibi agitur, celebrari debet, si ritum hunc ex
+præcepto habet, ut Officium S. Remigii 1 Oct. Quod si non habet
+omnino prætermittatur.
+
+### Ad Tit. XI. De Concurr. Offic. N. 2 ad 7.
+
+125. Alterutri ex concurrentibus Officiis integras Vesperas solæ
+tres qualitates tribuunt: quarum duo postremæ non attenduntur,
+nisi secundum regulam traditam n. 88. I. Ritus altior, exceptis
+tantum quatuor diebus Octavis in Rubr. Gen. recensitis (hic num.
+7, et post Tab. Concurr. num. 1, et seq.); quæ etsi sunt ritus
+duplicis minoris tantum, privilegio tamen gaudent ibidem expresso
+(vid. simul supr. num. 57 post med.). Ritum autem non attollit
+Octava, qua ex duobus Duplicibus 2 Class. unum gaudeat, careat
+alterum.
+
+126. II. Dignitas, nimirum insignis, qua eminent Festa quædam hoc
+ordine. 1 Festa Domini: in quibus numerandum Festum Dedicationis
+Ecclesiæ ex iteratis, etiam novissimis, S. R. C. Decretis. Pro
+Festo Dedicationis Ecclesiæ standum est Tabellæ Breviarii Romani
+Festorum duplicium primæ classis: ubi Festum Dedicationis ponitur
+post Festum omnium Sanctorum. 2 Deiparæ Virginis. 3 SS.
+Angelorum. 4 S. Jo. Baptistæ. 5 S. Joseph Spons. B. M. V. 6 SS.
+Apostolorum, et Evangelistarum: supra quos alteros nullam
+Apostoli prælationem obtinent, nisi in occursu dumtaxat. 7 Apud
+nos, nostroque Breviario utentes, Festum S. P. N. Francisci, et
+Festum omnium Sanctorum Trium Ordinum ejusdem Seraphici Patris. In
+horum omnium Festis primariis attenditur dignitas, licet quædam
+ex his duplicia tantum minora sint, in quibus numerari debet
+Festum Commemorationis S. Pauli.
+
+127. Non attenditur autem 1 in secundariis eorumdem Festis
+(præterquam Domini, ac B. M. V.), cujuscumque sint ritus ut in
+Patrocinio S. Joseph, Decollat. S. Joan. Bapt., utraque Cathedra
+S. Petri, Conversione S. Pauli, etc. Quamobrem concurrentibus
+Festo S. Philippi, et Jacobi, vel S. Marci Evang. ac Festo
+Patrocinii S. Joseph æqualis ritus; sola huic debetur
+commemoratio. 2. In Festorum, etiam primariorum, diebus Octavis:
+exceptis diebus octavis Domini, ac Deiparæ, et die Octava S.
+Joannis Apost. concurrente cum Octava SS. Innocent. 3 In Festis,
+et Officiis semiduplicibus, etiam Domini (præterquam in
+Dominicæ secundis Vesperis): ut in Officiis dierum infra Octavas,
+in votivis SS. Sacramenti etc.
+
+128. In aliorum porro quorumcumque Sanctorum Festis, licet
+primariis, nulla ratio habetur dignitatis illius exiguæ, de qua
+n. 86.
+
+129. Itaque in ritus æqualitate integræ assignandæ sunt Vesperæ
+Officio illi, quod secundum ordinem, num. 126 descriptum, dignus
+sit; sola vero commemoratio alteri, quod secundum ordinem ipsum
+sit minus dignum, vel sit ex iis, in quibus, ut dictum est n.
+127, et seq., dignitas non attenditur.
+
+130. III. Solemnitas magna, qua Festum quodcumque (dummodo duplex
+sit) in nostra respectiva Ecclesia celebretur. Quo magnæ
+solemnitatis nomine hic debet intelligi solemnitas sita tum in
+exteriori pompa, scilicet in Officii, aut saltem Vesperarum
+ipsarum, solemni cantu, juncto cum apparatu Templi, vel Altaris,
+Supplicatione ritu solemni peracta, Indulgentia Plenaria, aliisve
+id generis; tum simul in concursu Populi: adeo ut solemnis
+celebratio Officii, seu Vesperarum, et aliquod, seu aliqua alia e
+supra dictis una cum concursu hoc solemnitatem efficiant, quæ
+comparate ad Civitatem illam, Oppidum, Pagum vere sit magna: Quod
+autem Festum habeat, vel non habeat annexum Præceptum Ecclesiæ
+audiendi Sacrum; id minime attenditur: nisi vero alia: seu aliæ,
+ut supra, solemnitatis partes, cum hac festivitate conjunctæ,
+solemnitatem vere magnam constituant.
+
+131. Itaque cum duo æqualis ritus Officia, aut dignitate sunt
+paria, aut sunt ex iis, in quibus non at-
+[continues]
+
+<!-- Note: the section heading "Ad Tit. XI. De Concurr. Offic.
+N. 2 ad 7." is printed in red ink, like the running head at the
+top of the page; the running head's coloring appears consistent
+across this gathering and is rendered here in plain text per the
+established convention (only body-text rubrics are italicized). -->
+
+<!-- Continues [scan p.98]. -->
