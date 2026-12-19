@@ -3728,3 +3728,136 @@ injústis, ut nos offérret Deo, morti-
 [continues]
 
 <!-- Continues [scan p.155]. -->
+
+<!-- [scan p.155, printed page 30] -->
+
+ficátus quidem carne, vivificátus autem spíritu.
+
+℟. br. Gavísi sunt discípuli: \* Allelúja, allelúja. *Gavísi.*
+
+℣. Viso Dómino. Allelúja, allelúja.
+
+*Glória Patri.* Gavísi.
+
+℣. Mane nobíscum Dómine, allelúja.
+℟. Quóniam advesperáscit, allelúja. *Oratio convéniens.*
+
+*Vesperæ in Dominica, et in fériis habéntur inférius post Laudes
+Sábbati.*
+
+## FERIA SECUNDA
+
+### AD MATUTINUM.
+
+Pater. Ave. Credo.
+
+℣. Dómine lábia mea. *ut supra.*
+
+*Invitatórium,* Veníte, \* Exultémus Dómino.
+
+*Psalm.* Jubilémus Deo. *ut supra 1.*
+
+Hymnus.
+
+Somno reféctis ártubus,
+Spreto cubíli súrgimus;
+Nobis, Pater, canéntibus
+Adésse te depóscimus.
+
+Te língua primùm cóncinat,
+Te mentis ardor ámbiat:
+Ut áctuum sequéntium
+Tu, sancte, sis exórdium.
+
+Cedant tenébræ lúmini,
+Et nox diúrno síderi:
+Ut culpa, quam nox íntulit,
+Lucis labáscat múnere.
+
+Precámur iídem súpplices,
+Noxas ut omnes ámputes,
+Et ore te canéntium,
+Laudéris omni témpore.
+
+Præsta, Pater piíssime,
+Patríque compar Unice,
+Cum Spíritu Paráclito,
+Regnans per omne sæculum.
+Amen.
+
+*Invitatória per Fer. dicúntur in fer. Officio, ab Oct. Epiph.
+usque ad Dominicam Pass., et ab Octáva Pentecostes usque ad
+Adventum. Hymni vero tam ad Matutínum, quam ad Laudes et Vesp.
+usque ad Dominicam I. Quadrag. Antíphonæ autem Nocturn. per
+totum Annum, ut infra.*
+
+*Antíphona.* Dóminus defénsor.
+
+*Tempore Paschali, Antiphona* Allelúja.
+
+*Sub qua una Antíphona dicúntur omnes Psalmi Nocturnórum.*
+
+Psalmus 26.
+
+Dóminus illuminátio mea, et salus mea, \* quem timébo?
+
+Dóminus protéctor vitæ meæ, \* à quo trepidábo?
+
+Dum appropíant super me nocéntes, \* ut edant carnes meas:
+
+Qui tríbulant me inimíci mei, \* ipsi infirmáti sunt, et
+cecidérunt.
+
+Si consístant advérsùm me castra, \* non timébit cor meum.
+
+Si exúrgat advérsùm me prǽlium, \* in hoc ego sperábo.
+
+Unam pétii à Dómino, hanc requíram, \* ut inhábitem in domo
+Dómini ómnibus diébus vitæ meæ:
+
+Ut vídeam voluptátem Dómini, \* et vísitem templum ejus.
+
+Quóniam abscóndit me in tabernáculo suo: \* in die malórum
+protéxit me in abscóndito tabernáculi sui.
+
+In petra exaltávit me: \* et nunc exaltávit caput meum super
+inimícos meos.
+
+Circuívi, et immolávi in tabernáculo ejus hóstiam
+vociferatiónis: \* cantábo, et psalmum dicam Dño.
+
+Exáudi, Dómine, vocem meam, qua clamávi ad te: \* miserére mei,
+et exáudi me.
+
+Tibi dixit cor meum, exquisívit te fácies mea: \* fáciem tuam,
+Dómine, requíram.
+
+Ne avértas fáciem tuam à me: \* ne declínes in ira à servo tuo.
+
+Adjútor meus esto: \* ne derelínquas me, neque despícias me
+Deus salutáris meus.
+
+Quóniam pater meus, et mater mea dereliquérunt me: \* Dóminus
+autem assúmpsit me.
+
+Legem pone mihi Dómine in via tua: \* et dírige me in sémitam
+rectam propter inimícos meos.
+
+Ne tradíderis me in ánimas tribulántium me: \* quóniam
+insurrexérunt in me testes iníqui, et mentíta est iníquitas
+sibi.
+
+Credo vidére bona Dómini \* in terra vivéntium.
+
+Expécta Dóminum, viríliter age: \* et confortétur cor tuum, et
+sústine Dóminum.
+
+Psalmus 27
+
+Ad te, Dómine, clamábo, Deus meus ne síleas à me: \* nequándo
+táceas à me, et assimilábor descendéntibus in lacum.
+
+Exáudi, Dómine, vocem deprecatiónis meæ, dum oro ad te: \* dum
+[continues]
+
+<!-- Continues [scan p.156]. -->
