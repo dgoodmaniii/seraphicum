@@ -2918,3 +2918,132 @@ Memor fui judiciórum tuórum à
 [continues]
 
 <!-- Continues [scan p.149]. -->
+
+<!-- [scan p.149, printed page 24] -->
+
+sæculo, Dómine: \* et consolátus sum.
+
+Deféctio ténuit me, \* pro peccatóribus derelinquéntibus legem
+tuam.
+
+Cantábiles mihi erant justificatiónes tuæ, \* in loco
+peregrinatiónis meæ.
+
+Memor fui nocte nóminis tui, Dómine: \* et custodívi legem tuam.
+
+Hæc facta est mihi: \* quia justificatiónes tuas exquisívi.
+
+Pórtio mea, Dómine; \* dixi custodíre legem tuam.
+
+Deprecátus sum fáciem tuam in toto corde meo: \* miserére mei
+secúndùm elóquium tuum.
+
+Cogitávi vias meas, \* et convérti pedes meos in testimónia tua.
+
+Parátus sum, et non sum turbátus: \* ut custódiam mandáta tua.
+
+Funes peccatórum circumpléxi sunt me: \* et legem tuam non sum
+oblítus.
+
+Média nocte surgébam ad confiténdum tibi, \* super judícia
+justificatiónis tuæ.
+
+Párticeps ego sum ómnium timéntium te: \* et custodiéntium
+mandáta tua.
+
+Misericórdia tua, Dómine, plena est terra: \* justificatiónes
+tuas doce me.
+
+Bonitátem fecísti cum servo tuo, Dómine: \* secúndùm verbum
+tuum.
+
+Bonitátem, et disciplínam, et sciéntiam doce me: \* quia
+mandátis tuis crédidi.
+
+Priúsquam humiliárer, ego delíqui: \* proptérea elóquium tuum
+custodívi.
+
+Bonus es tu, \* et in bonitáte tua doce me justificatiónes tuas.
+
+Multiplicáta est super me iníquitas superbórum: \* ego autem in
+toto corde meo scrutábor mandáta tua.
+
+Coagulátum est sicut lac cor eórum: \* ego verò legem tuam
+meditátus sum.
+
+Bonum mihi quia humiliásti me, \* ut discam justificatiónes
+tuas.
+
+Bonum mihi lex oris tui, \* super míllia auri et argénti.
+
+Manus tuæ fecérunt me, et plasmavérunt me: \* da mihi
+intelléctum, et discam mandáta tua.
+
+Qui timent te, vidébunt me, et lætabúntur: \* quia in verba tua
+supersperávi.
+
+Cognóvi, Dómine, quia æquitas judícia tua: \* et in veritáte
+tua humiliásti me.
+
+Fiat misericórdia tua ut consolétur me, \* secúndùm elóquium
+tuum servo tuo.
+
+Véniant mihi miseratiónes tuæ, et vivam: \* quia lex tua
+meditátio mea est.
+
+Confundántur supérbi, quia injústè iniquitátem fecérunt in me:
+\* ego autem exercébor in mandátis tuis.
+
+Convertántur mihi timéntes te, \* et qui novérunt testimónia
+tua.
+
+Fiat cor meum immaculátum in justificatiónibus tuis, \* ut non
+confúndar.
+
+*Antiph.* Allelúja, allelúja, allelúja.
+
+*Temp. Pasch. addit. aliud* allelúja.
+
+*Sequens Capitul. et alia in aliis Horis, dicúntur in Dominicis,
+a II. post Epiph. usque ad Septuag. et a III. post Pentec. usque
+ad Adventum: R(esponsoria) brevia étiam usque ad Dominicam I.
+Quadrag. simíliter et quæ sequúntur in feriáli Officio.*
+
+Capítulum. I. Joan. 4. 16.
+
+Deus chárita est: et qui manet in charitáte, in Deo manet, et
+Deus in eo.
+
+℟. br. Inclína cor meum, Deus, \* In testimónia tua. *Inclína.*
+
+℣. Avérte óculos meos, ne vídeant vanitátem: in via tua vivífica
+me.
+
+*In testimónia tua.*
+
+*Glória Patri.* Inclína.
+
+℣. Ego dixi, Dómine, miserére mei.
+℟. Sana ánimam meam, quia peccávi tibi.
+
+*In feriáli Officio per Annum, Antiphona* Deduc me Dómine in
+sémitam mandatórum tuórum.
+
+Capítulum. Jerem. 17. 14.
+
+Sana me, Dómine, et sanábor: salvum me fac, et salvus ero:
+quóniam laus mea tu es.
+
+℟. breve. Sana ánimam meam, \* Quia peccávi tibi. *Sana ánimam.*
+
+℣. Ego dixi, Dómine, miserére mei. Quia. *Glória Patri.* Sana
+ánimam.
+
+℣. Adjútor meus esto, ne derelínquas me.
+℟. Neque despícias me Deus salutáris meus.
+
+*Quando ad Matutínum dictæ sunt Preces, ad Tertiam, Sextam, et
+Nonam flexis génibus dícitur.* Kyrie
+[continues]
+
+<!-- Continues [scan p.150]. -->
