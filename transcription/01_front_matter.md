@@ -6331,3 +6331,79 @@ prætermittuntur.
 [continues]
 
 <!-- Continues [scan p.106]. -->
+
+<!-- [scan p.106, printed folio XCV] -->
+
+...sua impediatur, est reponendum deinceps in prima die, quæ
+juxta num. 180 impedita non sit; sed ante diem proxime sequentis
+Initii.
+
+185. In ejusmodi diei defectu ponendum est in prima die ante
+diem suam similiter non impedita; sed post diem proxime
+præcedentis Initii.
+
+186. Si nec post, nec ante, ulla hujusmodi dies extet; jungatur
+Initio proxime sequenti (infra eamdem quidem Hebdomadam juxta
+generale hac in re principium, num. 179; præmissum), si hoc sua
+die legi potest. Sin minus, utrumque conjunctum ponatur deinceps
+in prima die libera, ut supra num. 184. Quæ si non adsit;
+utrumque jungatur cum Initio proxime sequenti. Adeout Initiorum
+conjunctio fiat, semper ac fieri potest, in aliqua ex diebus, quæ
+subsequuntur; translato etiam Initio in hac occurrente (si tria
+habeantur præcedentia Initia reponenda) in aliam sequentem diem
+liberam, ut num. 184, vel conjuncto, si hæc non suppetat, cum
+proxime sequenti Initio, etc. ut paulo ante dictum est.
+
+187. Ubi vero, si ante dicto modo reponenda essent Initia,
+sequeretur, quod unum, vel plura superessent; eo casu in proxime
+præcedenti, seu proxime præcedentibus respective, si extet, seu
+extent, diebus liberis (comprehensa Dominica) Initiorum conjunctio
+fiat, quoad necesse fuerit ad hoc, ut omnia in diebus liberis
+recitentur; servata quidem eorumdem serie. Semper enim in
+ponendis Initiis est accurate custodiendus successionis ordo, quo
+eadem in Breviario disposita sunt, nec ullo unquam casu est ille
+interturbandus.
+
+188. Quod si ne hoc quidem pacto recitari omnia possint, sed
+unum, vel plura omittenda forent; totidem tunc Initia poni debent
+in Festo, vel Festis (si plusquam tria supersint Initia)
+inferioris ritus, etc., ut num. 182; servato quidem ordine, de quo
+num. præc. in fin. Id ipsum proinde agendum erit, si quando
+alicubi nulla suppetat dies libera.
+
+189. Quæ a num. 179 hactenus dicta sunt, omnia locum pariter
+habent in Initiis cujuscumque ex Epistolis tum S. Pauli (extra
+casum tamen cessationis Hebdomadæ, vel Hebdomadar., de quo hic in
+Rubr. Gen. num. 8), tum etiam S. Petri, et S. Joannis; si in
+diebus propriis impediantur. Quare cum apud nos in Dominicam V.
+post Pascha incidat Festum Dedic. Sac. Patriarchal. Basilicæ
+Assisien. PP. Minor. Conventual.; Initium Epistolæ i. S. Petri
+(si tres etiam sequentes Feriæ sint impeditæ juxta num. 80.)
+jungitur cum Initio Epist. ii. in Feria VI. si hæc non fuerit
+similiter impedita. Sin aliter; utrumque ponitur in seq. Sabbato.
+Quo etiam impedito, ponuntur ambo in Festo, de quo num. 182.
+
+190. Cum Initia copulantur; tres tantum Lectiones sufficiunt.
+Nempe, si tria Initia sint (nam plura legi una die non possunt)
+satis est unica singulorum Lectio. Si duo sint; unica unius, duæ
+solæ alterius. Nimirum duæ Initii ea die occurrentis dicendæ
+sunt; una vero alterius. Quod si neutrum sit occurrens; duæ
+Initii, quod est ordine prius, una autem posterioris.
+
+191. Liberum vero cuique est num. prædictis casibus, Initiorum
+illius diei Lectiones omnes tripartitas legere (partitione quidem
+congrua, itaut pro Lectione una non dicatur ultima præcedentis, et
+prima subsequentis Initii). Eademque omittendarum, ac dicendarum
+Lectionum conjunctio libera item est unicuique in casibus, de
+quibus num. 183, et 194 aliisque similibus, juxta Rubr. Gen. hoc
+Tit. num. 6. ad calcem. Sed tamen in omnibus prædictis casibus
+non arbitrarium onus, sed necessarium tantum in Calendariis
+notare licet, et in Choro persolvere.
+
+### Ad N. 8
+
+192. Quod privilegium anticipationis Libro Esther et Historiæ
+Martyrii Machabæorum, propria cessante Hebdomada, tribui-
+[continues]
+
+<!-- Continues [scan p.107]. -->
