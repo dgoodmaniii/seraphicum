@@ -3461,3 +3461,134 @@ Perénnis instat glória.
 [continues]
 
 <!-- Continues [scan p.153]. -->
+
+<!-- [scan p.153, printed page 28] -->
+
+Præsta, Pater piíssime,
+Patríque compar Unice,
+Cum Spíritu Paráclito
+Regnans per omne sæculum.
+Amen.
+
+*In Dominicis per Annum, et tempore Paschali, Antiphona*
+Allelúja.
+
+*In fer. Off. per Annum Antiph.* Aspice in me.
+
+*Tempore Adventus, Antiphona de Laudibus Dominícæ, aut ex
+própriis Laudibus.*
+
+*Tempore Quadrag. Antiph.* Per arma justítiæ.
+
+*Tempore Passiónis, Antiphona* Numquid rédditur.
+
+Psalmus.
+
+Mirabília testimónia tua: \* ideò scrutáta est ea ánima mea.
+
+Declarátio sermónum tuórum illúminat, \* et intelléctum dat
+párvulis.
+
+Os meum apérui, et attráxi spíritum: \* quia mandáta tua
+desiderábam.
+
+Aspice in me, et miserére mei, \* secúndùm judícium diligéntium
+nomen tuum.
+
+Gressus meos dírige secúndùm elóquium tuum: \* et non
+dominétur mei omnis injustítia.
+
+Rédime me à calúmniis hóminum, \* ut custódiam mandáta tua.
+
+Fáciem tuam illúmina super servum tuum: \* et doce me
+justificatiónes tuas.
+
+Exitus aquárum deduxérunt óculi mei: \* quia non custodiérunt
+legem tuam.
+
+Justus es Dómine, \* et rectum judícium tuum.
+
+Mandásti justítiam testimónia tua, \* et veritátem tuam nimis.
+
+Tabéscere me fecit zelus meus: \* quia oblíti sunt verba tua
+inimíci mei.
+
+Ignítum elóquium tuum vehementér, \* et servus tuus diléxit
+illud.
+
+Adolescéntulus sum ego, et contémptus: \* justificatiónes tuas
+non sum oblítus.
+
+Justítia tua, justítia in ætérnum: \* et lex tua véritas.
+
+Tribulátio, et angústia invenérunt me: \* mandáta tua meditátio
+mea est.
+
+Æquitas testimónia tua in ætérnum: \* intelléctum da mihi, et
+vivam.
+
+Clamávi in toto corde meo, exáudi me Dómine: \* justificatiónes
+tuas requíram.
+
+Clamávi ad te, salvum me fac: \* ut custódiam mandáta tua.
+
+Prævéni in maturitáte et clamávi: \* quia in verba tua
+supersperávi.
+
+Prævenérunt óculi mei ad te dilúculò: \* ut meditárer elóquia
+tua.
+
+Vocem meam audi secúndùm misericórdiam tuam, Dómine: \* et
+secúndùm judícium tuum vivífica me.
+
+Appropinquavérunt persequéntes me iniquitáti: \* à lege autem
+tua longè facti sunt:
+
+Prope es tu Dómine, \* et omnes viæ tuæ véritas.
+
+Inítio cognóvi de testimóniis tuis: \* quia in ætérnum fundásti
+ea.
+
+Vide humilitátem meam, et éripe me: \* quia legem tuam non sum
+oblítus.
+
+Júdica judícium meum, et rédime me: \* propter elóquium tuum
+vivífica me.
+
+Longè à peccatóribus salus: \* quia justificatiónes tuas non
+exquisiérunt.
+
+Misericórdiæ tuæ multæ Dómine: \* secúndùm judícium tuum
+vivífica me.
+
+Multi qui persequúntur me, et tríbulant me: \* à testimóniis
+tuis non declinávi.
+
+Vidi prævaricántes, et tabescébam: \* quia elóquia tua non
+custodiérunt.
+
+Vide quóniam mandáta tua diléxi Dómine: \* in misericórdia tua
+vivífica me.
+
+Princípium verbórum tuórum véritas: \* in ætérnum ómnia judícia
+justítiæ tuæ.
+
+Príncipes persecúti sunt me gratis: \* et à verbis tuis
+formidávit cor meum.
+
+Lætábor ego super elóquia tua, \* sicut qui invénit spólia
+multa.
+
+Iniquitátem ódio hábui, et abominátus sum: \* legem autem tuam
+diléxi.
+
+Sépties in die laudem dixi tibi, \* super judícia justítiæ tuæ.
+[continues]
+
+<!-- Note: the verse "Sépties in die laudem dixi tibi" here is the
+same verse (Ps. 118:164) quoted as the caption beneath the King
+David frontispiece engraving at the start of this Psalterium
+(scan p.125) — confirming that plate's thematic connection to the
+sevenfold daily Office. -->
+
+<!-- Continues [scan p.154]. -->
