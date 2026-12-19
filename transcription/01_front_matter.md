@@ -4908,3 +4908,80 @@ ac Tit. XI.) diei Octavae, et Dominicae per annum, tam in occursu
 quam in concursu. Nimirum in con- [continues]
 
 <!-- Continues [scan p.88]. -->
+
+<!-- [scan p.88, printed folio LXXVII] -->
+
+(continuing N.60): ...cursu fieri debet ad instar impeditae diei
+Octavae, si in respectivo Calendario Sancti illi sint ritus dupl.,
+ad instar impeditae Dominicae: si semidupl. In occursu vero, sive
+sint ritus dupl., sive semid.: in utrisque Vesp., et Laudibus
+peragenda de iis commemoratio est.
+
+### Ad N. 8.
+
+61. Si Festum S. Thomae Doctoris Angelici in diem 13 Martii
+transferatur; in Vesp. diei 12 pro commem. S. Gregorii Magni
+usurpabitur Antiphona: *Dum esset summus Pontifex.* Ac similiter in
+similibus fiet.
+
+62. Si in Officio Sancti Confessoris agenda sit commemoratio de
+infra Octavam alterius Confessoris, ac neuter propriam Anam. V.
+habeat: Antiphona pro commemoratione illa in Laudibus sumi debet e
+2 Vesp., non ex primis; in 2 Vesp. autem et Laudibus, et utrobique
+adhibendus Versiculus ex i. Vesp. Haec eadem servabuntur, quoties
+in alio qualicumque Officio debebit de infra Octav. illius Festi
+commemoratio fieri, desumenda ex Communi eodem, unde Officii
+Antiphona cum V. desumitur. Quae sic praescribuntur, ne Antiphona
+eadem, aut Versiculus repetatur. Haec proinde causa cessante,
+sumenda sunt illa ex propriis locis. Atque ob rationem eamdem, ubi
+commemorationes Simplicis (ut SS. Euphem., et Soc. 16 Sept.) in
+Breviario variantur ob occursum Festi ad Commune idem pertinentis;
+si Festum hoc transferatur, nec de alio ejusdem Communis fiat,
+petendae sunt illae e suis sedibus.
+
+63. Si in Festo 9 Lectionum de pluribus SS. Virg. et Mart.
+facienda commemoratio sit de Festo simplici qualitatis ejusdem in
+hujus commem. ad i. Vesp. et Laudes adhibenda erit antiph. cum V.
+commemorationis SS. Perpetuae et Felicitatis, ut in die 7 Mart.
+
+64. Ubi occurrant plures Simplicium commemorationes ex Communi
+eodem sumendae, unde sumendae Antiph., et V. in Officio diei;
+agantur illae hoc modo. In i. Vesp. Prima fiet cum Antiphona, et
+V.: Laudum (quod enim in dicta commem. SS. Euphem., et Soc.
+dicatur Antiph. e 2 Vesp., ea peculiaris dispositio est, in
+exemplum ne ad alios quidem SS. Martyres trahenda): Secunda fiet
+cum Antiph. e 2. Vesp., et V. 2 Noct.: Tertia cum prima Antiph. 3
+Noct: et V. ejusdem Noct. Ad Laudes vero: Prima fiet cum Antiph.,
+et V. ex i. Vesp.: Secunda erit, uti tertia supra dicta in
+Vesperis: Tertia autem, ut secunda in iisdem Vesp. Quae ipsa
+servanda sunt, etiamsi commemoratio sit de pluribus, Antiph. vero,
+et Versiculus singulari numero concepta sint.
+
+65. Si priori ex ante dictis Simplicibus Antiphona, et V. sint
+peculiariter assignata: commemoratio secundi erit prima respective
+ex commemorationibus supradictis; tertii, secunda, atque ita
+porro. Itidemque in aliis casibus ordo ille circumstantiis est
+aptandus. Idem autem ordo (circumstantiis pariter si opus est,
+accomodatus) servari debet in Suffragiis, quae fiant juxta num.
+208, et seq. de Titulari, ac Patrono qualitatis ejusdem.
+
+66. Ubi Festum S. Petri ad Vincula vel alterutrius Cathedrae
+celebratur cum Octava: etiam si de infr. Octav. non Officium, sed
+sola commemoratio fiat, distincta commemoratio fieri debet de S.
+Paulo, prout in diebus ipsis praedictorum Festorum; non unica
+communis per Antiph. *Petrus Apostolus: Gloriosi Principes terrae.*
+Hoc idem dictum sit de commem S. Petri, ubi Conversio S. Pauli
+Octavam habet.
+
+### Ad N. 11.
+
+67. Ex duobus impeditis Officiis de illo prius, si simul
+occurrant, agenda commemoratio est, quod, impedimento secluso,
+recitaretur. Ac si concurrant; de illo prius, de quo si
+impedimentum abesset, recitarentur Vesperae integrae, vel
+Capitulum, vel dimidiae.
+
+68. Quare in occursu, si causa exempli, e sequentibus commemo-
+[continues]
+
+<!-- Continues [scan p.89]. -->
