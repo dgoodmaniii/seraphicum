@@ -5939,3 +5939,84 @@ Franciscan branches, overlapping slightly with the surrounding
 bold roman type; rendered here in plain roman text. -->
 
 <!-- Continues [scan p.101]. -->
+
+<!-- [scan p.101, printed folio XC] -->
+
+...cte concessa. Consultius nihilominus erit, has postremas;
+*Regularis, et Strictioris Observantiæ*, appellationes, sive alias
+quæ sub his continerentur, *Observantium, Reformatorum,
+Excalceatorum, et Recollectorum* in supplicibus Libellis usurpare,
+et in S. Sedis Literis, Decretisve ponendas curare ad omnem e
+minus peritorum mentibus hæsitationem arcendam.
+
+151. Tandem nulla pariter ex capite illo admitti potest extensio
+inter diversas Provincias, quamquam ejusdem Ordinis, Familiæ,
+Congregationis Cœtus: neque inter ejusdem Provinciæ Conventus
+diversos.
+
+152. Religiosus extra Cœnobium collocationis suæ constitutus
+recitet juxta Calendarium Cœnobii suæ collocationis vel
+postremæ, vel actualis, ex quo inter incepit. Dum etiam in aliquo
+nostri Ordinis Cœnobio hospes reperitur, dummodo ibi sit ea mente
+non ultra triduum in eo manendi, nec ultra triduum re ipsa in eo
+manserit; id ipsum servet (excepta earumdem dierum aliqua, vel
+aliquibus, qua, vel quibus Choro idem intersit). Alias vero,
+saltem sub tridui finem, seu a Vesp., ut num. 154 dicetur, diei
+tertiæ (licet legitimam ob causam Superioris judicio et
+auctoritate a Choro eximatur) Officium persolvat juxta
+Calendarium Conventus, in quo reperitur, quamdiu ibi morabitur,
+consuetum deinde initio dictum Calendarium resumpturus. Cujus
+etiam Calendarii præscriptum in recitatione servabit, quoties
+continget, ut extra Ordinis nostri Cœnobia diversetur.
+
+153. Quoties vero accidit, ut Calendarium hoc ex itineris
+longitudine, aut alia de causa deficiat; in ejus locum substituat
+Calendarium Provinciæ, in qua, cum illud deficit, reperitur. Ubi
+vero particulare quodlibet deficiat nostri Ordinis Calendarium, ut
+in remotis Missionibus, aut alibi; illic juxta Breviarium ipsius
+Ordinis; vel, hoc etiam deficiente, juxta Romanum recitetur. Cum
+Primum denique Religiosus ad suæ, licet novæ, collocationis
+Conventum pervenit; secundum ipsius Calendarium recitare
+incipiet.
+
+154. Modus prædictus servabitur, etsi inde fiat, ut pluries idem
+dicatur Officium. Servabitur autem ita, ut 1 unaquæque ex dictis
+Calendarii mutationibus a Vesperis semper incipiat. Secundo, ut
+in iisdem Vesperis (si tamen extra Chorum persolvantur)
+observentur a Religioso circa præcedens a se recitatum Officium
+concurrentiæ leges.
+
+155. Ecclesiastici Seculares Tertio Ordini Franciscano adscripti,
+si de gremio sint alicujus Ecclesiæ, illiusque Choro ex quocumque
+titulo obligati, recitare secundum ipsius Calendarium debent,
+licet morentur alibi. Non tenentur vero, si sint quidem de
+gremio, at Choro nullatenus obligati: sed hi uti possunt
+Calendario et Breviario nostri Ordinis; sive hujus Regulari
+directioni quoad Regulæ observantiam legitime subsint quales ex
+Apostolico præscripto sunt omnes Tertiarii Seculares, (qui
+hujusmodi vivendi formam, ac Regulam a S. Sede approbatam opera
+nostra suscipiunt), sive directioni eidem non subsint.
+
+156. Quod ad modum attinet offerendi in Choro Altissimo Deo
+sacrificium laudis non modo attente, reverenter, devote; sed et
+voce alta, vel saltem mediocri, non festina, sed gravi, et cum
+legitimis intervallis, seu pausis, tum etiam quod spectat ad
+cæremonias, aliaque ad id opus augustum recte sancteque
+peragendum quoque modo necessaria, et opportuna: Superiores
+servanda curent documenta a S. Bonaventura edita, nec non
+ordinationes Capitulorum Generalium auctoritate Apostolica
+confirmatas (salva ceteris non confirmatis obligandi vi, quam per
+se ipsæ habent): proindeque et Rituale, Constitutiones,
+doctrinasque, in Firmamentum Trium Ordinum contenta, quæ ibidem a
+S. M. Julio II, et alias postmodum a S. Sede approbata sunt,
+districteque præscripta.
+
+157. Quod tandem pertinet ad Interdicti suspensionem in Festis
+[continues]
+
+<!-- Note: the Order-designations "Regularis, et Strictioris
+Observantiæ" and "Observantium, Reformatorum, Excalceatorum, et
+Recollectorum" are printed in red ink; rendered here in italics
+per the established convention. -->
+
+<!-- Continues [scan p.102]. -->
