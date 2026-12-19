@@ -6869,3 +6869,79 @@ diei illi addictum) supra dicta etiam Expositione durante, hora
 tamen, qua minor esse populi frequentia solet.
 
 <!-- Continues [scan p.113]. -->
+
+<!-- [scan p.113, printed folio CII] -->
+
+234. Eadem quoque demissa voce, eodemque respectivo tempore
+persolvi poterit, ac debebit etiam, tum durante Expositione hac,
+et in diebus illis solemnioribus, tum in aliis impeditis
+supradictis diebus, si quotidie alicubi Defunctorum Officium
+dicendum sit; etiamsi cum solemni cantu fuisset præscriptum. Quæ
+porro in hoc num., et quatuor præcedentibus de Officio dicta
+sunt; eadem servanda sunt pariter in Respons. *Libera me,
+Domine.* aut alia quacumque ejusdem Officii parte quæ sola
+alicubi dicenda sit.
+
+235. Alia nonnulla ad Offic. Defunctor. pertinentia habentur sub
+fin. Breviarii in Rubricis ejusdem Officii. Quibus addendum, quod
+quotiescumque in suffragium Defunctor. omnium universalis
+Ecclesiæ seu in die solemnis Commemorationis eorumdem, seu alias
+infra annum, Officium dicitur, vel fit Absolutio ad Tumulum: hoc
+utroque casu omittitur in fine Versiculus, *Animæ eorum, et
+animæ omnium Fidelium* etc.; itemque omittuntur, in secundo casu
+Absolutionis ad Tumulum, Antiphona, *Si iniquitates*, et Psalm.
+*De profundis*, statimque cum silentio absceditur. In eodem
+Officio Defunctor. habentur etiam Orationes, quæ pro diversitate
+Defunctor. vel dierum adhibendæ sunt. Quando autem duplicentur
+Antiphonæ; dictum est sup. num. 29, et seq.
+
+236. Psalmos Gradual., et Pœnitent. dicere licet in Choro pridie
+Feriæ IV. et Feriæ VI. post Completorium, ubi talis viget
+consuetudo: dummodo hanc esse quadragenariam constet; vel saltem
+non constet Fratribus actu in Cœnobio existentibus, quod illa
+minor quadragenaria sit.
+
+237. Litaniæ Sanctorum, quæ de præcepto privatim sunt recitandæ
+in die S. Marci, et in triduo Rogationum, ab illis, qui
+Supplicationi non intersunt, anticipari pridie nullo modo
+possunt: sed ab iis etiam, qui Matutinum cum Laudibus Officii
+illorum dierum die præcedenti anticipant, diei debent in illismet
+Supplicationum diebus: et quidem ante recitationem Primæ.
+Dicendæ sunt autem flexis genibus; nec duplicantur.
+
+238. In Litaniis peculiaribus Trium Ordinum S. P. N. Francisci
+servanda semper est forma, quæ in iisdem ad calcem recentis
+Breviarii positis conspicitur. Nihil nempe in iis prætermittendum
+est Litaniarum universalis Ecclesiæ. Solummodo trium Ordinum
+prædictorum, dum in humanis degerent, professores, qui in
+præmisso Calendario Ordinis titulo Sanctorum gaudent, vel ex
+Apostolicæ Sedis auctoritate gaudebunt posthac, adjungendi sunt
+suo loco secundum dignitatem uniuscujusque, de qua num. 86. Nec
+privilegii cujusvis prætextu fas est in iisdem eos ponere, qui
+solo potiuntur titulo Beatorum.
+
+### Ad N. 2
+
+239. Officium parvum B. M. V. quovis Tempore dicitur omnino, ut
+jacet; iis tantum exceptis, quorum immutatio in ejusdem Officii
+Rubricis expresse præscribitur. Itaque nec Tempore Passionis
+variationem subit omissionis *Gloria Patri* in Invitator., ac
+tertio Respons.; nec Tempore Pasch. circa numerum Antiphonarum,
+et additionem *Alleluja* ad Invitator., etc., ut hic Rubr. Gen.
+
+240. Quæ Regula ipsa communis est Hymnis, Responsoriis,
+Antiphonis, et aliis Precibus quibuscumque, quæ extra Divinum
+Officium dicuntur. Dicuntur enim, ut per annum; non vero secundum
+leges, quas in Divino Officio vel sequuntur, vel sequerentur, si
+in eo locum haberent. Excipitur ℣. *Panem de cœlo* etc. cum ℟.
+*Omne delectamentum* etc.: quibus in sola expositione, ac
+repositione Ven. Sacramenti, et post administratam Fidelibus
+eamdem SS. Eucharistiam, *Alleluja* additur toto Tempore
+Paschali, in expositione autem, ac repositione præfatis per
+totam etiam Octavam Corporis Christi tantum.
+
+241. Excipitur quoque Hymnus, *Veni, creator Spiritus*: qui etsi
+conclusionem, *Deo Patri* etc. Et
+[continues]
+
+<!-- Continues [scan p.114]. -->
