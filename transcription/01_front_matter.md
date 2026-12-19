@@ -4836,3 +4836,75 @@ septima infra Oct. Festi SS. Trinitatis, ubi hoc Octavam habet; sed
 sola earumdem commemoratio fit.
 
 <!-- Continues [scan p.87]. -->
+
+<!-- [scan p.87, printed folio LXXVI] -->
+
+53. Ceterum, quod ad alias Octavas pertinet simili privilegio
+destitutas; si Festorum duorum dies infra Octavam; vel dies ipsae
+Octavae simul occurrant; est celebrandum Officium de infra Oct.,
+seu de die Octava illius Festi, quod secundum communes occurrentiae
+leges (infra num. 80, 81, et seqq.) alteri Festo praefertur.
+
+### Ad Tit. VIII. de Offic. S. M. in Sabbato.
+
+54. Officium S. Mariae in Sabbato apud nos omittitur ob causam,
+quae innotescit ex num. 85.
+
+### Ad Tit. IX. de Commem. N. 1. 4. 5. 6.
+
+55. De uno eodemque, sub diversis quoque mysteriis, titulis,
+qualitatibus, non potest in ead. Officii parte, ut puta in Vesperis,
+fieri Officium, et commemoratio, vel duplex commemoratio, nominatim
+scilicet, et expresse. Nam de eodem Officium fieri universim
+dumtaxat, confuseque cum aliis, commemorationem autem nominatim,
+vel e contra; aut duplicem similiter commemorationem fieri, id
+omnino, et licet, et debet. Hinc in i. Vesp. Festi Omnium SS. Trium
+Ordinum commemoratio agenda est S. Jacobi Piceni. Contra autem, si
+alicubi ob multitudinem peculiarium Officiorum aliquando
+contingeret, ut Festum idem nostrorum SS. Omnium, ac Festum
+Translationis S. P. N. Francisci in dies 19. et 20. Decembris
+transferentur: nulla de hoc altero facienda commemoratio esset in
+2. Vesp. Festi illius, quod in honorem Seraphici Patris simul
+quidem cum sanctis filiis suis, sed tamen expresse institutum est ut
+ex Oratione apparet.
+
+56. In Deipara quoque praescriptio superior locum habet. Quare in
+concursu Festorum Annuntiationis, ac Septem Dolorum; in illius
+Vesp. nulla de isto commemoratio fit. Nulla item de Festo SS.
+Nominis Mariae in 2. Vesp. Nativitatis ejusdem, in Sabbatum
+incidentis: nec de hujus die Oct. aut infra Oct. in festo illo.
+
+57. Solus excipitur Dominus. Itaque de Inventione S. Crucis in
+Vesp. Ascensionis (si haec duo Festa concurrant) commemoratio
+peragitur, et apud nos de Oct. Epiph. i. Vesp. SS. Nominis Jesu. Id
+ipsum servandum in aliis casibus; dummodo de eodem Domini Festo, vel
+mysterio in eadem Officii parte bis non agatur expresse. Quamobrem
+omittenda est in 2. Vesp. Octavae Corporis Christi commemoratio
+Festi SS. Cordis ipsius Jesu quippe quod ad memoriam pariter
+institutionis ejusdem Ven. Sacramenti recolendam, conjunctim quidem
+cum praecipuis beneficiis aliis Divinae in nos Charitatis, sed
+expresse tamen institutum est.
+
+58. Ex Festis in Calendario Ordinis, et supra (ad Tit. I.)
+recensitis, ea, quae sunt duplicia primae Class. numerantur inter
+Festa majora, de quibus hic in Rubr. Gen., num. 4 et 5. Quae sunt
+autem 2. Clas.; inter Festa secundi ordinis, de quibus n. 6. In
+utrisque idcirco respective commemorationes fiunt, ut a Rubr.
+General. in citatis num. praescribitur.
+
+59. Commemoratio Sanctorum 9. Lectionum, qui in fine anni supersunt
+(de quibus num. 89.), facienda est diebus eorum propriis; quaelibet
+in his occurrant Officia. Excipiuntur solummodo Triduum ultimum
+majoris Hebdom., necnon Dominicae Paschae, et Pentecost., ac dies
+duo utramque sequentes. In iis enim nulla Sanctorum commemoratio
+omnino tolerari debet. Ut propterea si Sancti illi his diebus
+occurrant, eo anno penitus omittantur. In Vesp. tamen Feriae 3.
+Paschatis, et Pentec. facienda de illis commemoratio est, si haec
+de ipsis facienda sit in Feria 4. sequenti.
+
+60. Fieri autem eorumdem commemoratio debet ad instar
+commemorationum (de quibus hic in Rubr. Gen. num. 4.5.6.7. in fin.,
+ac Tit. XI.) diei Octavae, et Dominicae per annum, tam in occursu
+quam in concursu. Nimirum in con- [continues]
+
+<!-- Continues [scan p.88]. -->
