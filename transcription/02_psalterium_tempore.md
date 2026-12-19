@@ -3191,3 +3191,131 @@ Laudibus.*
 [continues]
 
 <!-- Continues [scan p.151]. -->
+
+<!-- [scan p.151, printed page 26] -->
+
+Psalmus.
+
+Defécit in salutáre tuum ánima mea: \* et in verbum tuum
+supersperávi.
+
+Defecérunt óculi mei in elóquium tuum, \* dicéntes: Quando
+consoláberis me?
+
+Quia factus sum sicut uter in pruína: \* justificatiónes tuas
+non sum oblítus.
+
+Quot sunt dies servi tui: \* quando fácies de persequéntibus me
+judícium?
+
+Narravérunt mihi iníqui fabulatiónes, \* sed non ut lex tua.
+
+Omnia mandáta tua véritas: \* iníquè persecúti sunt me, ádjuva
+me.
+
+Paulò minus consummavérunt me in terra: \* ego autem non
+derelíqui mandáta tua.
+
+Secúndùm misericórdiam tuam vivífica me: \* et custódiam
+testimónia oris tui.
+
+In ætérnum, Dómine, \* verbum tuum pérmanet in cœlo.
+
+In generatiónem et generatiónem véritas tua: \* fundásti
+terram, et pérmanet.
+
+Ordinatióne tua persevérat dies: \* quóniam ómnia sérviunt tibi.
+
+Nisi quod lex tua meditátio mea est: \* tunc fortè periíssem in
+humilitáte mea.
+
+In ætérnum non oblivíscar justificatiónes tuas, \* quia in
+ipsis vivificásti me.
+
+Tuus sum ego, salvum me fac: \* quóniam justificatiónes tuas
+exquisívi.
+
+Me expectavérunt peccatóres, ut pérderent me: \* testimónia tua
+intelléxi.
+
+Omnis consummatiónis vidi finem: \* latum mandátum tuum nimis.
+
+Quómodo diléxi legem tuam, Dómine? \* tota die meditátio mea
+est.
+
+Super inimícos meos prudéntem me fecísti mandáto tuo: \* quia
+in ætérnum mihi est.
+
+Super omnes docéntes me intelléxi: \* quia testimónia tua
+meditátio mea est.
+
+Super senes intelléxi: \* quia mandáta tua quæsívi.
+
+Ab omni via mala prohíbui pedes meos, \* ut custódiam verba
+tua.
+
+A judíciis tuis non declinávi, \* quia tu legem posuísti mihi.
+
+Quàm dúlcia fáucibus meis elóquia tua, \* super mel ori meo!
+
+A mandátis tuis intelléxi: \* proptéreà odívi omnem viam
+iniquitátis.
+
+Lucérna pédibus meis verbum tuum, \* et lumen sémitis meis.
+
+Jurávi, et státui \* custodíre judícia justítiæ tuæ.
+
+Humiliátus sum usquequáque, Dómine: \* vivífica me secúndùm
+verbum tuum.
+
+Voluntária oris mei beneplácita fac, Dómine: \* et judícia tua
+doce me.
+
+Anima mea in mánibus meis semper: \* et legem tuam non sum
+oblítus.
+
+Posuérunt peccatóres láqueum mihi: \* et de mandátis tuis non
+errávi.
+
+Hæreditáte acquisívi testimónia tua in ætérnum: \* quia
+exultátio cordis mei sunt.
+
+Inclinávi cor meum ad faciéndas justificatiónes tuas in
+ætérnum, \* propter retributiónem.
+
+Iníquos ódio hábui: \* et legem tuam diléxi.
+
+Adjútor, et suscéptor meus es tu: \* et in verbum tuum
+supersperávi.
+
+Declináte à me malígni, \* et scrutábor mandáta Dei mei.
+
+Súscipe me secúndùm elóquium tuum, et vivam: \* et non
+confúndas me ab expectatióne mea.
+
+Adjuva me, et salvus ero: \* et meditábor in justificatiónibus
+tuis semper.
+
+Sprevísti omnes discedéntes à judíciis tuis: \* quia injústa
+cogitátio eórum.
+
+Prævaricántes reputávi omnes peccatóres terræ: \* ídeò diléxi
+testimónia tua.
+
+Confíge timóre tuo carnes meas: \* à judíciis enim tuis tímui.
+
+Feci judícium et justítiam: \* non tradas me calumniántibus me.
+
+Súscipe servum tuum in bonum: \* non calumniéntur me supérbi.
+
+Oculi mei defecérunt in salutáre tuum: \* et in elóquium
+justítiæ tuæ.
+
+Fac cum servo tuo secúndùm misericórdiam tuam: \* et
+justificatiónes tuas doce me.
+
+Servus tuus sum ego: \* da mihi intelléctum, ut sciam
+testimónia tua.
+[continues]
+
+<!-- Continues [scan p.152]. -->
