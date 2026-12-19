@@ -5453,3 +5453,85 @@ Appendicem pro illa ad Ca-
 [continues]
 
 <!-- Continues [scan p.95]. -->
+
+<!-- [scan p.95, printed folio LXXXIV] -->
+
+...lendarium Ordinis; condenda est pro Conventibus singulis
+Appendix ad Calendarium Ordinis simul, et Provinciæ. Qua in re
+servari debent ea ipsa omnia, quæ præscripta sunt: ita quidem, ut
+quæ hactenus dicta sunt de *Calendario*, et *Officiis Ordinis*, ea
+de Calendario, et Officiis Ordinis simul, ac Provinciæ, et quæ de
+*Calendario*, et *Officiis Provinciæ* ea de Calendario, atque
+Officiis Conventuum singulorum dicta esse putanda sint.
+
+114. Ubi vero post confecta isthæc perpetua Calendaria, a S. Sede
+concedatur, ut ubique in Ordine, vel (ad formam quidem Rubricæ
+supra n. 27 in fin.) ut in Congregatione aliqua, Provincia,
+Cœnobio novum Officium aliquod recitari debeat, vel possit sine
+clausula *Ad libitum* (nam quoad concessa cum clausula hac,
+agendum ut infra num. 119, et seq., ac num. 123); tunc si Officio
+huic a S. Sede dies præscripta sit, eamdemque diem in Calendario
+Ordinis, vel respectivo (Provinciæ scilicet, vel Cœnobii) occupet
+Officium alterum, seu quod hujus natalitia sit, seu quod ipsi
+fuerit quomodolibet assignata: serventur omnino occurrentiæ
+leges, et alterutri Officio assignetur prima dies, quæ post illam
+in Calendario Ordinis, et respectivo tunc impedita non est juxta
+num. 109 et seqq. Quod si dies a S. Sede non fuerit præscripta;
+assignetur Officio concesso dies natalitia; vel (si in hac ob
+prædictas occurrentiæ regulas locum non habet) prima dies post
+natalitiam, tunc in Calendario Ordinis, et respectivo similiter
+non impedita. Ut propterea in his casibus nullum amoveri ex
+Officiis possit, quibus jam antea fuerunt in perpetuum assignati
+dies, qui diem assignatam, vel natalitiam, ut supra, in Calendario
+subsequuntur. Festum S. Cajetani Confess. repositum fuit in suam
+diem vii. Augusti ex speciali decr. S. R. C. ad evitandam
+uniformitatem in iis, quæ coincidunt aliquando cum Dominica xiv.
+post Pentecosten. et Officio B. Vincentii ab Aquila Confess.
+assignata fuit dies vi. Septembris.
+
+115. Quoties vero nec a S. Sede dies præfinita sit, nec nota sit
+natalitia dies; assignabitur Officio dies aliqua fixa non
+impedita, quæ non sit ea dies, in qua vel Sanctus, vel Beatus in
+hanc mortalem vitam ingressus est, vel alterius Sancti seu Beati
+ejusdem nominis memoria in Calendario ritu simpl. recolitur, aut
+in Martyrologio, cum quo possit ille processu temporis per
+errorem confundi. Consultius autem erit seligere diem
+Translationis, Inventionis, Ordinationis, Elevationis etc.
+ejusdem Sancti seu Beati: vel hac impedita, proximam post eamdem
+ut supra: nisi alia commodior suppetat, celebrandoque Festo magis
+idonea.
+
+### Ad N. 8.
+
+116. Quæ de translatione tum accidentaria, tum perpetua *dicta*
+sunt, intelligi debent de solis Festis, et quidem 9 Lectionum.
+Itaque Festo simplici, etsi illius commemoratio quoque, et in
+perpetuum etiam, impediatur, dies alia assignari non potest; sed
+est illud vel eo anno, vel semper, si semper impediatur,
+prætermittendum.
+
+117. Sed nec omnia 9 Lectionum Festa translatione indiscriminatim
+gaudent. Nam I. Officia, quæ mobilibus diebus, Dominicis nempe,
+vel Feriis, sunt affixa, quamquam in hujusmodi diebus propriis
+reguntur communibus occurrentiæ legibus (nisi sint *ad libitum*,
+de quibus mox); ac si in diebus iisdem perpetuo impediantur,
+transferri debent: tamen, si impedimentum accidentale sit, debent
+prorsus eo anno omitti, quantalibet, communi quoque, de causa
+concessa fuerint.
+
+118. Excipiuntur 1 illa, quæ Officia sunt universalis Ecclesiæ. 2.
+Quæ toti Ordini sine clausula *Ad libitum* sunt concessa. 3. Quæ
+ex dictis supra (num. 2 ad num. 26) in præcepto sunt. Hæc namque,
+etsi aliquando dumtaxat impediantur, transferri eo anno debent
+secundum traditas (n. 90 et seqq.) repositionum regulas. Cumque
+Festa cuncta mobilia, quæ in præsenti Calendario Ordinis
+continentur, sint 1, vel 2 generis, præterquam
+[continues]
+
+<!-- Note: several terms on this page ("Calendario", "Officiis
+Ordinis", "Officiis Provinciæ", "Ad libitum", "dicta") are printed
+in red ink in the original, apparently as rubrical cross-reference
+emphasis rather than liturgical incipits; rendered here in italics
+per the established convention for red-ink text. -->
+
+<!-- Continues [scan p.96]. -->
