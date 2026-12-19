@@ -6101,3 +6101,81 @@ pro nobis etc.", "vobis Fratres, tibi Pater etc.", "tibi Domine",
 small italic font in the original; rendered here in italics. -->
 
 <!-- Continues [scan p.103]. -->
+
+<!-- [scan p.103, printed folio XCII] -->
+
+...tur, fiat de Officio alio conclusionem hujusmodi non habente;
+non Temporis, vel Octavæ sed Officii supradicti propria conclusio
+usurpatur in Vesp., et Complet., dummodo Officium hoc habeat in
+iisdem Vesp. commem. saltem; et hanc Temporis, vel Octavæ
+commemoratio non præcedat: quarum conditionum si desit alterutra;
+Temporis, vel Octavæ adhibetur conclusio.
+
+164. Ubi vero ex hujusmodi Octavis duæ simul occurrant; in
+Officiis Festorum, ac Dominicæ infra illas concurrentibus. Octavæ
+illius adhibetur conclusio, de qua, Festi, vel Dominicæ
+impedimento cessante; Officium fieret secundum Rubr. supr. num.
+53. In occursu demum Octavæ, seu duarum simul Octavarum cum
+Tempore, non communis conclusio illius Temporis adhibetur in
+Officio sive Festi, sive Dominicæ, quod infra illam, seu illas
+fiat; sed propria conclusio ipsius Octavæ, seu Octavarum (ut modo
+dictum est) alterutrius.
+
+165. Ceterum extra casus prædictos conclusio Octavæ, seu
+Temporis semper est adhibenda, etiam si in occurrente, vel
+concurrente Officio commemoratio nulla de Octava (exceptis
+casibus, de quibus num. 135 et 136 init.), seu de Tempore fieri
+possit. Multo autem magis usurpari eadem debet, cum de Octava (ut
+in casibus ejusdem num. 136, post init.) seu de Tempore
+commemoratio fit.
+
+### Ad Tit. XXI. de Antiph. N. 6.
+
+166. Officia etiam votiva Paschali Tempore recitanda sunt ritu
+Paschali, de quo hic in Rubr. Gen., ac Tit. præc. num. 6 (juncto
+tamen num. 4, de quo supra dictum est) Tit. XXIV numer. 4, XXVII
+num. 8 et XXVIII num. 5. Extra Tempus Paschale autem recitare
+illa debemus (Officium quoque SS. Sacramenti ex titulo nobis
+speciali, aut Immaculatæ Conceptionis excepto Versiculo, de quo
+mox), prout eadem jacent, proindeque cum *Alleluja*, ubi est, vel
+sunt (præterquam a Septuagesima, ut hic in Rubric. Gen.) et cum
+octava etiam Benedictione ut ibi.
+
+### Ad Tit. XXIV. De Vers. N. 1.
+
+167. In i. Vesp. Officii per Annum Immaculatæ Conceptionis dici
+post Hymnum debet:
+
+℣. In Conceptione tua, Virgo, Immaculata fuisti.
+℟. Ora pro nobis Patrem, cujus Filium peperisti.
+
+### Ad N. 3.
+
+168. Si commemoratio, et Officii pars, in qua commemoratio ipsa
+fieri debet eumdem Versum habeant; in illa (cujuscumque demum ea
+commemoratio sit) non autem in Officio, debet Versus mutari.
+Quoties vero in commemoratione S. P. N. Francisci mutandus est
+Versus, *Ora pro nobis etc.*: huic subrogandus est alter,
+*Signasti, Domine etc.*
+
+### Ad Tit. XXVI. De Lect. N. 2. et 9.
+
+169. Lectiones i. Noct. non in Officio solum classico, sed et in
+duplici majori, ex ejusd. Officii Communi sumendæ omnino sunt,
+nisi ex Concessione habeantur propriæ. In aliis vero Officiis
+(nisi occurrant, vel reponantur in Feria aliqua solam Homiliam
+habente, ut hic in Rubr. Generalib. num. 9.) usurpandæ sunt illæ,
+de quibus hic in iisdem Rubr. num. 1 init. Neque ex eo, quod
+Festum aliquod duplex minus, vel semiduplex in aliquo Loco
+festivitatem habeat ex præcepto Ecclesiæ, vel ex devotione (id
+quod ritum non elevat), variari potest hæc Rubricarum
+præscriptio.
+
+170. Sive porro in prioribus Officiis illis, sive in his (dum
+hæc occurrunt, vel reponuntur, ut supra), quæ Lectiones i.
+Nocturni proprias, vel certas de Communi assignatas non habeant;
+si Sanctus, quidem, vel Beatus sit Confessor non Pontifex, nulla
+obliga-
+[continues]
+
+<!-- Continues [scan p.104]. -->
