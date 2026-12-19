@@ -875,3 +875,123 @@ abscónditis tuis adimplétus est venter eórum.
 [continues]
 
 <!-- Continues [scan p.133]. -->
+
+<!-- [scan p.133, printed page 8] -->
+
+Saturáti sunt filiis: \* et dimisérunt relíquias suas párvulis
+suis.
+
+Ego autem in justítia apparébo conspéctui tuo: \* satiábor cùm
+apparúerit glória tua.
+
+*In Adventu, Antiph.* Rex noster advéniet Christus, quem Joánnes
+prædicávit Agnum esse ventúrum.
+
+*Antiphona* Ecce vénio.
+
+*Per Annum, Antiphona* Propter verba labiórum tuórum ego
+custodívi vias duras.
+
+*Antiphona* Díligam te.
+
+*Et non repétitur in Psalmo: quod semper fit, quando Antiphona
+incípit a primo versu Psalmi, et Psalmus tunc incípitur ab eo
+verbo, in quo désinit Antiphona, sive intégra dicátur, sive
+tantum inchoáta: si tamen eadem sint verba, et continuétur
+Antiphona cum Psalmo.*
+
+Psalmus 17.
+
+Díligam te, Dómine, fortitúdo mea: \* Dóminus firmaméntum meum,
+et refúgium meum, et liberátor meus.
+
+Deus meus adjútor meus, \* et sperábo in eum.
+
+Protéctor meus, et cornu salútis meæ, \* et suscéptor meus.
+
+Laudans invocábo Dóminum: \* et ab inimícis meis salvus ero.
+
+Circumdedérunt me dolóres mortis: \* et torréntes iniquitátis
+conturbavérunt me.
+
+Dolóres inférni circumdedérunt me: \* præoccupavérunt me láquei
+mortis.
+
+In tribulatióne mea invocávi Dóminum, \* et ad Deum meum
+clamávi.
+
+Et exaudívit de templo sancto suo vocem meam: \* et clamor meus
+in conspéctu ejus, introívit in aures ejus.
+
+Commóta est, et contrémuit terra: \* fundaménta móntium
+conturbáta sunt, et commóta sunt, quóniam irátus est eis.
+
+Ascéndit fumus in ira ejus: et ignis à fácie ejus exársit: \*
+carbónes succénsi sunt ab eo.
+
+Inclinávit cœlos, et descéndit: \* et calígo sub pédibus ejus.
+
+Et ascéndit super Chérubim, et volávit: \* volávit super pennas
+ventórum.
+
+Et pósuit ténebras latíbulum suum, in circúitu ejus tabernáculum
+ejus; \* tenebrósa aqua in núbibus áeris.
+
+Præ fulgóre in conspéctu ejus nubes transiérunt, \* grando, et
+carbónes ignis.
+
+Et intónuit de cœlo Dóminus, et Altíssimus dedit vocem suam: \*
+grando et carbónes ignis.
+
+Et misit sagíttas suas, et dissipávit eos: \* fúlgura
+multiplicávit, et conturbávit eos.
+
+Et apparuérunt fontes aquárum: \* et reveláta sunt fundaménta
+orbis terrárum.
+
+Ab increpatióne tua, Dómine, \* ab inspiratióne spíritus iræ
+tuæ.
+
+Misit de summo, et accépit me; \* et assúmpsit me de aquis
+multis.
+
+Erípuit me de inimícis meis fortíssimis, et ab his, qui odérunt
+me: \* quóniam confortáti sunt super me.
+
+Prævenérunt me in die afflictiónis meæ: \* et factus est Dóminus
+protéctor meus.
+
+Et edúxit me in latitúdinem: \* salvum me fecit, quóniam vóluit
+me.
+
+Et retríbuet mihi Dóminus secúndùm justítiam meam, \* et
+secúndùm puritátem mánuum meárum retríbuet mihi.
+
+Quia custodívi vias Dómini, \* nec ímpiè gessi à Deo meo.
+
+Quóniam ómnia judícia ejus in conspéctu meo: \* et justítias
+ejus non répuli à me.
+
+Et ero immaculátus cum eo: \* et observábo me ab iniquitáte mea.
+
+Et retríbuet mihi Dóminus secúndùm justítiam meam: \* et
+secúndùm puritátem mánuum meárum in conspéctu oculórum ejus.
+
+Cum sancto sanctus eris: \* et cum viro innocénte ínnocens eris:
+
+Et cum eléeto eléctus eris: \* et cum pervérso pervertéris.
+
+Quóniam tu pópulum húmilem salvum fácies: \* et óculos
+superbórum humiliábis.
+
+Quóniam tu illúminas lucérnam meam Dómine: \* Deus meus illúmina
+ténebras meas.
+
+Quóniam in te erípiar à tentatióne, \* et in Deo meo transgrédiar
+murum.
+
+Deus meus impollúta via ejus: elóquia Dómini igne examináta: \*
+pro-
+[continues]
+
+<!-- Continues [scan p.134]. -->
