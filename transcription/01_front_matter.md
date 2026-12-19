@@ -4464,3 +4464,75 @@ principalis ritu colendus sit; vel utrum principalis ritu coli
 debeat Patronus potius Civitatis Episco- [continues]
 
 <!-- Continues [scan p.82]. -->
+
+<!-- [scan p.82, printed folio LXXI] -->
+
+(continuing N.20): ...palis, quam Loci dioecesani, vel Patronus
+Ditionis potius, quam Provinciae: attendendum erit, qui sit, priori
+quidem casu in Ditione, vel Provincia, vel Civitate (ceterisque, si
+haec sit Episcopalis, Dioeceseos partibus juxta num. 18), etc. in
+casu altero in dioecesano Loco illo, vel Provincia, usus majoris,
+simulque insignioris partis tum Populorum circa diei festi,
+tanquam de Praecepto, observantiam, tum Ecclesiarum circa ritum.
+
+21. Hujusmodi consensu majoris, gravionisque partis Populorum
+simul, et Ecclesiarum deficiente; de illo tanquam de principali
+fiet, cujus dies majori pompa celebratur de more generatim in Loco
+(primo nempe casu in Ditione, vel Provincia, etc., secundo casu in
+dioecesano Loco, vel Provincia respective). Si ne hinc quidem
+dijudicari res possit; principalis habeatur, qui antiquior est
+Patronus respectivi Loci. At si hoc etiam incertum, vel obscurum
+sit; secundo casu principalis censeatur dioecesani Loci, vel
+Provinciae Patronus; in primo casu consulatur Apostolica Sedes (quo
+nomine in his Rubricis comprehensa semper censeri debet Sacra
+Rituum Congregatio).
+
+22. Haec ipsa, quae in duobus num. praec. dicta sunt, servari
+debent, quoties in dubio fuerit, quinam ex principalibus Patronis
+pluribus, qui alicubi extent, principalior sit habendus, de quo
+proinde juxta numerum 17 agendum sit.
+
+23. Ad haec in praecepto sunt (nisi clausulam: *Ad libitum*
+habeant) Officia illa, quae concessa fuerint pro Ditione aliqua,
+Provincia, Civitate; aliove quolibet peculiari Loco, instante
+Supremo ipsiusmet Ditionis Principe: dummodo in Indultis mentio de
+Regularibus fiat. Quod hic, et alibi infra, sic est accipiendum, ut
+in Indulto Officium concedatur illius Ditionis, Provinciae, etc.
+Clero tam Saeculari, quam Regulari, vel utrique, vel toti, vel
+universo Clero: aut per verba alia his similia concessio fiat.
+
+24. Debent item Regulares utriusque sexus, hoc Breviario utentes,
+ea facere Officia, pro quibus nominatim Officiis speciale ipse
+(saltem ut num. praec.) praeceptum habeant a sancta Sede impositum,
+vel in speciali forma confirmatum, quod quidem posterius fuerit (si
+tamen aliquod, seu aliqua respiciat Officia localia, respective
+videlicet Cathedralis, Civitatis, vel Dioecesis) Bulla Piana
+Brevario Romano praefixa; quodque numquam ab eadem sancta Sede
+abrogatum sit. Itemque facere Officium, seu Officia illa, pro quo,
+vel quibus nominatim praeceptum extet in peculiari aliqua
+Conventione, quae jure tum communi, tum municipali Personarum
+earumdem, ideoque etiam jure Rubricarum nostrarum (antiquarum
+nempe, si inita antea fuit, ac praesentium, si ineatur posthac)
+legitima, et obligatoria initio fuerit, talisque permaneat. Officia
+isthaec, pariterque illa, de quibus num. praec., eo ritu sunt
+peragenda, qui in ipso Praecepto, vel Indulto exprimitur. De
+Octavis autem eorumdem, aliorumque Festorum dicetur infra in
+propria Rubr.
+
+25. Tandem agendum etiam de quolibet Festo, quod in Loco annexum
+habet Praeceptum audiendi Sacrum, a legitimo Superiore impositum
+(etsi ibidem ob Apostolicam imminutionem Festorum annexum simul
+Praeceptum non habeat a servilibus abstinendi; id quod etiam alibi
+in his Rubricis debet subaudiri). Id tamen est intelligendum de
+Festo, cui Officium 9. Lectionum competat vel ex speciali (etiamsi
+haec nullam prorsus de Regularibus mentionem faciat), vel ex
+generali aliqua sanctae Sedis dispositione, vel praeceptiva, vel
+indultiva. Recitabitur autem Officium istiusmodi eo ritu, quo
+recitatur ibidem a Clero Saeculari. At vero si occurrat eadem die in
+Calendario respectivo Officium aliud ex praecepto recitandum, quod
+secundum occurrentiae regulas praeferri debet; locale illud
+Officium omittatur.
+
+26. Hactenus enumerata Officia, [continues]
+
+<!-- Continues [scan p.83]. -->
