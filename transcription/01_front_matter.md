@@ -4195,3 +4195,59 @@ Psalmis Poenitentialibus et Litaniis, et de Psalmis Gradualibus,
 [continues]
 
 <!-- Continues [scan p.78]. -->
+
+<!-- [scan p.78, printed folio LXVII] -->
+
+(continuing XXXVII, De Officio parvo B. Mariae, et aliis): ...quando
+et quomodo, tam in Choro quam extra Chorum, dicenda sint, habentur
+suis locis propriae Rubr. circa finem Breviarii.
+
+2. Tempore Paschali in Officio parvo B. M., quod dicitur in Choro
+non additur *Alleluja* Antiph. neque Vers. neque Responsoriis.
+
+## MONITUM
+
+Ex duobus diversarum editionum Breviariis, quibus bona fide
+Impressores in excudendis Rubricis Generalibus supra positis usi
+sunt, in germanum istarum textum additamenta quatuor in primo
+earumdem Folio irrepserunt; quae (uti contigit etiam permultis
+Rubricis nostris peculiar. Anni 1696 in quibusdam editionibus ab
+Ann. circiter, quod sciamus, 1730.) privata auctoritate contra
+Summorum Pontificum Constitutiones Breviariis praefixas fuerunt in
+duobus Breviariis supra dictis impressa. Quapropter monemus,
+additamenta illa Rubricarum loco non esse habenda; perinde quinimo
+habenda esse, ac si ibi minime extarent, et circa ea, quae in ipsis
+continentur, consulendas esse Rubricas nostras peculiares. Sunt
+autem, quae sequuntur. Nempe in Tit. I. Rubricarum Generalium,
+Numerus 1 desinit in verbis: *ut in eodem Offic. dicitur, circa
+finem Breviarii.* In Tit. V. Numerus i. desinit in verbis:
+*quamvis in Kalend. hujus Breviarii non sit descriptum.*
+
+In Tit. IX. Numerus 8 desinit in verbis: *alioquin de Psalt.,
+Oratio vero ex Proprio de Tempore.* Reliqua verba, quae usque in
+finem Numerorum praedictorum respective leguntur, addititia sunt.
+Addititia insuper sunt in Tit. VII, Num. 3 circa med., verba: *nisi
+essent 1 vel 2 Class.* Aliae vero additiones nonnullae, cum in
+secundo Folio, antequam ejus exemplaria formis excuderentur,
+detectae fuerint, delatae sunt. Ad haec monemus, in Tit. XXV, Num. 1
+post init., ubi dicitur, *ut ponuntur infra in principio Brev. ante
+Psalter.*; legi debere, *ut in prima Dominica de Adventu ponuntur,
+scilicet* etc. Ac ubi in eodem Tit. XXV, Num. 2 in fin., habetur,
+*sumuntur ex praedicto loco, et distribuuntur per dies Hebdomadae,
+eo ordine, qui ibidem adnotatur;* legendum esse, *sumuntur ex prima
+Dominica de Adventu, hoc ordine: fer. II, et V dicuntur Absolutio,
+et Benedictiones I Nocturni; fer. III. et VI, II Nocturni; feria
+IV. et Sabbato, III. Nocturni.*
+
+<!-- This completes the Rubricae Generales Breviarii Romani
+(Titles/sections I-XXXVII). The "MONITUM" is the editor's/printer's
+errata note explaining that certain phrases in the preceding
+Rubricae Generales (silently reproduced above exactly as printed,
+per this transcription's practice of fidelity to the page) are
+unauthorized interpolations from two conflicting source editions
+and should be disregarded in favor of this book's own Rubricae
+Peculiares; it specifies exactly where the authentic text of
+several numbered rubrics ends. A decorative typographic rule (a
+horizontal bar with a central rosette/knot ornament) closes the
+section below the Monitum. Continues [scan p.79] with the Rubricae
+Peculiares Breviarii Romano-Seraphici. -->
