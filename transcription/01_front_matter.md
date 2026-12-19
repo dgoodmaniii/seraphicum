@@ -5297,3 +5297,78 @@ diem proxime sequentem, simili Dominica, vel
 [continues]
 
 <!-- Continues [scan p.93]. -->
+
+<!-- [scan p.93, printed folio LXXXII] -->
+
+...Festo primæ Class. occurrente non impeditam.
+
+97. Ubi vero Annuntiatio ritu duplici primæ Class., celebratur:
+illic die sua 25 Mart. in primo quidem, et secundo ex iisdem
+casibus cedit Officiis dierum omnium, qui in utroque casu supra
+expressi sunt: in tertio autem soli Dominicæ Passionis, et
+occurenti Festo paris ritus, sed dignitatis majoris. In
+subrogatis vero diebus in quolibet ex iisdem casibus nulli
+penitus ex Festis etiam occurrentibus cedit, sed solum, in tertio
+casu, Dominicæ Passionis. Quid autem ubi cum Octava, utpote
+Titularis propriæ Ecclesiæ, vel principalis Patrona Provinciæ,
+seu Congregationis, colitur, circa eamdem Octavam agendum sit in
+iisdem casibus: habetur partim in Rubr. Gen. (hoc Tit. num. 1 sub
+fin., ac Tit. 7 num. 1 sub med.), partim hic supra (num. 75 post
+med., ac num. 48, sub fin. et seq.)
+
+98. Festum porro idem transfertur in totum, simul nempe cum
+Præcepto audiendi Sacri, et a servilibus abstinendi, quando in
+alterutram cadit ex duabus postremis diebus majoris Hebd.: ac
+tunc in dicta Feria 2 post Dominicam in Albis iisdem prorsus modo
+et forma quoad Officium et Missam (servato quidem Paschali ritu)
+est celebrandum, quibus die ipsa 25 Mart. celebrandum fuisset. Sed
+in casibus ceteris, celebrato Festo quoad Forum dicta die 25
+Mart., tantummodo quoad Chorum transfertur.
+
+99. Excipitur III. Festum Purificationis ejusdem B. M V. Si enim
+hoc in Dominicam privileg. incidat, vel in Festum, quod secundum
+occurrentiæ leges præferendum sit; eo prorsus modo circa illud
+agendum erit, quo agendum esse dictum est hactenus circa Festum
+Annuntiat. in tertio casu.
+
+100. IV. Festum Septem Dolorum ipsius SS. Matris Dei. Quod, ubi
+in fer. VI post Dominicam Passionis secundum occurrentiæ regulas
+celebrari non potest, transferri debet; velut in diem propriam et
+fixam, in Sabbatum sequens, dummodo dies ista occurrenti Festo
+duplici 1. vel 2 Class. impedita non sit. Alioquin ulterius
+transferri non poterit, licet impedimenta in utraque die perpetua
+sint; sed erit penitus ommittendum.
+
+101. V. His adjungenda sunt Festa S. Andreæ Apostoli, omnium SS.
+Seraphicæ Religionis, et S. Jacobi Piceni. Quorum unumquodque, cum
+in Dominica 1 Adventus cadit, reponetur tanquam in die pariter
+propria et fixa in die 1 Decembris. Quæ idcirco dies in præmisso
+Calendario Ordinis relinquitur vacua: itemque vacua relinquenda
+est in peculiaribus Provinciarum et Conventuum Calendariis ab
+omni assignatione perpetua. Quod si forte alicubi Festum aliud ea
+die 1 Decembris occurrat; ibi vel istud, vel illa in casu
+prædicto transferenda erunt secundum communes occurrentiæ ac
+repositionis leges.
+
+102. Jam vero ad fixam Festorum repositionem, seu assignationem
+quod attinet, quando ex iis duo, seu plura ita simul alicubi
+constanter occurrunt, ut unius, seu plurium translatio perpetua
+sit; tunc huic, seu horum cuique assignanda est prima dies
+respective post illam non impedita, tanquam dies propria, et
+perpetua sedes ipsius Festi. In hac idcirco idem ad omnes effectus
+habendum erit occurrens: neque ex ipsa poterit fixe amplius
+amoveri, nisi eo solum casu, de quo infr. num. 114, (incolumi
+quidem Superiorum libertate juxta num. 28; quod alibi quoque
+semper debet subaudiri). Assignatio ista, inconsulto quocumque
+extra Ordinem, fieri potest: fieri tamen non debet, nisi
+accuratissimo prævio examine.
+
+103. Poterit autem Officii assignatio protrahi etiam ultra primam
+diem non impeditam, quoties aliqua id suadeat ratio, quæ juxta
+mentem Decretorum Sac. Rit. Congregationis congrua ratio sit.
+Verum in casu hoc assignatio nemini delegari a Superioribus
+possit; sed peragatur ab ipsomet Superiore totius Ordinis, vel
+Familiæ, vel Na-
+[continues]
+
+<!-- Continues [scan p.94]. -->
