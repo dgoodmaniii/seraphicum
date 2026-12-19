@@ -3047,3 +3047,147 @@ Nonam flexis génibus dícitur.* Kyrie
 [continues]
 
 <!-- Continues [scan p.150]. -->
+
+<!-- [scan p.150, printed page 25] -->
+
+eléison. Christe eléison. Kyrie eléison. Pater noster. secreto.
+
+℣. Et ne nos indúcas in tentatiónem.
+℟. Sed líbera nos à malo.
+
+℣. Dómine Deus virtútum convérte nos. ℟. Et osténde fáciem
+tuam, et salvi érimus.
+
+℣. Exúrge Christe, ádjuva nos.
+℟. Et líbera nos propter nomen tuum.
+
+℣. Dómine exáudi oratiónem meam.
+℟. Et clamor meus ad te véniat.
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+
+Orémus. Oratio convéniens.
+
+*Tempore Adv. in feriáli Officio Antiph. de Laudib. Dominícæ,
+aut ex própriis Laudibus.*
+
+Capítulum. Jerem. 23. 5.
+
+Ecce dies véniunt, dicit Dóminus: et suscitábo David germen
+justum: et regnábit Rex, et sápiens erit: et fáciet judícium, et
+justítiam in terra.
+
+℟. Deo grátias.
+
+℟. br. Veni ad liberándum nos, \* Dómine Deus virtútum. *Veni.*
+
+℣. Osténde fáciem tuam, et salvi érimus. Dómine.
+
+*Glória Patri.* Veni ad liberándum.
+
+℣. Timébunt Gentes nomen tuum, Dómine. ℟. Et omnes reges
+terræ glóriam tuam.
+
+Kyrie eléison. *ut supra.*
+
+Oratio convéniens.
+
+*Tempore Quadrag. in fer. Officio Antiph.* Advenérunt nobis
+dies pœniténtiæ, ad rediménda peccáta, ad salvándas ánimas.
+
+Capítulum. Joëlis 2. 12.
+
+Convertímini ad me in toto corde vestro, in jejúnio, et fletu,
+et planctu: Et scíndite corda vestra, et non vestiménta vestra,
+ait Dóminus omnípotens.
+
+℟. breve. Ipse liberávit me, \* De láqueo venántium. *Ipse.*
+
+℣. Et à verbo áspero. *De láqueo.*
+
+*Glória Patri.* Ipse.
+
+℣. Scápulis suis obumbrábit tibi.
+℟. Et sub pennis ejus sperábis.
+
+Kyrie eléison. *ut supra.*
+
+Oratio convéniens.
+
+*Tempore Passiónis in fer. Offic. Antiphona* Judicásti,
+Dómine, causam ánimæ meæ, defénsor vitæ meæ, Dómine Deus meus.
+
+Capítulum. Jerem. 17. 13.
+
+Dómine, omnes, qui te derelínquunt, confundéntur: recedéntes à
+te, in terra scribéntur: quóniam dereliquérunt venam aquárum
+vivéntium Dóminum.
+
+℟. breve. Erue à frámea, \* Deus ánimam meam. *Erue.*
+
+℣. Et de manu canis únicam meam. Deus. *Erue à frámea.*
+
+℣. De ore leónis líbera me, Dómine.
+℟. Et à córnibus unicórnium humilitátem meam.
+
+Kyrie eléison. *ut supra.*
+
+Oratio convéniens.
+
+*Temp. Pasch. in fer. Offic. Antiph.* Allelúja, allelúja,
+allelúja, allelúja.
+
+Capítulum. Rom. 6. 9.
+
+Christus resúrgens ex mórtuis jam non móritur, mors illi ultrà
+non dominábitur. Quòd enim mórtuus est peccáto, mórtuus est
+semel: quòd autem vivit, vivit Deo.
+
+℟. breve. Surréxit Dóminus de sepúlchro, \* Allelúja, allel.
+*Surréxit.*
+
+℣. Qui pro nobis pepéndit in ligno. Allelúja, allelúja.
+
+*Glória Patri.* Surréxit.
+
+℣. Surréxit Dóminus verè, allelúja.
+℟. Et appáruit Simóni, allelúja.
+
+Oratio convéniens.
+
+### AD SEXTAM.
+
+Pater. Ave. Deus in adjutórium.
+
+Hymnus.
+
+Rector potens, verax Deus,
+Qui témperas rerum vices,
+Splendóre manè illúminas,
+Et ígnibus merídiem.
+
+Extíngue flammas lítium,
+Aufer calórem nóxium,
+Confer salútem córporum,
+Verámque pacem córdium.
+
+Præsta, Pater piíssime,
+Patríque compar Unice,
+Cum Spíritu Paráclito.
+Regnans per omne sæculum.
+Amen.
+
+*In Dominicis per Annum, et tempore Paschali; Antiphona*
+Allelúja.
+
+*In feriáli Officio per Annum, Antiphona* Adjuva me.
+
+*Tempore Advéntus, Antiphona de Laud. Dominícæ, aut ex própriis
+Laudibus.*
+
+*Tempore Quadrages. Antiphona* Commendémus nosmetípsos.
+
+*Tempore Passiónis, Antiphona* Pópule meus.
+[continues]
+
+<!-- Continues [scan p.151]. -->
