@@ -4313,3 +4313,80 @@ order's own supplementary rubrics keyed to the numbered titles of
 the preceding Rubricae Generales (its own title page and this
 opening Monitum are printed in red/black mixed display type, as
 transcribed). Continues [scan p.80]. -->
+
+<!-- [scan p.80, printed folio LXIX] -->
+
+(continuing N.1, numeral 3): ...rit. Nec satis est, servari illam
+in Ecclesia Matrice (tametsi Cathedrali), aut in alia Ecclesia
+qualibet: praeterquam si haec aut illius accessoria sit, aut cum
+illa sic unita, ut in unum ambae coaluerint corpus, et unica tantum
+Ecclesia censeantur. Sufficit autem, ut in Ecclesia asservetur per
+notabile tempus, quamquam in modum depositi, commodati, etc.
+
+4. III. Ut sit unius ejusdemque Sancti Reliquia insignis. Insignes
+vero solummodo sunt Caput, Brachium, Crus; multoque magis totum
+Corpus. Talis quoque est magna pars Corporis; complexus videlicet
+plurium partium, quamvis nullam ex partibus enumeratis contineat,
+dummodo magnitudinem illarum exaequet, vel ad hanc proxime
+accedat. Satis proinde non est pars notabilis, veluti Tibia, Pes,
+Manus, Maxilla, etc. Excipitur tantum notabilis Reliquia, in qua
+speciali modo prae ceteris partibus Martyr aliquis passus sit.
+Verum exigua, uti Dens, Auricula, Digitus, Os, Unguis, etc., ne in
+ante dicto quidem Martyris casu, jus Officii tribuit, quamquam sit
+illa decorata a Deo signis illustribus.
+
+5. IV. Quod Reliquia si minus physice, at moraliter saltem, integra
+sit seu naturaliter, seu artis ope; et quidem impraesentiarum, adeo
+ut, integritate cessante, cesset Officium.
+
+6. V. Quod approbata legitime sit ab Ordinario Loci; vel
+approbatio (quae ab alio, approbandi auctoritatem habente, facta
+fuerit) ab Ordinario eodem fuerit recognita. Hoc tamen
+intelligendum non est de Reliquiis illis, quas constat, saltem per
+testes idoneos, esse in antiqua, sexagenaria saltem, pacifica
+publici cultus possessione. Verumtamen quod ad notabilem attinet
+supradictam Reliquiam, in qua speciali modo passus est Martyr; nisi
+haec in antiqua hujusmodi possessione sit non modo cultus, sed et
+nominatim Officii, approbatio illa Ordinarii Loci, seu recognitio,
+semper necessaria est. Qualiscumque autem Reliquia ab Ordinario
+eodem, vel a Praelato Regulari in visitatione suspendatur;
+cessandum statim ab Officio est, et a cultu quoque.
+
+7. VI. Quod constet de identitate Reliquiae per approbationem
+praedictam (quae sufficit, et necessaria est, ut de Reliquia fieri
+Officium possit in sententiarum varietate super identitate ipsius);
+aut, ubi ex dictis approbatio illa non requiritur, saltem per
+antiquam ipsam de qua num. praec., cultus possessionem. Satis est
+autem ad Officium celebrandum approbatio eadem, vel possessio,
+quamvis porro Reliquia sic incertis aliis permixta sit, ut discerni
+non possit.
+
+8. Nisi sex istae simul conditiones confluant, ne simplici quidem
+ritu (ratione quidem, et jure Reliquiae) fieri Officium potest, ac
+multo minus ritu altiori sub poena non satisfaciendi diurno penso
+Divini Officii.
+
+9. Quod si eae omnes concurrant; nonnisi unicum celebrari potest
+Officium, de Sancto etiam, qui jam ex alio titulo Officium habeat,
+vel cujus extent in ea Ecclesia insignes plures Reliquiae.
+
+10. Celebrandum est autem I. ritu duplici minori, non altiori,
+neque depressiori.
+
+11. II. In die, quae ipsius Sancti Officio secundum regulas, de
+quibus num. 105, et seqq., in locali Calendario destinabitur; si
+sermo sit quidem de Sanctis, qui, aposita etiam Reliquia, Officium
+habent. Si vero de aliis Officio cujuscumque ex ipsis assignanda
+erit natalitia dies. Quae si sit impedita, vel ignoretur; fiet ut
+infra (num. 114. sub fin., et seq.)
+
+12. Ad haec in Coenobiis singulis debet ritu duplici primae Classis
+Officium celebrari de uno tantum (excepto casu, de quo numer.
+244.) Titulari Ecclesiae, licet solum benedictae, eorumdem
+Conventuum: de illo nempe, in cujus honorem benedicta, vel
+consecrata postremo fuit Ecclesia; aut (si in plurium simul
+honorem) de illo, qui in monumento benedictionis, vel
+consecrationis, aliisve similibus, in quibus hujusmodi Ti-
+[continues]
+
+<!-- Continues [scan p.81]. -->
