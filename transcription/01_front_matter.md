@@ -6647,3 +6647,76 @@ præc.
 [continues]
 
 <!-- Continues [scan p.110]. -->
+
+<!-- [scan p.110, printed folio XCIX] -->
+
+...innuuntur; quatuor a Nostratibus Officia generalia pro
+Defunctis debent quotannis fieri. Tria pro universis Fratribus,
+eorumque, et nostris Propinquis, et Benefactoribus. Quartum pro
+Patribus, et Matribus Fratrum omnium, qui sunt, et fuerunt:
+exceptis, quod spectat ad hoc postremum, Provinciis illis, in
+quibus Officium idem fieri non consuevit; nisi et ipsæ se velint,
+ut hortantur, in hoc magno Christianæ pietatis actu ad ceteras
+Provincias conformare. His addendum generalissimum aliud pro
+Fratribus, et Sororibus omnium Statuum trium Ordinum; pro eorum,
+earumque, ac viventium Fratrum, et Sororum Patribus, Matribus, et
+Benefactoribus; ac pro iis omnibus, qui in Cœmeteriis eorumdem
+Ordinum sunt sepulti.
+
+215. Agenda autem quatuor priora sunt die proxime non impedita,
+primum post Dominicam Septuages., secundum ante Festum S. Mariæ
+Magdal. 22 Jul., tertium ante Festum Dedic. S. Michaelis
+Archang., quartum ante Adventum. Postremum vero fieri debet post
+Festum Omnium SS. trium Ordinum die item proxime non impedita.
+
+216. In his quinque Officiis, vi Constitutionum Ordinis, et
+Rubricar. partic. anni 1696 celebrandis, dici debent Vesperæ, ac
+Vigiliæ ix. Lectionum, nempe Matutinum integrum cum Laudibus, et
+cantari Missa de Requie; a Religiosis vero Laicis recitari centum
+*Pater* etc. juxta morem. Erit autem Oratio in Officio, et Missa,
+quod ad quarum Officium spectat, *Deus, qui [...] Patrem, et
+Matrem etc.* plurali numero; quod ad cetera vero, *[Deus] veniæ
+largitor*, uti jacet in Breviario. Etsi porro hæc Officia quinque
+extra Chorum non obligant; valde tamen convenit, ut ab iis etiam,
+qui Choro forte non intersunt, recitentur.
+
+217. Ad hæc pro Fratre, qui in Conventu obierit, vel de cujus
+morte aliunde nuntiatum fuerit, debet (secundum easdem Ordinis
+Constitut.), cum primum obierit, vel obitus notitia pervenerit,
+tum communiter in Choro Missa de Requie decantari, atque Officium
+dici juxta respectivas Constitutiones; tum præterea a Sacerdotibus
+(juxta solitum) privatæ Missæ celebrari, a Clericis recitari
+Officium integrum, a fratribus Laicis autem ut num. præc. Pro
+fratre Sacerdote in Officiis, Missisque prædictis Oratio erit,
+*Deus, qui inter Apostolicos etc.*, ut sub fin. Breviar. post
+Offi. Defunct. (ubi etiam habentur Orat. pro fratre Clerico, aut
+Laico, et Moniali) additis in ea verbis, *Fratrem nostrum*, post,
+*famulum tuum N.* Quæ ipsa Oratio in Officiis, et Missis aliis,
+quæ pro eodem deinde dicantur, usurpari poterit; aut altera;
+*Præsta, quæsumus, Domine; ut anima famuli tui N. fratris nostri
+Sacerdotis, quem in hoc sæculo commorantem sacris muneribus
+decorasti, in cœlesti sede gloriosa semper exultet. Per Dominum.*
+
+218. Suffragia hactenus recensita, ut et quæcumque alia, quæ ex
+præscripto Ordinis, Familiæ, Nationis, etc. fieri solent; ea
+omnia a Sacerdotibus, et Ecclesiæ Ministris, et aliis qui hoc
+præstare tenentur, devote, diligenter, et accurate persolvantur,
+uti mandat sacrosancta Tridentina Synodus (Session. 25 init. in
+Decr. de Purg.).
+
+219. Dies pro Officio generaliss. de Jure impediti, iidem illi
+sunt, qui sunt impediti pro Commemoratione omnium Fidelium
+defunctorum. Nempe I Dominicæ, ac dies quilibet Festi de
+præcepto Ecclesiæ audiendi Sacrum, sive universales, sive
+peculiares, etiam si festivitas, quæ agitur, Officium nullum
+habeat. II. Totum tempus, quo pro Oratione 40 Horarum, vel pro
+alia item publica causa expositum in respectiva Ecclesia manet
+SS. Sacramentum, etiam in Pyxide cujuscumque ritus diei Officium
+sit. In die Commemor. omnium Fidelium Defunctorum in Ecclesiis
+ubi per girum expositum manet SS. Eucharistiæ Sacramentum
+occasione orationis 40 horarum cantari potest Matutinum, et
+solemniter celebrari Missa Defunctorum, et etiam privatæ de
+Requiem in
+[continues]
+
+<!-- Continues [scan p.111]. -->
