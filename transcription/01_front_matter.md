@@ -5372,3 +5372,84 @@ Familiæ, vel Na-
 [continues]
 
 <!-- Continues [scan p.94]. -->
+
+<!-- [scan p.94, printed folio LXXXIII] -->
+
+...tionis, vel a Provinciæ Definitorio (prout assignandum Officium
+ad Ordinem, vel Familiam, vel Nationem, vel Provinciam, ejusve
+Conventum aliquem, aut aliquos pertinet), diligentissima
+consultatione præmissa.
+
+104. Cum autem ad normam suprascripti Calendarii Ordinis, et
+præsentium Rubricarum instauranda nunc sint perpetua Calendaria
+tum Provinciarum, quæ peculiaria habeant Officia, tum Conventuum
+singulorum: Provinciales nempe, et locales Tabellæ, seu Appendices
+ad universale Calendarium Ordinis: assignatio supradicta non
+eadem omnino ratione peragenda nunc est, ac deinceps processu
+temporis.
+
+105. Nimirum in instauratione prædicta perpetui Calendarii, seu
+Appendicis uniuscujusque Provinciæ, consideranda sunt Officia
+quæcumque in Appendice eadem contenta, quocumque titulo
+celebrentur, perinde ac si ipsis nunquam hactenus assignata dies
+in ejusdem Calendario fuisset, sed nunc primum esset assignanda.
+
+106. Hoc posito, quæratur I. num iis a S. Sede certa dies
+assignata aliquando fuerit (quod hic, et alibi, nisi aliter
+exprimatur, debet semper intelligi de assignatione ab eadem S.
+Sede facta sive per se ipsam, sive per Superiores, quorum arbitrio
+diem Officio assignandam in Concessione commiserit). Quod si
+assignata non fuit, vel assignatæ nominatim diei nullum habeatur
+argumentum legitimum: inquiratur, quæ dies illius Sancti vel
+Beati natalitia sit. II. Inspiciatur in Calendario Ordinis, num
+die illa, ut supra, assignata, vel natalitia occurrat Officium
+tale, ut huic illud, an vero tale, ut hoc illi cedere locum
+debeat secundum occurrentiæ regulas.
+
+107. Inventis tandem hoc pacto Festis omnibus amovendis; in
+perpetuum ipsis assignandi sunt dies, qui proxime post dies,
+Officiis iisdem, ut supra, assignatos, vel natalitios, impediti
+non sunt in Calendario Ordinis; servatis quidem repositionum
+legibus.
+
+108. Duplex tamen 1, vel 2 Clas., si in die illa Calendarii
+Ordinis, quæ sibi fuit a S. Sede assignata, vel sui est natalitia,
+locum non habet; relinquatur in Calendario Provinciæ in ea die, in
+quam jam antea perpetuo immutatum reperitur: ne Festo, quod in
+hujusmodi immutationis die occurrat in Calendario Ordinis,
+assignetur dies alia proxime post illam, ut supra, non impedita.
+Nisi vero Festum hoc secundum occurrentiæ regulas illi sit
+præferendum; nam tunc Festo illi in Calendario Provinciæ alia
+dies assignanda erit, ut supra.
+
+109. Dies vero, pro his perpetuis assignationibus non impediti,
+sunt I. dies omnes cujuscumque Mensis, qui in Calendario Ordinis
+Officiis 9 Lectionum vacui relicti sunt: excepta die 1 Decembris,
+ut num. 101.
+
+110. II. Dies infra Octavas non privileg., in quibus notatur in
+dicto Calendario Ordinis, de infra Octav. Officium fieri. Harum
+autem dierum indiscriminatim quælibet Semiduplici quoque,
+observatis communibus repositionis regulis, assignari potest;
+minime vero dies proxime subsequens cum privilegio, de quo num.
+78: hoc namque privilegium in perpetua ejusdem translatione
+locum non habet. Attamen 2 ac 3 dies infra Octavam omnium
+Sanctorum ne Semiduplici quidem assignari possunt, multoque minus
+Officio altioris cujuscumque ritus. Consule notam num. 51.
+
+111. III. Dies quoque infra Octavam Epiphaniæ, si agatur de
+assignatione alicujus Duplicis primæ Class. Quæ namque Festa a
+diebus infra Octavam quamlibet privileg. non respuuntur
+occurrentia; eadem nec respuuntur in perpetuum assignata. De
+diebus vero, per Festa ad libitum occupatis, dicetur infra (num.
+122 in fin.)
+
+112. Ceterum dies reliqui Calendarii Ordinis impediti omnino
+habendi sunt. Quales etiam haberi debent omnes, et singuli dies
+mobiles, præsertim Dominica.
+
+113. Post conditum hoc modo perpetuum Provinciæ Calendarium, sive
+Appendicem pro illa ad Ca-
+[continues]
+
+<!-- Continues [scan p.95]. -->
