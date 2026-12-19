@@ -6407,3 +6407,80 @@ Martyrii Machabæorum, propria cessante Hebdomada, tribui-
 [continues]
 
 <!-- Continues [scan p.107]. -->
+
+<!-- [scan p.107, printed folio XCVI] -->
+
+...tur in Rubricis Feriæ V. Hebdomadæ IV. Sept. et Hebdomadæ IV.
+Octobr.; illud nullo casu ampliari quicquam citra Feriam V. vel
+ultra Sabbatum potest.
+
+193. Initium Libri Esther in hoc anticipationis casu poni
+nunquam potest in Festo, quod assignatas Lectiones habeat vel
+proprias; vel de Communi: tametsi hoc privilegio, ut Initia
+cetera, ponitur extra casum hunc si nempe in propria Hebdom.
+impediatur. Multo autem minus tali privilegio gaudent Lectiones
+illæ Machabæorum, quo ne gaudent quidem in propria Hebdomada.
+Quare si dies tres, Lectionibus Esther, et Machabæorum assignati,
+Festis illiusmodi impediantur omnes; eædem penitus omitti debent.
+
+194. Prima autem die ex tribus illis non impedita ponendæ sunt
+respective Lectiones Initii Esther ex Dominica V. Sept., ac
+Lectiones Machabæorum ex Domin. V. Octobris. Quod si ea dies
+fuerit Feria V. vel VI. reliquis non impeditis diebus vel die, ex
+Libro quidem Esther dicuntur Lectiones iisdem, eidemve diei
+respondentes, videlicet Lectiones Feriæ VI. et Sabbati, vel
+Sabbati tantum. Sed ex Lectionibus Machabæorum dicuntur
+Lectiones Feriæ II. ac III. si duo dies non impediti supersint,
+vel solius Feriæ II. si unus.
+
+195. Quoties aliqua ex Dominicis post Epiphan. anticipatur per
+solam commemorationem; si Festum, quod in Sabbato illo ante
+Septuag. occurrit, careat Lectionibus i. Noct. tum propriis, tum
+de Communi assignatis, tunc in i. Noct. ipsius Festi poni debent
+Lectiones Initii ex Dominica ipsa anticipata. Nisi vero occurrat
+in eodem Sabbato Initium aliud: nam tunc istud legi debet; illud
+autem omittitur.
+
+### Ad Tit. XXVII. De Resp. post Lect. N. 2.
+
+196. Responsorium ultimum in Officio tantum unius Martyris, qui
+interiit non effuso sanguine, esse debet, *Domine prævenisti*; in
+Officio autem plurium Martyrum fratrum (sive fratres fuerint
+secundum carnem sive nostræ Religionis filii) *Hæc est vera
+fraternitas*. Utrumque in respectivo Officio semper dicitur extra
+Tempus Paschale, licet Officio eidem, eo quod Paschali Tempore
+occurrat, Responsorium illud in Breviario assignatum non sit.
+
+### Ad Tit. XXVIII. De Resp. br. Hor. N. 2.
+
+197. In Completorio Sabbati ante Domin. Passionis, vel Palmar.
+omitti debet in Resp. br. Versus, *Gloria Patri*. si ea die
+recitandum sit de Festo semiduplex secus autem, si de duplici.
+Non est vero prætermittendus in Resp. Completorii Dominicæ
+Passionis, si in seq. Feria II. de Festo fiat, etiam semiduplici.
+Nec pariter, si infra Hebdom. Passionis de Festo aliquo, licet
+semiduplex, fiat, et sequenti die de Feria, vel e contra.
+
+### Ad N. 3.
+
+198. Quæ quoad num. 4. et seq. Tituli xx. supra de propriis
+Hymnorum conclusionibus præscripta sunt (num. 162. init., et num.
+163 init. circa casum occurrentis Officii, quod habeat
+conclusionem propriam, ac num. 164, et seq.); eadem pariter
+quoad hunc numerum 3. Tituli xxviii. dicta censeri debent de
+propriis Versibus Responsorii brev. ad Primam.
+
+### Ad Tit. XXX. de Orationibus N. 1.
+
+199. In Offic. vot. S. Antonii, et S. Claræ mutanda sunt in
+Orationibus verba, *Solemnes*, et *Natantia* in *Commemoratio*,
+et *Commemorationem*. Itemque in Suffragiis, quæ juxta num. 207,
+et seq. de iisdem Sanctis fiant. In Suffragio autem S. Joann.
+Baptistæ adhibenda erit Oratio Vigiliæ Nativitatis ejusdem, vel
+Festi Decollationis, mutato in hac verbo *Festivitas*, in
+*Commemoratio*.
+
+200. In Orationibus locum habere solummodo possunt Sancto-
+[continues]
+
+<!-- Continues [scan p.108]. -->
