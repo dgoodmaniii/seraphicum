@@ -1249,3 +1249,127 @@ hóminum, ut dignè ambulémus in
 [continues]
 
 <!-- Continues [scan p.136]. -->
+
+<!-- [scan p.136, printed page 11] -->
+
+...occúrsum illíus: quia ecce véniet, et non tardábit.
+
+℣. Egrediétur Dóminus de loco sancto suo.
+℟. Véniet ut salvet pópulum suum.
+
+*Per Annum, Antiphona* Dómine, in virtúte tua lætábitur rex.
+
+℣. Exaltáre, Dómine, in virtúte tua.
+℟. Cantábimus et psallémus virtútes tuas.
+
+*In Quadrag.* ℣. Scuto circúmdabit te véritas ejus.
+℟. Non timébis à timóre noctúrno.
+
+*Tempore Passiónis.* ℣. Ne perdas cum ímpiis, Deus, ánimam
+meam.
+℟. Et cum viris sánguinum vitam meam.
+
+*Tempore Paschali, Antiphona* Allelúja: Noli flere María,
+allelúja, resurréxit Dóminus, allelúja, allel.
+
+℣. Gavísi sunt discípuli, allelúja.
+℟. Viso Dómino, allelúja.
+
+*Pater noster.* secreto.
+
+*Absolutio.* A vínculis.
+
+*Sequens Hymn. semper dícitur post ult. Lect. in ómnibus
+Domínicis et Festis tantum (excepto Festo SS. Innocéntium, quando
+non venit in Domínica) a Pascháte usque ad Adv., et a Nativ.
+Dómini usque ad Septuag. In Adv. autem, et a Septuag. usque ad
+Pascha non dícitur, nisi in Festis: a Pascháte vero usque ad
+Pentec. dícit. étiam in fer. Officio, excépta Fer. ii. Rog. Alio
+témpore numquam dícitur in fer. Offic. Quando vero non dícitur,
+ejus loco pónitur nonum, aut tértium Responsórium.*
+
+Hymnus SS. Ambrósii et Augustíni.
+
+Te Deum laudámus: te Dóminum confitémur.
+
+Te ætérnum Patrem omnis terra venerátur.
+
+Tibi omnes Angeli: tibi cœli et univérsæ potestátes:
+
+Tibi Chérubim et Séraphim incessábili voce proclámant:
+
+Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth.
+
+Pleni sunt cœli et terra majestátis glóriæ tuæ.
+
+Te gloriósus Apostolórum chorus:
+
+Te Prophetárum laudábilis númerus:
+
+Te Mártyrum candidátus laudat exércitus.
+
+Te per orbem terrárum sancta confitétur Ecclésia.
+
+Patrem imménsæ majestátis,
+
+Venerándum tuum verum, et únicum Fílium,
+
+Sanctum quoque Paráclitum Spíritum.
+
+Tu Rex glóriæ Christe,
+
+Tu Patris sempitérnus es Fílius.
+
+Tu ad liberándum susceptúrus hóminem, non horruísti Vírginis
+úterum.
+
+Tu devícto mortis acúleo, aperuísti credéntibus regna cœlórum.
+
+Tu ad déxteram Dei sedes, in glória Patris.
+
+Judex créderis esse ventúrus.
+
+Te ergo quæsumus, tuis fámulis súbveni, quos pretióso Sánguine
+redemísti.
+
+Ætérna fac cum Sanctis tuis, in glória numerári.
+
+Salvum fac pópulum tuum, Dómine: et bénedic hæreditáti tuæ.
+
+Et rege eos: et extólle illos usque in ætérnum.
+
+Per síngulos dies benedícimus te.
+
+Et laudámus nomen tuum in sæculum, et in sæculum sæculi.
+
+Dignáre, Dómine, die isto, sine peccáto nos custodíre.
+
+Miserére nostri, Dómine: miserére nostri.
+
+Fiat misericórdia tua, Dómine, super nos: quemádmodum sperávimus
+in te.
+
+In te, Dómine, sperávi: non confúndar in ætérnum.
+
+### AD LAUDES.
+
+Deus in adjutórium meum inténde.
+
+℟. Dómine ad adjuvándum me festína.
+
+Glória Pátri, et Fílio, et Spirítui sancto.
+
+Sicut erat in princípio, et nunc, et semper, et in sæcula
+sæculórum. Amen. Allelúja, vel Laus tibi, Dómine, Rex ætérnæ
+glóriæ. *Pro témporis diversitáte.*
+
+*A Dominica post Octav. Epiph. usque ad Septuag., et ab Octav.
+Pentec. usque ad Advent., et temp. Paschali, Antiphona* Allelúja.
+
+Psalmus 92.
+
+Dóminus regnávit, decórem indútus est: \* indútus est Dóminus
+fortitúdinem, et præcínxit se.
+[continues]
+
+<!-- Continues [scan p.137]. -->
