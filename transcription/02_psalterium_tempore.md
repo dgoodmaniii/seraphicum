@@ -3592,3 +3592,139 @@ David frontispiece engraving at the start of this Psalterium
 sevenfold daily Office. -->
 
 <!-- Continues [scan p.154]. -->
+
+<!-- [scan p.154, printed page 29] -->
+
+Pax multa diligéntibus legem tuam: \* et non est illis
+scándalum.
+
+Expectábam salutáre tuum Dómine: \* et mandáta tua diléxi.
+
+Custodívit ánima mea testimónia tua: \* et diléxit ea vehementér.
+
+Servávi mandáta tua, et testimónia tua: \* quia omnes viæ meæ
+in conspéctu tuo.
+
+Appropínquet deprecátio mea in conspéctu tuo Dómine: \* juxta
+elóquium tuum da mihi intelléctum.
+
+Intret postulátio mea in conspéctu tuo: \* secúndùm elóquium
+tuum éripe me.
+
+Eructábunt lábia mea hymnum, \* cùm docúeris me justificatiónes
+tuas.
+
+Pronuntiábit língua mea elóquium tuum: \* quia ómnia mandáta tua
+æquitas.
+
+Fiat manus tua, ut salvet me: \* quóniam mandáta tua elégi.
+
+Concupívi salutáre tuum Dómine: \* et lex tua meditátio mea est.
+
+Vivet ánima mea, et laudábit te: \* et judícia tua adjuvábunt
+me.
+
+Errávi sicut ovis, quæ périit: \* quære servum tuum, quia
+mandáta tua non sum oblítus.
+
+Antíphona Allelúja, allelúja, allelúja.
+
+*Tempore Paschali additur aliud* allelúja.
+
+Capítulum. 1. Cor. 6. 20.
+
+Empti enim estis prétio magno. Glorificáte, et portáte Deum in
+córpore vestro.
+
+℟. br. Clamávi in toto corde meo, \* Exáudi me Dómine.
+*Clamávi.*
+
+℣. Justificatiónes tuas requíram. *Exáudi.*
+
+*Glória Patri.* Clamávi.
+
+℣. Ab occúltis meis munda me Dómine. ℟. Et ab aliénis parce
+servo tuo.
+
+*In feriáli Officio per Annum, Antíphona* Aspice in me, et
+miserére mei Dómine. *Capitulum.* Empti enim estis. *ut supra.*
+
+℟. br. Rédime me Dómine, \* Et miserére mei. *Rédime.*
+
+℣. Pes enim meus stetit in via recta. *Et miserére.*
+
+*Glória Patri.* Rédime.
+
+℣. Ab occúltis meis munda me Dómine.
+℟. Et ab aliénis parce servo tuo.
+
+Kyrie eléison. etc. *si dicéndum sit ut supra ad Tértiam. 24.*
+
+*Tempore Adventus in feriáli Officio. Antíphona de Laudibus
+Dominícæ, aut ex Laudibus própriis.*
+
+Capítulum. Isa. 14. 2.
+
+Propè est, ut véniat tempus ejus, et dies ejus non
+elongabúntur. Miserébitur enim Dóminus Jacob, et Israel
+salvábitur.
+
+℟. br. Super te Jerúsalem \* Oriétur Dñus. *Super.*
+
+℣. Et glória ejus in te vidébitur. *Oriétur.*
+
+*Glória.* Super.
+
+℣. Veni Dómine, et noli tardáre.
+℟. Relaxa facínora plebi tuæ.
+
+Kyrie eléison. *24. Oratio convéniens.*
+
+*Temp. Quadrag. in feriáli Officio, Antiphona* Per arma
+justítiæ virtútis Dei commendémus nosmetípsos in multa
+patiéntia.
+
+Capítulum. Isa. 58. 7.
+
+Frange esuriénti panem tuum, et egénos, vagósque induc in
+domum tuam: cùm vidéris nudum, óperi eum, et carnem tuam ne
+despéxeris.
+
+℟. br. Scuto circúmdabit te, \* Véritas ejus. *Scuto.*
+
+℣. Non timébis à timóre noctúrno. *Véritas ejus.*
+
+*Glória Patri.* Scuto.
+
+℣. Angélis suis Deus mandávit de te.
+℟. Ut custódiant te in ómnibus viis tuis.
+
+Kyrie eléison. *24. Oratio convéniens.*
+
+*Tempore Passiónis in feriáli Officio, Antiphona* Numquid
+rédditur pro bono malum, quia fodérunt fóveam ánimæ meæ?
+
+Capítulum. Jerem. 18. 20.
+
+Recordáre quòd stéterim in conspéctu tuo, ut lóquerer pro eis
+bonum, et avérterem indignatiónem tuam ab eis.
+
+℟. br. Ne perdas cum ímpiis, \* Deus ánimam meam. *Ne perdas.*
+
+℣. Et cum viris sánguinum vitam meam. *Deus. Ne perdas.*
+
+℣. Eripe me Dómine ab hómine malo.
+℟. A viro iníquo éripe me.
+
+Kyrie eléison. *24. Oratio convéniens.*
+
+*Tempore Paschali in feriáli Officio. Antíphona* Allelúja,
+allelúja, allelúja, allelúja.
+
+Capítulum. 1. Petr. 3. 18.
+
+Christus semel pro peccátis nostris mórtuus est, justus pro
+injústis, ut nos offérret Deo, morti-
+[continues]
+
+<!-- Continues [scan p.155]. -->
