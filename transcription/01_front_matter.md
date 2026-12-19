@@ -5065,3 +5065,78 @@ closed before the next clause in the original print; rendered here
 exactly as printed. -->
 
 <!-- Continues [scan p.90]. -->
+
+<!-- [scan p.90, printed folio LXXIX] -->
+
+...fuerit, vel fiat; Festum retinet Octavam integram, a die, in
+quam immutatum est, computandam. Hoc ipsum dicendum de Festo,
+quod accidentariam (vi proinde similium Litterarum, Decretive
+specialis) immutationem subeat: si immutetur tamen quoad Chorum,
+et Forum simul, uti Annuntiationis Festum infr. num. 98.
+
+### Ad N. 2.
+
+76. Dies Octava (tribus privileg. exceptis, ut n. 73) cedit
+occurrentibus Festis tum 1, tum 2 Class., ac talium vim
+habentibus, quale est apud nos Festum Dedicationis S. Mariæ
+Angelorum 2 Augusti. Cæterum pellit alia Festa omnia, duplicia
+quoque majora, licet Festa Domini sint; quacumque solemnitate et
+concursu populi eadem celebrentur.
+
+77. Eximitur solum hac lege Festum SS. Nominis B. M. V., incidens
+in Octavam diem Nativitatis ejusdem. Tunc enim ejus Festi
+Officium celebratur, omissa quoque, secundum num. 56, in utrisque
+Vesper., et Laudibus Octavæ commemoratione. At si Festum idem
+alii cuilibet diei Octavæ occurrat (ut et si occurrat Festo paris
+ritus, sed dignitatis majoris, quale est Domini Festum
+Exaltationis S. Crucis); debet et ipsum cedere, ac transferri.
+
+### Ad N. 5.
+
+78. Quæ hic Rubrica Gen. præcipit de Semid. occurrente in
+Dominica infra Oct. non privilegiatam; ea observanda sunt quoque
+in Semid., quod occurrat vel in Festo ipso Octavam ejusmodi
+habente, vel in Festo duplici infra similem Octavam cadente. His
+namque casibus tribus, Semiduplex transfertur in diem proxime
+sequentem, si in ea de infra Octavam agendum foret, protracto ad
+aliam diem Officio; etiam primæ Class. prius translato. Verum si
+die sequenti prædicta Festum quodpiam duplex, vel semiduplex
+occurrat: Semiduplex, de quo sermo est, transferri post Octavam
+debet, servatis communibus repositionum legibus.
+
+### Ad N. 6.
+
+79. Exceptis diebus Octavis (ut supr. n. 76); nec non Dominicis,
+Festis, et Feriis: de quibus in Rubr. Gen. (hoc Tit. num. 1, et
+post Tab. occurr. num. 1), privilegium in occursu habentibus supra
+Festa ut ibi, etiam si hæc sint respective altioris ritus, vel
+digniora, etc., quæ idcirco alias præferenda forent: in ceteris
+omnibus (dummodo non sint ad libitum, de quibus num. 120, et
+seqq.) eæ ipsæ qualitates tres, quæ prælationem tribuunt in
+concursu (infr. num. 125, ac seq., et 130), multo magis tribuunt
+in occursu. Tum vero eamdem tribuunt aliæ qualitates nonnullæ.
+Singulæ autem eo ipso ordine, quo sequuntur.
+
+80. I. Ritus altior. II. Dignitas insignis. Quæ quidem in occursu
+(contra ac in concursu, ut n. 127) attenditur etiam in
+primariorum Festorum, etsi Domini, ac B. M. V. Festa non sint;
+diebus Octavis, et infra Octavas, atque in Festis semiduplic.;
+minime vero in secundariis Festis (præterquam Domini, ac
+Deiparæ), cujuscumque illa sint ritus. Quare si Festum SS.
+Philippi et Jacobi, vel S. Marci Evang. occurrat Patrocinio S.
+Joseph æqualis ritus: Patrocinium cedit, et apud nos transfertur
+juxta n. 118.
+
+81. III. Solemnitas, qua Festum in peculiari nostra respectiva
+Ecclesia, sive communiter cum aliis Ecclesiis Loci, sive
+peculiariter, celebretur, non modo magna, sed et mediocris, atque
+etiam exigua. Ad quod genus postremum pertinent obligatio ex
+Præcepto legitimi Superioris audiendi Sacrum, Octava, Populi
+concursus modicus, Indulgentia Plenaria, Supplicatio non
+solemnis, sed ordinario ritu peracta, publicus alicujus partis
+Officii præter solitum cantus, etc. Quod si in Ecclesia illa vel
+utrumque ex occurrentibus Festis solemnitate magna, vel utrumque
+solemnitate inferioris ordinis co-
+[continues]
+
+<!-- Continues [scan p.91]. -->
