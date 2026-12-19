@@ -7561,3 +7561,8 @@ scan artifacts and the digitization watermark. -->
 digitization watermark. -->
 
 <!-- Continues [scan p.124]. -->
+
+<!-- [scan p.124] Blank page, apart from scan artifacts and the
+digitization watermark. -->
+
+<!-- Continues [scan p.125]. -->
