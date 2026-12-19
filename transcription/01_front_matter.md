@@ -4607,3 +4607,82 @@ propter impedimentum juxta num. 233, et seq. recitetur voce
 submissa, vel transferatur.
 
 <!-- Continues [scan p.84]. -->
+
+<!-- [scan p.84, printed folio LXXIII] -->
+
+31. Quotiescumque autem unicum Nocturnum ritu dupl. dicitur,
+dicetur primum, nisi ex voluntate Testatorum, aliorumve
+committentium, secundum, vel tertium dicendum sit.
+
+### Ad N. 3.
+
+32. Quando pro Officio aliquo reperitur concessus ritus duplex
+sine majoris vel minoris expressione: Concessio de dupl. minori
+debet intelligi.
+
+### Ad Tit. II. De Offic. Sem. N. 1.
+
+33. Sex votiva Officia sub ritu semidupl. nobis concessa sunt: I.
+Sacratiss. Corporis Christi qualibet Feria V. non impedita; a S.
+Pio V. 8. Januar. 1569: II. Immacul. Concept. Virginis Dei Matris
+quolibet Sabbato non impedito; a Paulo V. 19. Januar. 1609, vivae
+vocis oraculo, et postea ab Urbano VIII. per Decr. S. R. C. 11.
+Nov. 1641: III. Sac. Stigmatum S. P. N. Francisci prima cujusvis
+Mensis die non impedita: a S. R. C. 12. Mart. 1618: IV. S. M.
+Clarae semel (uti et sequentia duo) quolibet Mense in die aliqua
+non impedita; a Clemente X., per Decretum ejusdem S. R. C. 23.
+Sept. 1673: V. S. Antonii Patavini, ab eodem Pontifice per Decr.
+ejusd. S. R. C. 25. Nov. ejusdem anni: VI. S. Bonaventurae
+Doctoris Seraphici, ab ipsa S. R. C. 13. Jun. 1693.
+
+34. De his proinde Officiis fiat, quoties suppetunt dies non
+impediti. Impediti vero sunt omnes, in quibus Officium dupl., vel
+semidupl., ex praecepto recitandum (comprehensis Officiis dierum
+infra Octavas quaslibet), vel occurrit, vel reponi debet juxta num.
+92. Tum Feriae Advent., Quadrag., Quatuor Temp., et Vigiliarum,
+etiam sine jejunio; ac Feria 2. Rogationum; insuperque illa, in qua
+debet alicujus Dominicae Officium anticipari.
+
+35. Quod ad praelationem attinet postremorum quatuor Officiorum;
+nulla obligatio est attendendi in iis ordinem dignitatis.
+Nihilominus ad uniformitatem inter nos, quoad fieri potest, in
+illis quoque servandam, praeferri poterunt hoc ordine. I. Officium
+Sacr. Stigmatum. II. S. Bonaventurae. III. S. Antonii. IV. S.
+Clarae. Ita tamen, ut aeque vicissim de omnibus fiat, non de uno
+pluries, neglectis ceteris. Alia, quae ad haec pertinent Officia,
+habentur infra in propriis Rubr. (num. 121, 162, 166., et seq.,
+174, 198, et seq.).
+
+### Ad Tit. IV. de Dom. N. 6.
+
+36. Cum in Dominicam secundam post Epiph. incidit Septuagesima;
+si dies illa sit 20 Januarii, erit a nobis praecedenti die 19.
+agendum de Feria, prout in Rubr. Breviar. ante Dominicam i. post
+Epiph., cum commem. sine 9. Lect. SS. Marii, et Sociorum. Officium
+autem sancti Canuti transferetur ad praescriptum ejusdem Rubricae.
+Hoc tamen jus in Semiduplex ex praecepto recitandum, quale illud
+est apud nos, sola sibi vindicat laudata Dominica, aliis similiter
+anticipandis Dominicis minime tribuendum, quae translatis quoque
+Semiduplicibus cedunt.
+
+37. At si die illa 19. Januar. alicubi Festum duplex occurrat (nam
+translatum, cujuscumque sit ritus, est ulterius transferendum);
+aut in eam ipsam diem 19., vel 18.: Dominica eadem simul, et
+Septuagesima incidant: tunc in Officio Festi dupl., quod die 19. in
+primo casu, et in secundo casu die respective praecedenti occurrit,
+legenda est nona Lectio de Homil. ipsius Dominicae 2, cum ejusdem
+commem. in Laudibus.
+
+### Ad N. 7.
+
+38. In Concessionibus Officiorum pro Dominica 1, vel 2, etc.
+alicujus Mensis; ea debet intelligi prima Mensis Dominica, quae vel
+in Calendis, vel proxime post Calendas; non quae proxime ante illas
+occurrit.
+
+### Ad Tit. V. de Fer. N. 1.
+
+39. Officium Feriae vi. post Oct. Ascens. Officio cuilibet 9,
+[continues]
+
+<!-- Continues [scan p.85]. -->
