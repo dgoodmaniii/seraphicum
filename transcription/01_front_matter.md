@@ -7020,3 +7020,44 @@ die ritu simplici agitur. Nisi forte hi
 [continues]
 
 <!-- Continues [scan p.115]. -->
+
+<!-- [scan p.115, printed folio CIV] -->
+
+...cum illo, seu illis per se juncti sint: quo casu simul adhuc
+de omnibus agitur, ut supra hoc num. dictum est.
+
+248. Quod autem attinet ad plures e. g. Patronos minus
+principales, vel Sanctos Reliquiarum insignium, in Calendario
+Ordinis, aut respectivo, commune Officium non habentes, sed vel
+seorsim, vel nullum; de iis; in utroque casu hoc, una die simul
+non fit, exceptis tantum occurrentibus eadem die, qui præterea
+sint per se juncti. Circa alios vero, etsi simul occurrant
+servari debent occurrentiæ, et repositionis leges.
+
+249. Quod vero spectat ad Socios (si qui sint in Martyrologio
+Romano, vel alibi) seu alicujus ex modo dictis, aliisque
+similibus, seu principalis vel Titularis, vel Patroni, non
+habentes cum eodem commune Officium in Calendario, ut supra; de
+iis (quantacumque ipsos inter, et istam intersedat conjunctio) in
+respectiva Ecclesia nihil penitus fit; nisi forte alia die seu
+diebus, in qua, vel quibus in Calendario eodem secundum
+superiores Rubr. (ad Numerum 4 Tit. I) Officium habeant. Ea
+porro, quæ hic, et num. præcedentibus dicta sunt de Sociis;
+eadem æque de Socio unico censeri debent præscripta.
+
+250. Quomodo nonnullæ ex Regulis positis a latere quadranguli
+tum Occurrentiæ (præsertim septima, et octava), tum Concurrentiæ
+(præsertim quinta, et sexta) intelligi debeant; innotescit ex
+iis, quæ habentur et in Rubricis Gen., et in his nostris
+potissimum, ad num. 3 Tit. VII ad num. 6, 7, et 8 Tit. X, et ad
+num. 1, et seqq. Tit. XI.
+
+**O. A. M. D. G.**
+
+<!-- This closing formula ("Omnia Ad Majorem Dei Gloriam") marks
+the end of the Rubricae Peculiares Breviarii Romano-Seraphici,
+which is now complete (scan pp.79-115, folios LXVIII-CIV). The
+rest of folio CIV, and the remainder of this scan page, is blank
+apart from the digitization watermark. -->
+
+<!-- Continues [scan p.116]. -->
