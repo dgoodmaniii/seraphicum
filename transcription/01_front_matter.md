@@ -4686,3 +4686,81 @@ occurrit.
 [continues]
 
 <!-- Continues [scan p.85]. -->
+
+<!-- [scan p.85, printed folio LXXIV] -->
+
+(continuing N.39): ...Lectionum cedit (praeterquam Officio ad
+libitum, ac diei infra Octavam Festi cujusvis, etiam Domini) sive
+illud sit occurrens, sive etiam translatum. De hoc idcirco ea die
+agendum erit, cum secundis quoque Vesp. integris, licet idem sit
+semiduplex, secundum consuetudinem Patriarchalium etiam Ecclesiarum
+Urbis. In hoc autem Officio commemoratio fiet ipsius Feriae tum in
+Laudibus (nisi Officium idem sit dupl. 1. vel 2. Class.), tum in 2.
+Vesp. (nisi sit dupl. 1. Class.) cum Antiph. V., et Oratione,
+Dominicae praec.
+
+40. In Feriis quoque Adventus a die 17 Decembris inclus., usque ad
+Vigiliam Nativ. Domini exclus., fieri potest, ideoque debet, de
+quocumque Officio dupl., vel semidupl., (exceptis tantum Octavis,
+ut num. 48, et seqq.), etiam translato.
+
+### Ad Tit. VI. De Vigil. N. 1
+
+41. Quod hic in Rubr. Gen. praescribitur de nona Lect. Vigiliae,
+locum pariter habet in Officio de die infra Oct., ac de die Octava
+Corporis Christi.
+
+42. Si ea die, qua occurrit, vel anticipatur Vigilia, Officium
+agitur, quod cum ea commune Evangelium habeat; de Vigilia, etsi
+diversam habeat Homiliam, sola commemoratio fit: quod ipsum dictum
+sit de alia qualibet Feria Homiliam habente. Legetur autem in
+Officio illo Homilia, quae Officio ipsi, non quae Vigiliae, vel
+Feriae assignata est: praeterquam in Officio Expectationis Partus
+B. M. V., de quo extat specialis Rubrica ad diem 18. Decembris.
+
+### Ad N. 2
+
+43. Quod in Rubr. Gen. hic initio dicitur, servari quoque debet in
+Vigilia S. P. N. Francisci. Servandum est pariter, si in Dominicam
+cadant Vigilia simul, et Festum primae Class. tametsi Vigiliae, et
+Festi hujus perpetuus sit occursus.
+
+44. Alias vero, de Vigilia, quae in qualecumque Fest. primae
+Class. seu aliquando, seu semper incidat, nihil penitus fit quod ad
+Officium spectat. Excipitur solum (praeter Vigil. Nativ. Domini, et
+Pent., quae quodvis Festum depellunt) Vigilia Epiphan., de qua fit
+semper comm. in i. Vesp., et Laudibus, cum nona Lect. ad Matut.
+Quod si Vigilia Festo cuilibet secundae Class. occurrat; in hoc de
+illa agendum est, ut hic in Rubr. Gen. num. 1. Itaque nullo ex ante
+dictis casibus, aliisve, in antecessum fieri de Vigilia potest,
+etiamsi legitime anticipetur jejunium; sed vel sua die, si non est
+impedita, vel nulla. Sic licet jejunium Vigiliae S. Joannis
+Baptistae, dum ea in Festum Corporis Christi incidit, die 22. Jun.
+anticipetur ex Const. S. M. Urbani VIII; tamen de Vigiliae Officio
+nihil prorsus fieri eo anno potest. Ac si, cadente Vigilia S.
+Mathiae Apost. in Feriam 3. post Dominicam Quinquag., anticipetur
+jejunium per speciale S. Sedis Indultum (quod nisi prodeat, ea
+omnino die servandum jejunium est); nihilominus de Vigiliae Officio
+in ipsa Feria 3. fieri debet.
+
+45. Quod in Rubr. General. hoc num. 2, in fine dicitur de
+adventu, etc., id locum perinde habet, quamvis tunc Officium 9.
+Lectionum agatur.
+
+### Ad Tit. VII. De Oct. N. 1
+
+46. Ubi Festum S. Margaritae Cort. Octavam habet, illic in anno
+bissexto dies Oct. celebranda est die 29 et ultima Febr. (servatis
+quidem iis, quae prescribuntur num. 49, et seq.). Quare si die illa
+29 aliud ibi Festum occurrat juxta n. 138; agendum erit; ut num. 76.
+
+47. Hoc Breviario utentes celebrare non tenentur nisi Octavas in
+eodem Breviario positas; necnon Titularis Ecclesiae suae, et
+Patroni propriae Provinciae, vel Congregationis (de quibus n. 12,
+et 16.); ac demum Octavam illam, illasve, de qua, vel quibus
+speciale praeceptum extet, quale supra toto numero 24 dictum est.
+
+48. Quod ad alias pertinet peculiares Octavas; Octavae quidem
+[continues]
+
+<!-- Continues [scan p.86]. -->
