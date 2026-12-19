@@ -4111,3 +4111,134 @@ Lætámini in Dómino, et exultáte
 [continues]
 
 <!-- Continues [scan p.158]. -->
+
+<!-- [scan p.158, printed page 33] -->
+
+justi, \* et gloriámini omnes recti corde.
+
+*Antiphona* In tua justítia líbera me, Dómine.
+
+*Antiphona* Rectos decet.
+
+Psalmus 32.
+
+Exultáte justi in Dómino: \* rectos decet collaudátio.
+
+Confitémini Dño in cíthara: \* in psaltério decem chordárum
+psállite illi.
+
+Cantáte ei cánticum novum: \* benè psállite ei in vociferatióne.
+
+Quia rectum est verbum Dómini, \* et ómnia ópera ejus in fide.
+
+Díligit misericórdiam, et judícium: \* misericórdia Dómini
+plena est terra.
+
+Verbo Dómini cœli firmáti sunt: \* et spíritu oris ejus omnis
+virtus eórum.
+
+Cóngregans sicut in utre aquas maris: \* ponens in thesáuris
+abýssos.
+
+Tímeat Dóminum omnis terra: \* ab eo autem commoveántur omnes
+inhabitántes orbem.
+
+Quóniam ipse dixit, et facta sunt: \* ipse mandávit, et creáta
+sunt.
+
+Dóminus díssipat consília Géntium: \* réprobat autem
+cogitatiónes populórum, et réprobat consília príncipum.
+
+Consílium autem Dómini in ætérnum manet: \* cogitatiónes cordis
+ejus in generatióne et generatiónem.
+
+Beáta gens, cujus est Dóminus Deus ejus: \* pópulus, quem elégit
+in hæreditátem sibi.
+
+De cœlo respéxit Dóminus: \* vidit omnes fílios hóminum.
+
+De præparáto habitáculo suo \* respéxit super omnes, qui
+hábitant terram.
+
+Qui finxit singillátim corda eórum: \* qui intélligit ómnia
+ópera eórum.
+
+Non salvátur rex per multam virtútem: \* et gigas non salvábitur
+in multitúdine virtútis suæ.
+
+Fallax equus ad salútem: \* in abundántia autem virtútis suæ
+non salvábitur.
+
+Ecce óculi Dómini super metuéntes eum: \* et in eis, qui
+sperant super misericórdia ejus.
+
+Ut éruat à morte ánimas eórum: \* et alat eos in fame.
+
+Anima nostra sústinet Dóminum: \* quóniam adjútor et protéctor
+noster est.
+
+<!-- Faint printer's signature mark: BREV. ROM. SERAPH. -->
+
+Quia in eo lætábitur cor nostrum: \* et in nómine sancto ejus
+sperávimus.
+
+Fiat misericórdia tua, Dómine, super nos: \* quemádmodum
+sperávimus in te.
+
+Psalmus 33.
+
+Benedícam Dóminum in omni témpore: \* semper laus ejus in ore
+meo.
+
+In Dómino laudábitur ánima mea: \* áudiant mansuéti, et
+læténtur.
+
+Magnificáte Dóminum mecum: \* et exaltémus nomen ejus in
+idípsum.
+
+Exquisívi Dóminum, et exaudívit me: \* et ex ómnibus
+tribulatiónibus meis erípuit me.
+
+Accédite ad eum, et illuminámini: \* et fácies vestræ non
+confundéntur.
+
+Iste pauper clamávit, et Dóminus exaudívit eum: \* et de ómnibus
+tribulatiónibus ejus salvávit eum.
+
+Immíttet Angelus Dómini in circúitu timéntium eum: \* et
+erípiet eos.
+
+Gustáte, et vidéte quóniam suávis est Dóminus: \* beátus vir
+qui sperat in eo.
+
+Timéte Dóminum omnes sancti ejus: \* quóniam non est inópia
+timéntibus eum.
+
+Dívites eguérunt et esuriérunt: \* inquiréntes autem Dóminum
+non minuéntur omni bono.
+
+Veníte fílii, audíte me: \* timórem Dómini docébo vos.
+
+Quis est homo qui vult vitam: \* díligit dies vidére bonos?
+
+Próhibe linguam tuam à malo: \* et lábia tua ne loquántur dolum.
+
+Divérte à malo, et fac bonum: \* inquíre pacem, et pérsequere
+eam.
+
+Oculi Dómini super justos: \* et aures ejus in preces eórum.
+
+Vultus autem Dómini super faciéntes mala: \* ut perdat de terra
+memóriam eórum.
+
+Clamavérunt justi, et Dñus exaudívit eos: \* et ex ómnibus
+tribulatiónibus eórum liberávit eos.
+
+Juxta est Dóminus iis, qui tribuláto sunt corde: \* et húmiles
+spíritu salvábit.
+
+Multæ tribulatiónes justórum: \* et de ómnibus his liberábit eos
+Dóminus.
+[continues]
+
+<!-- Continues [scan p.159]. -->
