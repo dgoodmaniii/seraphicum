@@ -1121,3 +1121,131 @@ Et occúrsus ejus usque ad sum-
 [continues]
 
 <!-- Continues [scan p.135]. -->
+
+<!-- [scan p.135, printed page 10] -->
+
+...mum ejus: \* nec est qui se abscóndat à calóre ejus.
+
+Lex Dómini immaculáta convértens ánimas: \* testimónium Dómini
+fidéle, sapiéntiam præstans párvulis.
+
+Justítiæ Dómini rectæ, lætificántes corda: \* præcéptum Dómini
+lúcidum, illúminans óculos.
+
+Timor Dómini sanctus, pérmanens in sæculum sæculi: \* judícia
+Dómini vera, justificáta in semetípsa.
+
+Desiderabília super aurum, et lápidem pretiósum multum: \* et
+dulcióra super mel, et favum.
+
+Etenim servus tuus custódit ea, \* in custodiéndis illis
+retribútio multa.
+
+Delícta quis intélligit? ab occúltis meis munda me: \* et ab
+aliénis parce servo tuo.
+
+Si mei non fúerint domináti, tunc immaculátus ero: \* et
+emundábor à delícto máximo.
+
+Et erunt, ut compláceant elóquia oris mei: \* et meditátio
+cordis mei in conspéctu tuo semper.
+
+Dómine, ajútor meus, \* et redémptor meus.
+
+*In Adventu, Antiph.* Gábriel Angelus locútus est Maríæ, dicens:
+Ave grátia plena, Dóminus tecum: Benedícta tu inter mulíeres.
+
+*Antiphona* María dixit.
+
+*Per Annum, Antiph.* Non sunt loquélæ, neque sermónes, quórum
+non audiántur voces eórum.
+
+*Antiphona* Exáudiat.
+
+Psalmus 19.
+
+Exáudiat te Dóminus in die tribulatiónis: \* prótegat te nomen
+Dei Jacob.
+
+Mittat tibi auxílium de Sancto: \* et de Sion tueátur te.
+
+Memor sit omnis sacrifícii tui: \* et holocáustum tuum pingue
+fiat.
+
+Tríbuat tibi secúndùm cor tuum: \* et omne consílium tuum
+confírmet.
+
+Lætábimur in salutári tuo: \* et in nómine Dei nostri
+magnificábimur.
+
+Impleat Dóminus omnes petitiónes tuas: \* nunc cognóvi quóniam
+salvum fecit Dóminus Christum suum.
+
+Exáudiet illum de cœlo sancto suo: \* in potentátibus salus
+déxteræ ejus.
+
+Hi in cúrribus, et hi in equis: \* nos autem in nómine Dómini Dei
+nostri invocábimus.
+
+Ipsi obligáti sunt, et cecidérunt: \* nos autem surréximus et
+erécti sumus.
+
+Dómine, salvum fac regem: \* et exáudi nos in die, qua
+invocavérimus te.
+
+*In Adventu, Antiphona* María dixit: Putas quális est ista
+salutátio, quia conturbáta est ánima mea: et quia paritúra sum
+Regem, qui cláustrum virginitátis meæ non violábit?
+
+*Antiphona* In advéntu.
+
+*Per Annum, Antiph.* Exáudiat te Dóminus in die tribulatiónis.
+
+*Antiphona* Dómine.
+
+Psalmus 20.
+
+Dómine, in virtúte tua lætábitur rex: \* et super salutáre tuum
+exultábit vehementér.
+
+Desidérium cordis ejus tribuísti ei: \* et voluntáte labiórum
+ejus non fraudásti eum.
+
+Quóniam prævenísti eum in benedictiónibus dulcédinis: \*
+posuísti in cápite ejus corónam de lápide pretióso.
+
+Vitam pétiit à te: \* et tribuísti ei longitúdinem diérum in
+sæculum, et in sæculum sæculi.
+
+Magna est glória ejus in salutári tuo: \* glóriam et magnum
+decórem impónes super eum.
+
+Quóniam dabis eum in benedictiónem in sæculum sæculi: \*
+lætificábis eum in gáudio cum vultu tuo.
+
+Quóniam rex sperat in Dómino: \* et in misericórdia Altíssimi
+non commovébitur.
+
+Inveniátur manus tua ómnibus inimícis tuis: \* déxtera tua
+invéniat omnes, qui te odérunt.
+
+Pones eos ut clíbanum ignis in témpore vultus tui: \* Dóminus in
+ira sua conturbábit eos, et devorábit eos ignis.
+
+Fructum eórum de terra perdes: \* et semen eórum à filiis
+hóminum.
+
+Quóniam declinavérunt in te mala: \* cogitavérunt consília,
+quæ non potuérunt stabilíre.
+
+Quóniam pones eos dorsum: \* in relíquiis tuis præparábis
+vultum eórum.
+
+Exaltáre, Dómine, in virtúte tua: \* cantábimus et psallémus
+virtútes tuas.
+
+*In Adventu, Antiph.* In advéntu summi Regis mundéntur corda
+hóminum, ut dignè ambulémus in
+[continues]
+
+<!-- Continues [scan p.136]. -->
