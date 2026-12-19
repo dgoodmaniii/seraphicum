@@ -7061,3 +7061,86 @@ rest of folio CIV, and the remainder of this scan page, is blank
 apart from the digitization watermark. -->
 
 <!-- Continues [scan p.116]. -->
+
+<!-- [scan p.116, printed folio CIX — note the jump in folio
+numbering from CIV to CIX, apparently reflecting pages of tables
+bound in without their own leaf signatures counted, or a gap in
+the original pagination] -->
+
+## Tabella Occurrentiarum
+
+<!-- Section heading supplied editorially: this large fold-out-style
+table, titled in red ink "SI OCCURRAT EODEM DIE" ("If it should
+occur on the same day"), is the "quadranguli" table referred to by
+cross-reference at Rubricae Peculiares n. 250 above ("Regulis
+positis a latere quadranguli"). It cross-tabulates every pair of
+liturgical-day ranks against each other, each cell holding a code
+number 1-8 keyed to the list beneath the table, with 0 apparently
+marking a combination that does not arise. Rendered here as a
+fenced code block to preserve the grid exactly; column headers are
+abbreviated and keyed below since the originals run vertically up
+the table's right-hand side. -->
+
+### SI OCCURRAT EODEM DIE.
+
+```
+                        Vi  FM  SMS  Sx  Sd  DO  DiO Dpa D2  D1  DoA DoII DoI
+Dupl. primae Classis, et 6   4   0   6   2   4   6   2   2   8   4   4   1
+Dupl. secundae Classis   4   4   0   4   2   4   6   2   8   1   4   1   1
+Duplex per Annum         4   4   0   4   2   1   4   8   1   1   4   1   1
+Dies infra Octavam       4   4   0   4   3   3   7   3   5   5   3   3   3
+Dies Octavae             4   4   0   4   2   7   4   2   3   3   4   3   3
+Semiduplex               4   4   0   4   8   1   4   1   1   1   1   1   1
+Simplex                  3   3   3   0   3   3   3   3   3   5   3   3   3
+S. Maria in Sabbato      5   5   0   4   0   0   0   0   0   0   0   0   0
+Feria major              6   0   6   4   3   3   3   3   3   3   0   0   0
+Vigilia                  0   5   6   4   3   3   3   3   3   5   0   0   0
+```
+
+Column key: Vi = Vigilia. FM = Feria major. SMS = S. Maria in
+Sabbato. Sx = Simplex. Sd = Semiduplex. DO = Dies Octavæ. DiO =
+Dies infra Octavam. Dpa = Duplex per Annum. D2 = Duplex secundæ
+Classis. D1 = Duplex primæ Classis. DoA = Dominica per Annum.
+DoII = Dominica secundæ Classis. DoI = Dominica primæ Classis.
+
+Code key:
+
+1. Translatio de i., Officium de ii.
+2. Officium de i., translatio de ii.
+3. Commemoratio de i., Officium de ii.
+4. Officium de i., commemoratio de ii.
+5. Nihil de i., Officium de ii.
+6. Officium de i., nihil de ii.
+7. Officium de digniori, commemoratio de minus digno.
+8. Officium de digniori, translatio de minus digno.
+
+Notandum, quod Duplex quodcumque, etiam Patroni et Tituli
+Ecclesiæ, vel Dedicationis ejusdem, occurrens in Vigiliis
+Nativitatis Domini et Pentecostes, in die Circumcisionis, in die
+octava Epiphaniæ, in Feria quarta Cinerum, ac in tota majori
+Hebdomada, et infra Octavas Paschæ, et Pentecostes, in
+Ascensione Domini, in Festo Corporis Christi, in Festo
+Assumptionis B. Virginis, et omnium Sanctorum, transfertur.
+
+II. Infra Octavam Epiphaniæ fit tantum de Patrono, vel Titulari
+Ecclesiæ, et ejusdem Dedicatione, cum commem. octav. alia Festa
+transferuntur post Octavam.
+
+III. Infra Octavam Corporis Christi semiduplex transfertur, neque
+fit de Duplici translato, nisi i. vel ii. classis, et de ea,
+quocumque adveniente Duplici, fit commemoratio.
+
+IV. Infra illas Octavas, in quibus fit de Festis occurrentibus,
+Semiduplex occurrens in Dominica, transfertur in proxime
+sequentem diem: quæ si fuerit impedita alio simili Festo,
+transfertur post Oct.
+
+V. De Octava Nativitatis Domini, Epiphaniæ, et Corporis Christi,
+semper fit comm. quocumque Festo in illis occurrente.
+
+VI. De aliis Octavis, quæ non sunt in Kalendario, nihil fit a
+Feria quarta Cinerum usque ad Dominicam in Albis, et a Vigilia
+Pen-
+[continues]
+
+<!-- Continues [scan p.117]. -->
