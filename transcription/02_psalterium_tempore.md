@@ -124,3 +124,133 @@ plorémus coràm Dómino, qui fecit nos, quia
 [continues]
 
 <!-- Continues [scan p.127]. -->
+
+<!-- [scan p.127, printed page 2] -->
+
+...quia ipse est Dóminus, Deus noster: nos autem pópulus ejus, et
+oves páscuæ ejus.
+
+Adorémus Dóminum, qui fecit nos.
+
+Hódie si vocem ejus audiéritis, nolíte obduráre corda vestra,
+sicut in exacerbatióne secúndùm diem tentatiónis in desérto: ubi
+tentavérunt me patres vestri, probavérunt et vidérunt ópera mea.
+
+Qui fecit nos.
+
+Quadragínta annis próximus fui generatióni huic, et dixi: Semper
+hi errant corde: ipsi verò non cognovérunt vias meas, quibus
+jurávi in ira mea, si introíbunt in réquiem meam.
+
+Adorémus Dóminum, qui fecit nos.
+
+Glória Patri, et Fílio, et Spirítui sancto.
+
+Sicut erat in princípio, et nunc, et semper, et in sæcula
+sæculórum. Amen.
+
+Qui fecit nos.
+
+Adorémus Dóminum, qui fecit nos.
+
+*Sequens Hymnus dicitur ab Octava Epiphaniæ usque ad Dominicam I.
+Quadrages. et a Dominica proximiori Kalendis Octobris usque ad
+Adventum.*
+
+Hymnus.
+
+Primo die, quo Trínitas
+Beáta mundum cóndidit,
+Vel quo resúrgens Cónditor
+Nos morte victa líberat.
+
+Pulsis procul torpóribus
+Surgámus omnes ócyùs,
+Et nocte quærámus Deum,
+Prophéta sicut præcipit:
+
+Nostras preces ut áudiat,
+Suámque dextram pórrigat,
+Et expiátos sórdibus
+Reddat polórum sédibus.
+
+Et, quique sacratíssimo
+Hujus diéi témpore
+Horis quiétis psállimus,
+Donis beátis múneret.
+
+Jam nunc Patérna cláritas
+Te postulámus affátim:
+Absint faces libídinis,
+Et omnis actus nóxius.
+
+Ne fœda sit, vel lúbrica
+Compágo nostri córporis,
+Ob cujus ignes ígnibus
+Avérnus urat ácriùs.
+
+Mundi Redémptor, quæsumus,
+Tu probra nostra díluas,
+Nobísque largus cómmoda
+Vitæ perénnis cónferas.
+
+Præsta, Pater piíssime,
+Patríque compar Unice,
+Cum Spíritu Paráclito
+Regnans per omne sæculum.
+Amen.
+
+*Sequens Hymnus dicitur ab Oct. Pentec. usque ad Dominicam
+proximiorem Kalend. Octobris.*
+
+Hymnus.
+
+Nocte surgéntes vigilémus omnes,
+Semper in psalmis meditémur, atque
+Voce concórdi Dómino canámus
+Dúlciter hymnos.
+
+Ut pio Régi páriter canéntes,
+Cum suis Sanctis mereámur aulam
+Ingrédi cœli, simul et perénnem
+Dúcere vitam.
+
+Præstet hoc nobis Déitas beáta
+Patris, ac Nati, paritérque sancti
+Spíritus, cujus résonat per omnem
+Glória mundum.
+Amen.
+
+*Aliis tempóribus a supradictis, Invitat. et Hymnus dicúntur,
+quæ habéntur in Proprio de Tempore pro Officii varietáte: quod
+et in Capit. et Hymn. ad Laud. et in aliis similibus servétur.*
+
+### IN PRIMO NOCTURNO.
+
+*In Advéntu, Antiph.* Véniet ecce Rex.
+
+*Per Annum, Antiph.* Servíte Dómino.
+
+*Tempore Paschali, Antiphona* Allelúja.
+
+*Asteríscus \* notat pausam cantus in Choro.*
+
+Psalmus 1.
+
+Beátus vir, qui non ábiit in consílio impiórum, et in via
+peccatórum non stetit, \* et in cáthedra pestiléntiæ non sedit:
+
+Sed in lege Dómini volúntas ejus, \* et in lege ejus meditábitur
+die ac nocte.
+
+Et erit tamquam lignum, quod plantátum est secus decúrsus
+aquárum, \* quod fructum suum dabit in témpore suo.
+
+Et fólium ejus non défluet: \* et ómnia quæcúmque fáciet,
+prosperabúntur.
+
+Non sic ímpii, non sic: \* sed tamquam pulvis, quem prójicit
+ventus à fácie terræ.
+[continues]
+
+<!-- Continues [scan p.128]. -->
