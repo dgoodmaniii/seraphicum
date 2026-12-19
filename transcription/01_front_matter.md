@@ -6945,3 +6945,78 @@ conclusionem, *Deo Patri* etc. Et
 [continues]
 
 <!-- Continues [scan p.114]. -->
+
+<!-- [scan p.114, printed folio CIII] -->
+
+...Filio, qui a mortuis etc., ratione Temporis Pasch. in Oficio
+Pentec. habet, cum eadem tamen conclusione extra Divinum Offic.
+(ut in Capitulis, in Congregat. in induendis Novitiis, etc.)
+dicitur; sed toto eodem Tempore Pasch. dumtaxat. Alias vero nec
+ista, nec alia conclusio etiam infra Octavas habentes
+conclusionem propriam, adhibetur sed hæc: *Deo Patri sit gloria,
+Ejusque soli Filio, Cum Spiritu Paraclito, Nunc, et per omne
+sæculum.*
+
+### Ad Tabell. Occurr. N. 8.
+
+242. Quæ hic habentur in Rubr. Gen., intelligenda sunt de
+principalibus tum Titularibus, tum Patronis, de quibus, uti
+talibus, ritu duplex primæ Class. in respectivis Conventibus,
+Provinciis, Congregationibus Officium celebratur juxta dicta a
+num. 12. ad 22. Horum aliquis si eadem die in Calendario
+Ordinis, vel respectivo commune cum Sanctis aliis Officium
+habeat vel (1) sub ritu duplex i. aut ii. Class.; vel (2) sub
+ritu duplex per annum, aut semiduplex; vel (3) sub ritu simpl.:
+quolibet ex his tribus casibus est a Sociis separandus, ac de
+solo ipso in die illa agendum.
+
+243. Sociorum autem Officium primo, et secundo casu transfertur
+in primam diem non impeditam secundum communes repositionum
+regulas. Qua die de ipsis primo quidem casu fit Officium eodem
+ritu classico, quem habent in die propria: at secundo casu fit
+solum ritu semiduplex licet propria die ritum duplicem, etiam
+majorem, habeant. Tertio autem casu non transferuntur Socii, sed
+de ipsis nihil penitus fit juxta num. 116, et Rubr. Gen. Tit. IX.
+num. 4.
+
+244. Quod si Sancti prædicti aut omnes, aut plures sint vel
+Titulares æque principales (quales sunt istiusmodi quidem Sancti,
+si in eorum simul honorem benedicta, vel consecrata postremum
+fuerit Ecclesia), vel æque principales Patroni: de ipsis simul
+agendum est, uti supra de uno. Itemque circa eorum Socios, si qui
+sint, fieri debet, ut paulo ante de unius Sociis dictum est.
+
+245. Hæc omnia servanda sunt non modo in Sanctis ex occasione
+tantum, seu per accidens conjunctis, verum etiam in conjunctis
+per se, qui nempe eadem de causa, eodemque circiter et die, et
+anno, et loco consummarunt vitæ mortalis cursum; etiam si iisdem
+juncti sint insuper vel natura, naturali scilicet affinitate, aut
+consanguinitate, vel Religiosa professione, ut Sancti nostræ
+Religionis filii.
+
+246. Extra casum vero principalis vel Titularis, vel Patroni,
+numquam Socii transferuntur. Nam ubi alicui, et Sanctis, commune
+Festum, ut supra habentibus, ritus altior competit; ut puta
+Patrono minus principali (de quo quidem agatur alicubi juxta n.
+23, et seqq., id quod infra quoque debet subaudiri), vel Sancto,
+cujus habeatur insignis Reliquia (juxta num 2, et seqq.): tunc
+licet sint illi e Sanctis ex occasione junctis, ac licet
+præterea unus sit Martyr, alius Confessor, etc.; nihilominus de
+omnibus simul, si tamen ritum saltem semiduplex habeant, ea die
+fieri debet Officium, uti jacet in Breviario (comprehensa quoque
+hoc nomine respectiva Breviarii appendice); et quidem sub eo
+ritu, qui uni illi debetur. Sic in casu Patroni minus principalis,
+de omnibus fiet ritu duplex major.; in altero casu Reliquiæ, ritu
+duplex minus.
+
+247. Quod si iidem simul habeant solummodo ritum simplicem; tunc
+supradicto respectivo ritu de uno tantum, puta de Patrono minus
+principali, vel Sancto Reliquiæ, celebratur Officium: vel de
+pluribus simul, si ex iisdem plures sint e. g. Patroni minus
+principales, aut insignes inibi Reliquias habeant; aut unus sit
+Patronus minus principalis, alius vero Sanctus Reliquiæ (quo casu
+ultimo de ipsis fit ritu duplici major.) De Sociis autem eadem
+die ritu simplici agitur. Nisi forte hi
+[continues]
+
+<!-- Continues [scan p.115]. -->
