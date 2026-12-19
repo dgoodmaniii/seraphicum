@@ -4039,3 +4039,84 @@ repetito *Dominus vobiscum,* et *Benedicamus Domino,* et *Deo
 gratias* [continues]
 
 <!-- Continues [scan p.76]. -->
+
+<!-- [scan p.76, printed folio LXV] -->
+
+(continuing De Hymno Te Deum): ...postea celebratur Missa, ut suo
+loco notatur.
+
+## XXXII. De Oratione Dominica, et Salutatione Angelica.
+
+Oratio Dominica, *Pater noster,* et Salutatio Angelica, *Ave
+Maria,* semper dicitur secreto ante omnes Horas, praeterquam ad
+Complet. in cujus principio post Lectionem brevem, *Fratres,
+Sobrii,* dicto Versu, *Adjutorium nostrum,* dicitur tantum *Pater
+noster,* secreto, et in fine Completorii statim post Orationem B.
+M. dicitur *Pater noster, Ave Maria,* et *Credo,* totum similiter
+secreto. Finitis Horis, et dicto Versu, *Fidelium animae,* dicitur
+similiter secreto, *Pater noster,* tantum, nisi sequatur Offic. B.
+M., quia tunc post illud dicitur, *Pater noster,* ut supra, et nisi
+alia Hora subsequatur: tunc enim dicitur semel tantum *Pater
+noster,* cum *Ave Maria,* pro principio sequentis Horae, qua finita
+dicitur, *Pater noster,* ita ut semper dicatur in fine ultimae
+Horae. Si autem post Vesperas immediate sequatur Complet. dicto,
+*Fidelium animae,* incipitur Versus, *Jube domne benedicere.*
+
+2. Quando in fine Orationis Dominicae proferendum est clara voce,
+*Et ne nos inducas,* semper in principio, eadem voce proferuntur
+haec duo verba, *Pater noster,* ut in Precibus et similibus: alias
+numquam proferuntur, sed dicitur totum secreto. Ad Laudes vero, et
+Vesp. quando in feriali Officio dicuntur Preces, totum dicitur
+clara voce ab Hebdomadario.
+
+3. Salutatio Angelica semper dicitur ante Officium beatae Mariae,
+quando non conjungitur cum Officio Domini, quia tunc sufficit
+dixisse eam in principio cum Oratione Dominica.
+
+## XXXIII. De Symbolo Apostolorum, et Symbolo S. Athanasii.
+
+Symbolum Apostolorum semper dicitur ante Matutinum, et Primam, et
+finito Completorio post Orationem Angelicam, totum secreto, etiam
+si ad Primam, et Complet. iterum dicendum sit cum Precibus. Quando
+vero dicitur cum Precibus ad Primam, et Complet. clara voce
+profertur *Credo in Deum,* et in fine, *Carnis resurrectionem,*
+reliquum dicitur secreto, alias totum secreto dicitur, ut supra.
+
+2. Symbolum S. Athanasii dicitur ad Primam post Psalmum, *Retribue,*
+in omnibus Dominicis, per Annum, quando Offic. fit de Dominica,
+exceptis Dominicis infra Oct. Nativ. Domini, Epiphaniae, Ascens. et
+Corporis Christi, ac Dominicis Resurrectionis, et Pentecostes, in
+quibus dicuntur tantum tres Psalmi consueti, ut in Festis. In
+Dominicis infra alias Octavas, et in Dominica Trinitatis dicitur,
+alias nunquam, neque si aliquod Festum Duplex celebretur in
+Dominica. Et in fine illius dicitur, *Gloria Patri.*
+
+## XXXIV. De Precibus.
+
+Preces sunt aliquot Versus, qui aliquando dicuntur ante Orationem,
+incipientes a *Kyrie eleison,* vel a *Pater noster.*
+
+2. Preces Dominicales ad Primam, et Completorium, ut in Psalterio,
+non dicuntur in Duplicibus, nec infra Octavas, nec in Vigilia
+Epiphaniae, et Feria sexta, et Sabbato post Octavam Ascensionis,
+etiamsi infra Octav. fiat Offic. de Dominica, vel alio Festo
+Semiduplici, quia tunc ratione Oct. non dicuntur: alias autem
+semper dicuntur.
+
+3. Preces feriales ad Laudes, et per Horas distinctae, ut in
+Psalterio, dicuntur tantum in Feriis Adventus, Quadragesimae,
+Quatuor Temporum, et Vigiliarum, quae jejunantur (exceptis Vigilia
+Nativ. Domini ac Vigilia et Quatuor Temporibus Pentecostes) et tunc
+dicuntur flexis genibus. In aliis Feriis per annum numquam dicuntur,
+nisi Dominicales, et in illis non flectuntur genua.
+
+4. In Feriis Adventus, Quadrag. et Quatuor Temporum, dicuntur
+Preces Feriales etiam ad Vesp. si non sequatur Festum: ad Complet.
+[continues]
+
+<!-- A printer's signature mark "BREV. ROM. SERAPH." (an abbreviated
+running title identifying this edition, used in some printed books
+as a gathering signature) appears mid-column on this page, between
+sections 1 and 2 of De Oratione Dominica; not part of the body text.
+A stray "c" at the foot of the page is a catchword, as elsewhere.
+Continues [scan p.77]. -->
