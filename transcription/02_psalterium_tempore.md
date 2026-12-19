@@ -1773,3 +1773,134 @@ nos.
 [continues]
 
 <!-- Continues [scan p.140]. -->
+
+<!-- [scan p.140, printed page 15] -->
+
+...ad faciéndam misericórdiam cum pátribus nostris: \* et
+memorári testaménti sui sancti.
+
+Jusjurándum, quod jurávit ad Abraham patrem nostrum, \* datúrum
+se nobis:
+
+Ut sine timóre de manu inimicórum nostrórum liberáti, \*
+serviámus illi.
+
+In sanctitáte, et justítia coràm ipso, \* ómnibus diébus
+nostris.
+
+Et tu puer, Prophéta Altíssimi vocáberis: \* præíbis enim ante
+fáciem Dómini paráre vias ejus:
+
+Ad dandam sciéntiam salútis plebi ejus; \* in remissiónem
+peccatórum eórum:
+
+Per víscera misericórdiæ Dei nostri, \* in quibus visitávit nos,
+óriens ex alto:
+
+Illumináre his, qui in ténebris et in umbra mortis sedent: \* ad
+dirigéndos pedes nostros in viam pacis.
+
+Glória Patri.
+
+Deo Patri sit glória, Ejúsque soli Fílio, Cum Spíritu Paráclito,
+Nunc, et per omne sæculum. Amen.
+
+*In Dominicis et per Annum, et tempore Pasch. Antiph.* Allelúja.
+
+*Deinde dicitur Antiph., et Oratio propria, et post eam, si
+occúrrat eo die áliquod Festum simpl. fit de eo comm. Postrémo
+(si id tempus requírat) fiant Commem. de S. María, de Apóstolis
+et de Patróno Ecclésiæ in órdine aliárum Commemorationum,
+secúndùm illius dignitátem, et último loco de Pace, ut infra in
+Vésperis Sábbati. In fine, si discedéndum sit a Choro, dícitur
+una ex Antíphonis B. Maríæ, ut habétur infra post Completórium.*
+
+### DOMINICA AD PRIMAM.
+
+Pater noster. Ave María. Credo.
+
+℣. Deus in adjutórium. *ut supr. 11.*
+
+Hymnus.
+
+Jam lucis orto sídere,
+Deum precémur súpplices,
+Ut in diúrnis áctibus
+Nos servet à nocéntibus.
+
+Linguam refrénans témperet,
+Ne litis horror ínsonet:
+Visum fovéndo cóntegat,
+Ne vanitátes háuriat.
+
+Sint pura cordis íntima,
+Absístat et vecórdia:
+Carnis terat supérbiam
+Potus, cibíque párcitas.
+
+Ut cum dies abscésserit,
+Noctémque sors redúxerit,
+Mundi per abstinéntiam
+Ipsi canámus glóriam.
+
+Deo Patri sit glória,
+Ejúsque soli Fílio,
+Cum Spíritu Paráclito,
+Nunc, et per omne sæculum.
+Amen.
+
+*In Dominicis et per Annum, et tempore Pasch. Antiph.* Allelúja.
+
+Psalmus 53.
+
+Deus in nómine tuo salvum me fac: \* et in virtúte tua júdica
+me.
+
+Deus exáudi oratiónem meam: \* áuribus pércipe verba oris mei.
+
+Quóniam aliéni insurrexérunt advérsùm me, et fortes quæsiérunt
+ánimam meam: \* et non proposuérunt Deum ante conspéctum suum.
+
+Ecce enim Deus ádjuvat me: \* et Dóminus suscéptor est ánimæ
+meæ.
+
+Avérte mala inimícis meis: \* et in veritáte tua dispérde illos.
+
+Voluntáriè sacrificábo tibi, \* et confitébor nómini tuo,
+Dómine: quóniam bonum est.
+
+Quóniam ex omni tribulatióne erípuísti me: \* et super inimícos
+meos despéxit óculus meus.
+
+*Sequens Psalm.* Confitémini Dómino, *dícitur tantum in
+Dominicis, quando fit Officium de Dominica, ut in Psalt.
+præterquam in Dominicis a Pascha usque ad Pentec. A Septuagésima
+vero usque ad Pascha, ejus loco dícitur Psal.* Dóminus regnávit,
+*ut sup. in Laudib. 11.*
+
+Psalmus 117.
+
+Confitémini Dómino, quóniam bonus: \* quóniam in sæculum
+misericórdia ejus.
+
+Dicat nunc Israel quóniam bonus: \* quóniam in sæculum
+misericórdia ejus.
+
+Dicat nunc domus Aaron: \* quóniam in sæculum misericórdia ejus.
+
+Dicant nunc qui timent Dóminum: \* quóniam in sæculum
+misericórdia ejus.
+
+De tribulatióne invocávi Dóminum: \* et exaudívit me in
+latitúdine Dóminus.
+
+Dóminus mihi adjútor: \* non timébo quid fáciat mihi homo.
+
+Dóminus mihi adjútor: \* et ego despíciam inimícos meos.
+
+Bonum est confídere in Dómino, \* quàm confídere in hómine.
+
+Bonum est speráre in Dómino, \* quàm speráre in princípibus.
+[continues]
+
+<!-- Continues [scan p.141]. -->
