@@ -3987,3 +3987,127 @@ nomen tuum dedúces me, et enútries me.
 [continues]
 
 <!-- Continues [scan p.157]. -->
+
+<!-- [scan p.157, printed page 32] -->
+
+Edúces me de láqueo hoc, quem abscondérunt mihi: \* quóniam tu
+es protéctor meus.
+
+In manus tuas comméndo spíritum meum: \* redemísti me, Dómine,
+Deus veritátis.
+
+Odísti observántes vanitátes, \* supervácuè.
+
+Ego autem in Dño sperávi: \* exultábo, et lætábor in
+misericórdia tua.
+
+Quóniam respexísti humilitátem meam: \* salvásti de
+necessitátibus ánimam meam.
+
+Nec conclusísti me in mánibus inimíci: \* statuísti in loco
+spatióso pedes meos.
+
+Miserére mei, Dómine, quóniam tríbulor: \* conturbátus est in
+ira óculus meus, ánima mea, et venter meus.
+
+Quóniam defécit in dolóre vita mea, \* et anni mei in
+gemítibus.
+
+Infirmáta est in paupertáte virtus mea: \* et ossa mea
+conturbáta sunt.
+
+Super omnes inimícos meos factus sum oppróbrium, et vicínis
+meis valdè: \* et timor notis meis.
+
+Qui vidébant me, foras fugérunt à me: \* oblivióni datus sum,
+tamquam mórtuus à corde.
+
+Factus sum tamquam vas pérditum: \* quóniam audívi
+vituperatiónem multórum commorántium in circúitu.
+
+In eo dum convenírent simul advérsùm me, \* accípere ánimam
+meam consiliáti sunt.
+
+Ego autem in te sperávi, Dómine: \* dixi: Deus meus es tu: in
+mánibus tuis sortes meæ.
+
+Eripe me de manu inimicórum meórum, \* et à persequéntibus me.
+
+Illústra fáciem tuam super servum tuum, salvum me fac in
+misericórdia tua: \* Dómine non confúndar, quóniam invocávi te.
+
+Erubéscant ímpii, et deducántur in inférnum: \* muta fiant
+lábia dolósa.
+
+Quæ loquúntur advérsus justum iniquitátem, \* in supérbia, et
+in abusióne.
+
+Quam magna multitúdo dulcédinis tuæ Dómine, \* quam abscondísti
+timéntibus te!
+
+Perfecísti eis, qui sperant in te, \* in conspéctu filiórum
+hóminum.
+
+Abscóndes eos in abscóndito faciéi tuæ \* à conturbatióne
+hóminum.
+
+Próteges eos in tabernáculo tuo \* à contradictióne linguárum.
+
+Benedíctus Dóminus: \* quóniam mirificávit misericórdiam suam
+mihi in civitáte munita.
+
+Ego autem dixi in excéssu mentis meæ: \* Projéctus sum à fácie
+oculórum tuórum.
+
+Ideò exaudísti vocem oratiónis meæ, \* dum clamárem ad te.
+
+Dilígite Dóminum omnes sancti ejus: \* quóniam veritátem
+requíret Dóminus, et retríbuet abundánter faciéntibus
+supérbiam.
+
+Viríliter ágite, et confortétur cor vestrum, \* omnes qui
+sperátis in Dómino.
+
+Psalmus 31.
+
+Beáti, quorum remíssæ sunt iniquitátes: \* et quórum tecta sunt
+peccáta.
+
+Beátus vir, cui non imputávit Dóminus peccátum, \* nec est in
+spíritu ejus dolus.
+
+Quóniam tácui, inveteravérunt ossa mea, \* dum clamárem tota
+die.
+
+Quóniam die ac nocte graváta est super me manus tua: \*
+convérsus sum in ærúmna mea, dum configítur spina.
+
+Delíctum meum cógnitum tibi feci, \* et injustítiam meam non
+abscóndi.
+
+Dixi: Confitébor advérsùm me injustítiam meam Dómino: \* et tu
+remisísti impietátem peccáti mei.
+
+Pro hac orábit ad te omnis sanctus, \* in témpore opportúno.
+
+Verúmtamen in dilúvio aquárum multárum, \* ad eum non
+approximábunt.
+
+Tu es refúgium meum à tribulatióne, quæ circúmdedit me: \*
+exultátio mea érue me à circumdántibus me.
+
+Intelléctum tibi dabo, et instruam te in via hac, qua gradiéris:
+\* firmábo super te óculos meos.
+
+Nolíte fíeri sicut equus et mulus, \* quibus non est intelléctus.
+
+In camo et fræno maxíllas eórum constrínge, \* qui non
+appróximant ad te.
+
+Multa flagélla peccatóris, \* sperántem autem in Dómino
+misericórdia circúmdabit.
+
+Lætámini in Dómino, et exultáte
+[continues]
+
+<!-- Continues [scan p.158]. -->
