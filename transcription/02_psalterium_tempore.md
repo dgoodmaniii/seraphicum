@@ -2275,3 +2275,130 @@ Confiteor prescribed in the Rubricae Peculiares, N. 158 (scan
 p.102, folio XCI) earlier in this book. -->
 
 <!-- Continues [scan p.144]. -->
+
+<!-- [scan p.144, printed page 19] -->
+
+℣. Dómine exáudi oratiónem meam.
+℟. Et clamor meus ad te véniat.
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+
+Orémus. Oratio.
+
+Dómine Deus omnípotens, qui ad princípium hujus diéi nos
+perveníre fecísti: tua nos hódie salva virtúte; ut in hac die ad
+nullum declinémus peccátum, sed semper ad tuam justítiam
+faciéndam nostra procédant elóquia, dirigántur cogitatiónes, et
+ópera. Per Dóminum. etc. ℟. Amen.
+
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+℣. Benedicámus Dómino.
+℟. Deo grátias.
+
+*Deinde in Choro legit. Martyrológium. Et quando dicénda est
+Prima de B. María, præpónitur lectióni Martyrológii.*
+
+*Postea Hebdomadárius dicit:*
+
+℣. Pretiósa in conspéctu Dómini.
+℟. Mors Sanctórum ejus.
+
+*Et absoluté sine Orémus.*
+
+Oratio.
+
+Sancta María, et omnes Sancti intercédant pro nobis ad Dóminum:
+ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in
+sæcula sæculórum. ℟. Amen.
+
+℣. Deus in adjutórium meum inténde.
+℟. Dómine ad adjuvándum me festína.
+
+*Et dícitur ter: ultimo additur Glória Patri. Sicut erat. Kyrie
+eléison. Christe eléison. Kyrie eléison.*
+
+Pater noster, secreto.
+
+℣. Et ne nos indúcas in tentatiónem.
+℟. Sed líbera nos à malo.
+
+℣. Réspice in servos tuos Dómine, et in ópera tua, et dírige
+fílios eórum.
+℟. Et sit splendor Dómini Dei nostri super nos, et ópera
+mánuum nostrárum dírige super nos, et opus mánuum nostrárum
+dírige.
+
+℣. Glória. ℟. Sicut erat, etc.
+
+Orémus. Oratio.
+
+Dirígere et sanctificáre, régere et gubernáre dignáre Dómine
+Deus, Rex cœli et terræ, hódie corda et córpora nostra, sensus,
+sermónes et actus nostros in lege tua, et in opéribus
+mandatórum tuórum: ut hic, et in ætérnum, te auxiliánte, salvi
+et líberi esse mereámur, Salvátor mundi: Qui vivis et regnas in
+sæcula sæculórum. ℟. Amen.
+
+℣. Jube domne benedícere.
+
+Benedíctio. Dies et actus nostros in sua pace dispónat Dóminus
+omnípotens. ℟. Amen.
+
+*Ad Absol. Capit. in Dominicis et Feriis per Annum, ab Oct.
+Epiph. usque ad Domin. I. Quadr. et ab Oct. Pent. usque ad Adv.
+exclusíve.*
+
+Lectio brevis. 2. Thess. 3. 5.
+
+Dóminus autem dírigat corda, et córpora nostra in charitáte Dei,
+et patiéntia Christi. Tu autem Dómine miserére nobis.
+
+℟. Deo grátias.
+
+*A Dominica I. Advent. usque ad Vigíliam Nativ. Dómini
+exclusive.*
+
+Isaíæ 33. 2.
+
+Dómine, miserére nostri: te enim expectávimus: esto bráchium
+nostrum in mane, et salus nostra in témpore tribulatiónis. Tu
+autem.
+
+*A Dominica I. Quadrag. usque ad Dominicam Passiónis exclusive.*
+
+Isaíæ 55. 6.
+
+Quærite Dóminum, dum inveníri potest: invocáte eum, dum propè
+est. Tu autem.
+
+*A Dominica Passiónis usque ad Feriam v. in Cœna Dómini
+exclus.*
+
+Isaíæ 50. 6.
+
+Fáciem meam non avérti ab increpántibus et conspuéntibus in me.
+Dóminus Deus auxiliátor meus, ideò non sum confúsus. Tu autem.
+
+*A Dominica Resurrectiónis usque ad Ascensiónem exclusive.*
+
+Coloss. 3. 1.
+
+Si consurrexístis cum Christo, quæ sursum sunt quærite, ubi
+Christus est in déxtera Dei sedens: quæ sursum sunt sápite, non
+quæ super terram. Tu autem.
+
+*Post Lectiónem brevem dícitur* ℣. Adjutórium nostrum in
+nómine Dómini.
+
+℟. Qui fecit cœlum et terram.
+℣. Benedícite.
+℟. Deus.
+
+Benedíctio. Dóminus nos benedícat, et ab omni malo deféndat, et
+ad vitam perdúcat ætérnam: et Fidélium ánimæ per misericórdiam
+Dei requiéscant in pace.
+
+℟. Amen.
+
+<!-- Continues [scan p.145]. -->
