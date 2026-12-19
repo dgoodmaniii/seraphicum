@@ -4764,3 +4764,75 @@ speciale praeceptum extet, quale supra toto numero 24 dictum est.
 [continues]
 
 <!-- Continues [scan p.86]. -->
+
+<!-- [scan p.86, printed folio LXXV] -->
+
+(continuing N.48): ...de Patronis principalibus, deque aliis
+quibuscumque Festis locorum, celebrari, vel continuari, si jam
+celebrentur, non possunt, nisi eae omnino innitantur specialibus S.
+Sedis dispositionibus, de quibus num. 27, sub init. Pro reliquis
+vero sufficiunt etiam generales ibidem circa med. commemoratae,
+diligentissime pariter hac in re expendendae et custodiendae: ac
+signanter si Octavae hujusmodi iis temporibus celebrari
+consueverint, quae innuentur n. seq., in quibus nempe per Rubr.
+Gen. (hoc n. 1. in fin., et post Tab. Occurr. num. 6.) Octavae
+vetitae sunt, eo casu, ut Personis iisdem illas prosequi liceat,
+necesse est, ut consuetudo eadem apud ipsas vel sit proprie, ac
+expresse immemorabilis, vel Anno 1502, saltem coaeva. Ceterum quae
+in cit. num. 27, ad calcem, et num. seq. dicta sunt; ea de Octavis
+pariter censeri debent praescripta.
+
+49. Si dies aliqua infr. Oct. Festi cujuscumque Festi cadat in
+Feria IV. Cinerum, in Vigil. Pentec., in 17. Decembris: recitato
+Officio, vel commemoratione peracta, secundum Rubricas, de
+praecedenti die infra Oct. in 2. Vesp. praecedentis diei, post
+hujus diei Completorium finem habet Octava. Apud illos etiam, qui
+vi aut specialis dispositionis S. Sedis, aut consuetudinis juxta
+num. praec., privilegium habent celebrandi Octavas in Quadragesima:
+si dies infra Oct. incidat in Palmarum Dominicam, aliamve diem
+majoris Hebdom., cessat Octava post Complet. Sabbati praecedentis.
+Quod si illa apud eosdem in aliam Quadragesimae Dominicam cadat,
+aut in Fer. IV. Ciner.; resument quidem ipsi Octavam in 2. Vesp.
+illius Dominicae, vel Feriae; sed tamen, omissa in utriusque
+Laudibus commemoratione diei infra Oct. servare debebunt, aeque ac
+alii, Rubricas ejusd. Feriae (circa Psalmos Graduales etiam,
+ceteraque omnia), seu Dominicae respective. Ab iis itidem, qui
+simili privilegio gaudeant continuandae Octavae infra Octav.
+Pentec., praetermitti illius commemoratio debet a i. Vesp. hujus
+Festi usque ad 2. Vesp. Feriae 3. inclusive.
+
+50. Quando vero apud privilegiatos praedictos in Dominicam aliquam
+Quadrag., vel in Pentec. Dominicam, aut in Fer. 2, vel 3. hujus
+Festi, dies ipsa Octava incidit; tunc desinit Octava ad Nonam
+Sabbati praecedentis. Ac similiter ad Nonam desinit praecedentis
+diei, si Octava dies vel apud eosdem privilegiatos, ceterosque
+cadat in Feriam IV. Ciner.; vel apud eos, qui privilegio carent, in
+Vigilia Pentec., aut in 17 Decembr. occurrat. Quomodo autem
+praecedentis supradictae diei Vesperae ordinentur; dicetur suo loco
+(num. 135, et seq.)
+
+### Ad N. 3.
+
+51. In diebus infra Octav. non privilegiatis, in quibus de infra
+Oct. agendum esset, fit de Duplicib. quibuscumque e quacumque die
+translatis. De translatis vero Semiduplicibus fit solum in tribus
+casibus juxta num. 78. Excipienda dies illa infra Oct. Omnium
+Sanctorum, in qua Fidelium omnium defunctorum eo Anno Commem.
+agitur. In ea enim translatum nullum, ne semiduplex quidem,
+multoque minus altioris cujuscumque ritus, reponi potest. In die
+commemorationis omnium Fidelium Defunctorum fit de Sanctis
+accidentaliter translatis, dummodo non excedant ritum duplicis
+minoris; quia si reponendum esset Officium altioris ritus, tunc
+fieret de ii. die infra octavam, Missae vero omnes (praeter
+Conventualem de Sancto cum commem. Oct.) celebrandae erunt de
+Requiem.
+
+52. In diebus quoque infra Oct. SS. Corporis Christi, in quibus de
+infra Oct. agendum foret, agi de Duplicibus potest e quocumque die
+translatis; si sint quidem 1. vel 2. Class.: non autem, si ritus
+inferioris. Quin ad Semiduplicia quod attinet; ne recitari quidem
+potest infra Octavam illam de occurrentibus diebus sexta, et
+septima infra Oct. Festi SS. Trinitatis, ubi hoc Octavam habet; sed
+sola earumdem commemoratio fit.
+
+<!-- Continues [scan p.87]. -->
