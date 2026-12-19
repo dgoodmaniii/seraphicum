@@ -2037,3 +2037,121 @@ mirabílibus tuis.
 [continues]
 
 <!-- Continues [scan p.142]. -->
+
+<!-- [scan p.142, printed page 17] -->
+
+Dormitávit ánima mea præ tædio: \* confírma me in verbis tuis.
+
+Viam iniquitátis ámove à me: \* et de lege tua miserére mei.
+
+Viam veritátis elégi: \* judícia tua non sum oblítus.
+
+Adhæsi testimóniis tuis, Dómine: \* noli me confúndere.
+
+Viam mandatórum tuórum cucúrri, \* cum dilatásti cor meum.
+
+*Sequens Symbolum dicitur in Dominicis tantum quando fit Offic.
+de Dominica ut in Psalt. et in Festo SS. Trinitátis, nec non in
+die Octava, non vero infra Oct., ubi celebrátur.*
+
+Symbolum S. Athanásii.
+
+Quicúmque vult salvus esse, \* ante ómnia opus est, ut téneat
+Cathólicam fidem:
+
+Quam nisi quisque íntegram, inviolatámque serváverit, \* absque
+dúbio in ætérnum períbit.
+
+Fides autem Cathólica hæc est: \* ut unum Deum in Trinitáte, et
+Trinitátem in unitáte venerémur.
+
+Neque confundéntes persónas, \* neque substántiam separántes.
+
+Alia est enim persóna Patris, ália Fílii, \* ália Spíritus
+sancti.
+
+Sed Patris, et Fílii, et Spíritus sancti una est divínitas, \*
+æquális glória, coætérna majéstas.
+
+Quális Pater, talis Fílius, \* talis Spíritus sanctus.
+
+Increátus Pater, increátus Fílius, \* increátus Spíritus sanctus.
+
+Imménsus Pater, imménsus Fílius, \* imménsus Spíritus sanctus.
+
+Ætérnus Pater, ætérnus Fílius, \* ætérnus Spíritus sanctus.
+
+Et tamen non tres ætérni; \* sed unus ætérnus.
+
+Sicut non tres increáti, nec tres imménsi; \* sed unus
+increátus, et unus imménsus.
+
+Simíliter omnípotens Pater, omnípotens Fílius, \* omnípotens
+Spíritus sanctus.
+
+Et tamen non tres omnipoténtes; \* sed unus omnípotens.
+
+Ita Deus Pater, Deus Fílius, \* Deus Spíritus sanctus.
+
+Et tamen non tres Dii; \* sed unus est Deus.
+
+Ita Dóminus Pater, Dóminus Fílius, \* Dóminus Spíritus sanctus.
+
+<!-- Faint printer's signature mark: BREV. ROM. SERAPH. -->
+
+Et tamen non tres Dómini; \* sed unus est Dóminus.
+
+Quia sicut singillátim unamquámque persónam Deum ac Dóminum
+confitéri Christiána veritáte compéllimur: \* ita tres Deos, aut
+Dóminos dícere, Cathólica religióne prohibémur.
+
+Pater à nullo est factus: \* nec creátus, nec génitus.
+
+Fílius à Patre solo est: \* non factus, nec creátus, sed génitus.
+
+Spíritus sanctus à Patre, et Fílio: \* non factus, nec creátus,
+nec génitus, sed procédens.
+
+Unus ergo Pater, non tres Patres: unus Fílius, non tres Fílii:
+\* unus Spíritus sanctus, non tres Spíritus sancti.
+
+Et in hac Trinitáte nihil prius, aut postérius, nihil majus, aut
+minus; \* sed totæ tres persónæ coætérnæ sibi sunt, et
+coæquáles.
+
+Ita ut per ómnia, sicut jam supra dictum est, \* et únitas in
+Trinitáte, et Trínitas in unitáte veneránda sit.
+
+Qui vult ergo salvus esse, \* ita de Trinitáte séntiat.
+
+Sed necessárium est ad ætérnam salútem, \* ut incarnatiónem
+quoque Dómini nostri Jesu Christi fidéliter credat.
+
+Est ergo fides recta, ut credámus, et confiteámur, \* quia
+Dóminus noster Jesus Christus Dei Fílius, Deus et homo est.
+
+Deus est ex substántia Patris ante sæcula génitus: \* et homo
+est ex substántia matris in sæculo natus.
+
+Perféctus Deus, perféctus homo: \* ex ánima rationáli, et
+humána carne subsístens.
+
+Æquális Patri secúndùm divinitátem: \* minor Patre secúndùm
+humanitátem.
+
+Qui licet Deus sit, et homo: \* non duo tamen, sed unus est
+Christus.
+
+Unus autem non conversióne divinitátis in carnem: \* sed
+assumptióne humanitátis in Deum.
+
+Unus omníno non confusióne substántiæ: \* sed unitáte persónæ.
+
+Nam sicut ánima rationális, et caro unus est homo: \* ita Deus,
+et homo unus est Christus.
+
+Qui passus est pro salúte nostra, descéndit ad ínferos: \*
+tértia die resurréxit à mórtuis.
+[continues]
+
+<!-- Continues [scan p.143]. -->
