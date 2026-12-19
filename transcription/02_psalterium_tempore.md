@@ -754,3 +754,124 @@ nos.
 ℟. Et à verbo áspero.
 
 <!-- Continues [scan p.132]. -->
+
+<!-- [scan p.132, printed page 7] -->
+
+*Tempore Passiónis,* ℣. Erue à fráme, Deus, ánimam meam.
+℟. Et de manu canis únicam meam.
+
+*Tempore Paschali, Antiphona* Allelúja, Lapis revolútus est,
+allelúja, ab óstio monuménti, allelúja, allelúja.
+
+℣. Surréxit Dóminus de sepúlchro, allelúja.
+℟. Qui pro nobis pepéndit in ligno, allelúja.
+
+*Post Versículum cujuslibet Nocturni dicitur Pater noster
+secreto.*
+
+℣. Et ne nos indúcas in tentatiónem.
+℟. Sed líbera nos à malo.
+
+*Absolutio et Benedictiones pósitæ ante Psalterium.*
+
+*Deinde leguntur Lect. cum R(esponsoriis), ut in Proprio de
+Temp. assignantur.*
+
+### IN SECUNDO NOCTURNO.
+
+*In Adventu, Antiphona* Gaude, et lætáre.
+
+*Per Annum, Antiphona* Bonórum meórum.
+
+*Temp. Paschali, Antiph.* Allelúja.
+
+Psalmus 15.
+
+Consérva me, Dómine, quóniam sperávi in te, \* Dixi Dómino: Deus
+meus es tu, quóniam bonórum meórum non eges.
+
+Sanctis, qui sunt in terra ejus, \* mirificávit omnes voluntátes
+meas in eis.
+
+Multiplicátæ sunt infirmitátes eórum: \* póstea accelerávérunt.
+
+Non congregábo conventícula eórum de sanguínibus: \* nec memor
+ero nóminum eórum per lábia mea.
+
+Dóminus pars hæreditátis meæ, et cálicis mei: \* tu es, qui
+restítues hereditátem meam mihi.
+
+Funes cecidérunt mihi in præcláris: \* étenim hæréditas mea
+præclára est mihi.
+
+Benedícam Dóminum, qui tríbuit mihi intelléctum: \* ínsuper et
+usque ad noctem increpuérunt me renes mei.
+
+Providébam Dóminum in conspéctu meo semper: \* quóniam à
+dextris est mihi, ne commóvear.
+
+Propter hoc lætátum est cor meum, et exultávit lingua mea: \*
+ínsuper et caro mea requiéscet in spe.
+
+Quóniam non derelínques ánimam meam in inférno: \* nec dabis
+Sanctum tuum vidére corruptiónem.
+
+Notas mihi fecísti vias vitæ, adimplébis me lætítia cum vultu
+tuo: \* delectatiónes in déxtera tua usque in finem.
+
+*In Adv. Antiph.* Gaude, et lætáre fília Jerúsalem: ecce Rex
+tuus véniet tibi: Sion noli timére, quia citò véniet salus tua.
+
+*Antiphona* Rex noster.
+
+*Per Annum, Ana.* Bonórum meórum non índiges, in te sperávi;
+consérva me Dómine.
+
+*Antiphona* Propter verba.
+
+Psalmus 16.
+
+Exáudi, Dómine, justítiam meam: \* inténde deprecatiónem meam.
+
+Auribus pércipe oratiónem meam, \* non in lábiis dolósis.
+
+De vultu tuo judícium meum pródeat: \* óculi tui vídeant
+æquitátes.
+
+Probásti cor meum, et visitásti nocte: \* igne me examinásti,
+et non est invénta in me iníquitas.
+
+Ut non loquátur os meum ópera hóminum: \* propter verba
+labiórum tuórum ego custodívi vias duras.
+
+Pérfice gressus meos in sémitis tuis: \* ut non moveántur
+vestígia mea.
+
+Ego clamávi, quóniam exaudísti me Deus: \* inclína aurem tuam
+mihi, et exáudi verba mea.
+
+Mirífica misericórdias tuas, \* qui salvos facis sperántes in
+te.
+
+A resisténtibus déxteræ tuæ custódi me, \* ut pupíllam óculi.
+
+Sub umbra alárum tuárum prótege me: \* à fácie impiórum qui me
+afflixérunt.
+
+Inimíci mei ánimam meam circumdedérunt, ádipem suum
+conclusérunt: \* os eórum locútum est supérbiam.
+
+Projiciéntes me nunc circumdedérunt me: \* óculos suos
+statuérunt declináre in terram.
+
+Suscepérunt me sicut leo parátus ad prædam: \* et sicut cátulus
+leónis hábitans in abdítis.
+
+Exúrge, Dómine, præveni eum, et supplánta eum: \* éripe ánimam
+meam ab ímpio, frámeam tuam ab inimícis manus tuæ.
+
+Dómine, à paucis de terra divíde eos in vita eórum: \* de
+abscónditis tuis adimplétus est venter eórum.
+[continues]
+
+<!-- Continues [scan p.133]. -->
