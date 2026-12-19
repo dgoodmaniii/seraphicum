@@ -7144,3 +7144,74 @@ Pen-
 [continues]
 
 <!-- Continues [scan p.117]. -->
+
+<!-- [scan p.117, printed folio CX] -->
+
+...tecostes usque ad Festum SS. Trinitatis inclusive, et a die 17
+Decembris usque ad Epiphaniam.
+
+VII. Dies Octavæ nunquam transfertur: ideo quamquam Nativitas
+sancti Joannis Baptistæ occurrens in die Corporis Christi,
+transferatur in diem sequentem, non tamen transfertur Octava, sed
+de ea fit tantum commem. in Officio de Octava Corporis Christi.
+Circa alias vero oct. observanda est Rubrica pecul. ad num. 2.
+Tituli X.
+
+VIII. Si occurrat, ut Patronus, vel Titulus Ecclesiæ descriptus
+sit eodem die in Kalendario cum aliis Sanctis, in ea Ecclesia fit
+tantum de Patrono vel Titulari, absque commemoratione aliorum.
+Qui si in dicto Kalendario descripti sint sub Officio Duplici,
+vel Semiduplici, transferuntur in primam diem simili Officio non
+impeditam: et de eis fiet Officium Semiduplex, nisi tamen sint de
+majoribus Festis, quia tunc de translato quoque fiet Officium
+Duplex, ac si proprio die celebraretur. Si vero in Kalendario
+omnes sint tamquam Festum Simplex, de illis nihil fit.
+
+IX. De Feriis Adventus, et Quadragesimæ, quando de eis non fit
+Officium, fit commemoratio in utrisque Vesp. et Laudibus
+cujuscumque Festi: de Quatuor Temporibus, et Feria secunda
+Rogationum, ac Vigiliis, in Laudibus tantum. Si vero aliqua
+Vigilia occurrat in Adventu, Quadragesima, et Quatuor Temporibus,
+vel in diebus Festorum Duplicium primæ Classis, sive Patroni, vel
+Tituli, aut Dedicationis Ecclesiæ, de ea nihil fit, nec etiam in
+Laudibus.
+
+### QUANDO CONCURRIT.
+
+<!-- A second large cross-reference table, titled in red ink
+"QUANDO CONCURRIT" ("When it concurs," i.e. when First Vespers of
+one Office meets Second Vespers of another), rendered the same
+way as the Occurrentia table above. -->
+
+```
+                                 SMS DiO DO  Sx  Sd  Dpam Dpaj Pt  D2  D1  Doq
+Dom.maj.,seu i. et ii.Clas. cum   0   4   3   4   4   3   3   3   3   3   0
+Dominica minor, per annum         0   4   3   4   4   3   3   1   1   1   0
+Duplex primae Classis             2   2   4   2   4   4   4   0   4   6   4
+Duplex secundae Classis           4   4   4   4   4   4   4   3   6   3   4
+Patronus, seu Titulus Ecclesiae   2   2   4   2   4   4   4   0   4   0   4
+Duplex per annum majus            4   4   4   4   4   4   6   1   3   1   4
+Duplex per annum minus            4   4   5   4   4   5   3   1   3   1   4
+Semiduplex                        4   5   3   4   5   3   3   1   1   1   5
+Dies Octavae                      4   4   5   4   4   5   3   1   3   1   4
+Dies infra Octavam                0   0   3   4   5   3   3   1   1   1   5
+```
+
+Column key: SMS = Sancta Maria in Sabbato. DiO = Dies infra
+Octavam. DO = Die Octavæ. Sx = Simplici. Sd = Semiduplici. Dpam =
+Duplici per annum minore. Dpaj = Duplici per annum majore. Pt =
+Patrono, seu Titulo Ecclesiæ. D2 = Duplici secundæ Classis. D1 =
+Duplici primæ Classis. Doq = Dominica quacumque.
+
+Code key:
+
+1. Totum de sequenti, nihil de præcedenti.
+2. Totum de præcedenti, nihil de sequenti.
+3. Totum de sequenti, commemoratio de præcedenti.
+4. Totum de præcedenti, commemoratio de sequenti.
+5. Capitulum de sequenti, commemoratio de præcedenti.
+6. Totum de digniori, commemoratio de minus digno.
+7. Simplex, et S. Maria in Sabbato, Feriæ, et Vigilia non
+concurrunt.
+
+<!-- Continues [scan p.118]. -->
