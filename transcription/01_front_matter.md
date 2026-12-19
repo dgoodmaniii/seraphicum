@@ -7462,3 +7462,92 @@ Pro felíci statu Suæ Sanctitátis, et Ecclésiæ sanctæ Dei.
 appears below this point on the scan page. -->
 
 <!-- Continues [scan p.121]. -->
+
+<!-- [scan p.121, printed folio CXIV] -->
+
+## ABSOLUTIONES ET BENEDICTIONES
+
+### DICENDÆ ANTE LECTIONES IN OFFICIO NOVEM ET TRIUM LECTIONUM.
+
+In I. Noct. et pro ii. et v. Feria.
+
+ABSOLUTIO.
+
+Exáudi, Dómine Jesu Christe, preces servórum tuórum, et
+miserére nobis: qui cum Patre, et Spíritu sancto vivis, et regnas
+in sæcula sæculórum. ℟. Amen.
+
+BENEDICTIONES.
+
+1. Benedictióne perpétua benedícat nos Pater ætérnus. ℟. Amen.
+2. Unigénitus Dei Fílius nos benedícere, et adjuváre dignétur.
+℟. Amen.
+3. Spíritus sancti grátia illúminet sensus, et corda nostra.
+℟. Amen.
+
+In II. Noct. pro iii. et vi. Feria.
+
+ABSOLUTIO.
+
+Ipsíus píetas et misericórdia nos ádjuvet, qui cum Patre et
+Spíritu sancto vivit, et regnat in sæcula sæculórum. ℟. Amen.
+
+BENEDICTIONES.
+
+4. Deus Pater omnípotens sit nobis propítius, et clemens.
+℟. Amen.
+5. Christus perpétuæ det nobis gáudia vitæ. ℟. Amen.
+6. Ignem sui amóris accéndat Deus in córdibus nostris. ℟. Amen.
+
+In III. Nocturno, pro Feria iv. et Sabbato.
+
+ABSOLUTIO.
+
+A vínculis peccatórum nostrórum absólvat nos omnípotens, et
+miséricors Dóminus. ℟. Amen.
+
+BENEDICTIONES.
+
+7. Evangélica léctio sit nobis salus et protéctio. ℟. Amen.
+8. Divínum auxílium máneat semper nobíscum. ℟. Amen.
+9. Ad societátem cívium supernórum perdúcat nos Rex Angelórum.
+℟. Amen.
+
+Si Officium fit de Sancto novem Lectionum, octava Benedictio
+erit: Cujus Festum cólimus, ipse, vel ipsa intercédat pro nobis
+ad Dóminum. ℟. Amen.
+
+Quando sunt plures, dicitur: Quorum, vel Quarum Festum cólimus,
+ipsi, vel ipsæ intercédant pro nobis ad Dóminum. ℟. Amen.
+
+Si Officium fit de S. María, octava Benedictio erit: Cujus
+Festum cólimus, ipsa Virgo vírginum intercédat pro nobis ad
+Dóminum. ℟. Amen.
+
+Si in ult. Lectione legendum sit aliud Evangelium cum Homilia
+nona Benedictio erit: Per Evangélica dicta deleántur nostra
+delícta. ℟. Amen.
+
+In Offic. iii. Lect. dicuntur Absolutiones, et Benedictiones
+prædictæ, ordine in Rubricis generalibus, descripto: et in eo,
+quando non legitur Homilia cum Evangelio et Benedictiones
+sumendæ sunt ex III. Noct., prima Benedictio erit:
+
+1. Ille nos benedícat, qui sine fine vivit, et regnat. ℟. Amen
+2. Divínum auxílium.
+3. Ad societátem.
+
+In Offic. iii. Lect. quando legitur Homilia cum Evangelio, prima
+Benedictio erit:
+
+1. Evangélica léctio.
+2. Divínum auxílium.
+3. Ad societátem.
+
+Si Officium fit de Sancto iii. Lect. prima Benedictio erit:
+
+1. Ille nos benedícat, qui sine fine vivit, et regnat. ℟. Amen.
+2. Cujus, vel Quorum.
+3. Ad societátem.
+
+<!-- Continues [scan p.122]. -->
