@@ -4985,3 +4985,83 @@ Capitulum, vel dimidiae.
 [continues]
 
 <!-- Continues [scan p.89]. -->
+
+<!-- [scan p.89, printed folio LXXVIII] -->
+
+...rationibus duæ, vel plures peragendæ sunt; peragi debent ordine
+infrascripto. I. De Dominica privilegiata. II. De die Octava
+communi. III. De Sancto ex se ritus dupl. seu majoris, seu
+minoris, ac per accidens simplicis (de quo n. 89.) IV. De
+Dominica per Annum. V. De die infra Octav. SS. Corporis Christi.
+VI. De Sancto ex se semidupl., et per accidens simplici. VII. De
+die infr. Octav. communem. VIII. De Fer. Quadrag., Advent.,
+Quatuor Temp., Vigiliar., et Feriæ 2 Rogationum. IX. De Festo per
+se simplici.
+
+69. Ad concursum quod spectat; cum in aliquam ex privileg.
+Dominicis illis, de quibus num. 136, simul incidunt dies Octava,
+et Sanctus per se duplex; si in Sabbato celebratum est Officium de
+Semiduplici, in hujus 2 Vesperis de ipso omnium primo, de quo
+recitatæ reipsa sunt dimidiæ Vesperæ, facienda commemoratio est:
+deinde autem de duobus omnino impeditis Officiis; prius quidem de
+die Octava, postea de Sancto prædicto. Ac si Festum Sabbati
+duplex sit; in ejus 2 Vesperis commemoratio fiet I. Dominicæ
+privileg. II. diei Octavæ, III. Sancti ex se duplicis.
+
+70. Similiter, in eodem casu, de quo sub init. num. præcedentis,
+in 2 Vesp. ipsius Dominicæ, si sequatur in Feria 2 Officium
+duplex, post hujus Orationem, eodem ordine paulo ante dicto, tres
+illæ commemorationes agendæ sunt. Si vero Officium sequitur
+semiduplex; post Dominicæ Orationem commemoratio fiet I. de die
+Octava. II. de Sancto ex se duplici, III. de subsequente Officio
+semid. Quod si Sanctus per accidens simplex, occurrens in eadem
+Dominica, sit pariter ex se semiduplex; tunc hujus commemoratio
+commemorationi postponenda erit semiduplicis subsequentis, de quo,
+prædictarum Dominicæ, et Octavæ impedimento cessante, diceretur
+potior Vesperarum pars, nempe Capitulum.
+
+71. Eodemque modo ope regulæ supra positæ (num. 67) dignoscendum
+erit, quid in aliis id generis tum occurrentiæ, tum concurrentiæ
+casibus agendum sit; et quid etiam sit agendum, cum e Sanctis
+duobus per accidens simplicibus alter alteri duobus continuis
+diebus succedit.
+
+72. Commemorationes peculiares, quæ in Officio fiunt non
+accidentario, seu ratione diei, qua illud celebratur, sed ratione
+ipsius Officii, cui sunt conjunctæ, quodque inseparabiliter
+sequuntur, quacumque die celebretur; qualis est commemoratio S.
+Joseph in Officio Despons. B. M. V., aliæque omnes id generis;
+præferendæ sunt semper, in utrisque Vesp., et Laudibus, quibusvis
+diei commemorationibus, etiam Festi duplicis, ac Dominicæ.
+
+### Ad Tit. X. De Transl. Fest. N. 1.
+
+73. Dies Oct. Corporis Christi solis, et omnibus cedit
+occurrentibus Duplicibus primæ Classis: contra ac dies Octava tum
+Nativit. Domini, tum Epiphaniæ, quæ nullis cedunt.
+
+74. Festa Octavam habentia, si ab assignata primitus ipsis seu
+natalitia, seu alia die, in aliam quamcumque vi Decretorum
+generalium perpetuo immutata fuerint vel immutentur juxta num.
+102, et sequentes; debent ab iis, qui retinendæ nihilominus
+Octavæ privilegio carent (pariter ac de accidentario translatis
+hic Rubricæ Gen. præscribit), sine Octava celebrari, si de Octava
+ipsa, a prædicto die primitus assignato computanda, nihil prorsus
+remaneat: vel cum ipsius residuo, si aliquis, vel aliqui supersint
+ejusdem dies. Si Festum alicujus Sancti 2 class. habens Octavam a
+propria die transferri contingat ob aliquod impedimentum) dummodo
+aliud Festum, pariter impeditum habens Octavam, infra suam
+Octavam, prius reponendum non sit) reponi debet infra Octav. in
+prima die non impedita Festo ix. lection. si adsit, sin minus in
+die Octava; etiam si incidat in Dominicam (non privilegiatam.)
+
+75. Quod si perpetua immutatio illa per speciales Apostolicas
+Literas, aut speciale Decretum facta
+[continues]
+
+<!-- Note: the parenthetical in N.74 ("Si Festum alicujus Sancti ...
+prius reponendum non sit)") opens with a parenthesis mark that is not
+closed before the next clause in the original print; rendered here
+exactly as printed. -->
+
+<!-- Continues [scan p.90]. -->
