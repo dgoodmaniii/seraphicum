@@ -54,8 +54,8 @@ transcription itself is solid.
 
 ## Progress
 
-- [ ] Front matter (pp. 1–125)
-- [ ] Psalterium + Proprium de Tempore (pp. 126–717)
+- [x] Front matter (pp. 1–125) — `transcription/01_front_matter.md`
+- [ ] Psalterium + Proprium de Tempore (pp. 126–717) — in progress, `transcription/02_psalterium_tempore.md`
 - [ ] Proprium Sanctorum (pp. 718–1344)
 - [ ] Commune Sanctorum / Dedicatio / Itinerarium (pp. 1345–1437)
 - [ ] Index Nominum Sanctorum (pp. 1438–1441)
