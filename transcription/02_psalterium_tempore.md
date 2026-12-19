@@ -3319,3 +3319,145 @@ testimónia tua.
 [continues]
 
 <!-- Continues [scan p.152]. -->
+
+<!-- [scan p.152, printed page 27] -->
+
+Tempus faciéndi Dómine: \* dissipavérunt legem tuam.
+
+Ideò diléxi mandáta tua, \* super aurum et topázion.
+
+Proptéreà ad ómnia mandáta tua dirigébar: \* omnem viam
+iníquam ódio hábui.
+
+*Antiph.* Allelúja, allelúja, allelúja.
+
+*Temp. Pasch. addit. aliud* allelúja.
+
+Capítulum. Gal. 6. 2.
+
+Alter altérius ónera portáte, et sic adimplébitis legem Christi.
+
+℟. br. In ætérnum Dómine, \* Pérmanet verbum tuum. *In ætérnum.*
+
+℣. In sæculum sæculi véritas tua. *Pérmanet.* *Glória.* In
+ætérnum.
+
+℣. Dóminus regit me, et nihil mihi déerit.
+℟. In loco páscuæ ibi me collocávit.
+
+*In feriáli Officio per Annum, Aña.* Adjuva me, et salvus ero
+Dómine.
+
+*Capit.* Alter altérius. *ut supra.*
+
+℟. br. Benedícam Dóminum, \* In omni témpore. *Benedícam.*
+
+℣. Semper laus ejus in ore meo. *In omni.*
+
+*Glória Patri.* Benedícam.
+
+℣. Dóminus regit me, et nihil mihi déerit.
+℟. In loco páscuæ ibi me collocávit.
+
+*Kyrie eléison, etc. si dicéndum sit, ut supra ad Tértiam. 24.*
+
+Oratio convéniens.
+
+*Temp. Adv. in fer. Offic., Ant. de Laud. Dom. aut ex propr.
+Laud.*
+
+Capítulum. Jerem. 33. 6.
+
+In diébus illis salvábitur Juda, et Israel habitábit
+confidénter: et hoc est nomen, quod vocábunt eum, Dóminus
+justus noster.
+
+℟. breve. Osténde nobis Dómine, \* Misericórdiam tuam.
+*Osténde.*
+
+℣. Et salutáre tuum da nobis. *Misericórdiam.*
+
+*Glória.* Osténde.
+
+℣. Meménto nostri Dómine in beneplácito pópuli tui. ℟. Visíta
+nos in salutári tuo. Kyrie eléison. *24.*
+
+*Tempore Quadrag. in fer. Officio Antiph.* Commendémus
+nosmetípsos in multa patiéntia, in jejúniis multis, per arma
+justítiæ.
+
+Capítulum. Isa. 55. 7.
+
+Derelínquat ímpius viam suam, et vir iníquus cogitatiónes suas,
+et revertátur ad Dóminum, et miserébitur ejus: et ad Deum
+nostrum, quóniam multus est ad ignoscéndum.
+
+℟. br. Scápulis suis, \* Obumbrábit tibi. *Scápulis.*
+
+℣. Et sub pennis ejus sperábis. *Obumbrábit.* *Glória.*
+Scápulis.
+
+℣. Scuto circúmdabit te véritas ejus.
+℟. Non timébis à timóre noctúrno.
+
+Kyrie eléison. *24. Oratio convéniens.*
+
+*Tempore Passiónis in fer. Officio.*
+
+*Antiph.* Pópule meus, quid feci tibi? aut quid moléstus fui?
+Respónde mihi.
+
+Capítulum. Jerem. 17. 18.
+
+Confundántur qui me persequúntur, et non confúndar ego: páveant
+illi, et non páveam ego: induc super eos diem afflictiónis, et
+dúplici contritióne cóntere eos, Dómine Deus noster.
+
+℟. br. De ore leónis, \* Líbera me Dómine. *De ore.*
+
+℣. Et à córnibus unicórnium humilitátem meam. *Líbera.* *De
+ore.*
+
+℣. Ne perdas cum ímpiis Deus ánimam meam. ℟. Et cum viris
+sánguinum vitam meam.
+
+Kyrie eléison. *24. Oratio convéniens.*
+
+*Tempore Paschali in fer. Officio.*
+
+Antíphona, Allelúja, allelúja, allelúja, allelúja.
+
+Capítulum. I. Cor. 15. 20.
+
+Christus resurréxit à mórtuis primítiæ dormiéntium, quóniam
+quidem per hóminem mors, et per hóminem resurréctio mortuórum:
+Et sicut in Adam omnes moriúntur, ita et in Christo omnes
+vivificabúntur.
+
+℟. br. Surréxit Dóminus verè, \* Allelúja, allelúja. *Surréxit.*
+
+℣. Et appáruit Simóni. Allelúja, allelúja.
+
+*Glória.* Surréxit.
+
+℣. Gavísi sunt discípuli, allelúja.
+℟. Viso Dómino, allelúja. *Oratio convéniens.*
+
+### AD NONAM.
+
+Pater. noster. Ave María. Deus in adjutórium.
+
+Hymnus.
+
+Rerum Deus tenax vigor,
+Immótus in te pérmanens,
+Lucis diúrnæ témpora
+Successíbus detérminans.
+
+Largíre lumen véspere,
+Quo vita nusquam décidat,
+Sed præmium mortis sacræ
+Perénnis instat glória.
+[continues]
+
+<!-- Continues [scan p.153]. -->
