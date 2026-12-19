@@ -254,3 +254,131 @@ ventus à fácie terræ.
 [continues]
 
 <!-- Continues [scan p.128]. -->
+
+<!-- [scan p.128, printed page 3] -->
+
+...deò non resúrgent ímpii in judício: \* neque peccatóres in
+concílio justórum.
+
+Quóniam novit Dóminus viam justórum: \* et iter impiórum períbit.
+
+Glória Patri, et Fílio, et Spirítui sancto.
+
+Sicut erat in princípio, et nunc, et semper, et in sæcula
+sæculórum. Amen.
+
+*Hic versus Glória Patri semper dícitur in fine ómnium Psalmórum,
+nisi áliter notétur.*
+
+Psalmus 2.
+
+Quare fremuérunt Gentes, \* et pópuli meditáti sunt inánia?
+
+Astitérunt reges terræ, et príncipes convenérunt in unum, \*
+advérsus Dóminum, et advérsus Christum ejus.
+
+Dirumpámus víncula eórum: \* et projiciámus à nobis jugum
+ipsórum.
+
+Qui hábitat in cœlis irridébit eos: \* et Dóminus subsannábit
+eos.
+
+Tunc loquétur ad eos in ira sua: \* et in furóre suo conturbábit
+eos.
+
+Ego autem constitútus sum Rex ab eo super Sion montem sanctum
+ejus, \* prædicans præcéptum ejus.
+
+Dóminus dixit ad me: \* Fílius meus es tu: ego hódie génui te.
+
+Póstula à me, et dabo tibi Gentes hereditátem tuam, \* et
+possessiónem tuam términos terræ.
+
+Reges eos in virga férrea, \* et tamquam vas fíguli confrínges
+eos.
+
+Et nunc reges intellígite: \* erudímini qui judicátis terram.
+
+Servíte Dómino in timóre: \* et exultáte ei cum tremóre.
+
+Apprehéndite disciplínam, ne quándo irascátur Dóminus, \* et
+pereátis de via justa.
+
+Cum exárserit in brevi ira ejus, \* beáti omnes, qui confídunt in
+eo.
+
+Psalmus 3.
+
+Dómine, quid multiplicáti sunt qui tríbulant me? \* multi
+insúrgunt advérsùm me.
+
+Multi dicunt ánimæ meæ: \* Non est salus ipsi in Deo ejus.
+
+Tu autem, Dómine, suscéptor meus es, \* glória mea, et exáltans
+caput meum.
+
+Voce mea ad Dóminum clamávi: \* et exaudívit me de monte sancto
+suo.
+
+Ego dormívi, et soporátus sum: \* et exurréxi, quia Dóminus
+suscépit me.
+
+Non timébo míllia pópuli circumdántis me: \* exúrge, Dómine,
+salvum me fac, Deus meus.
+
+Quóniam tu percussísti omnes adversántes mihi sine causa: \*
+dentes peccatórum contrivísti.
+
+Dómini est salus, \* et super pópulum tuum benedíctio tua.
+
+Psalmus 6.
+
+Dómine, ne in furóre tuo árguas me, \* neque in ira tua corrípias
+me.
+
+Miserére mei, Dómine, quóniam infírmus sum: \* sana me, Dómine,
+quóniam conturbáta sunt ossa mea.
+
+Et ánima mea turbáta est valdè: \* sed tu, Dómine, úsquequò?
+
+Convértere, Dómine, et éripe ánimam meam: \* salvum me fac
+propter misericórdiam tuam.
+
+Quóniam non est in morte, qui memor sit tui: \* in inférno autem
+quis confitébitur tibi?
+
+Laborávi in gémitu meo, lavábo per síngulas noctes lectum meum:
+\* lácrymis meis stratum meum rigábo.
+
+Turbátus est à furóre óculus meus: \* inveterávi inter ómnes
+inimícos meos.
+
+Discédite à me omnes, qui operámini iniquitátem: \* quóniam
+exaudívit Dóminus vocem fletus mei.
+
+Exaudívit Dóminus deprecatiónem meam, \* Dóminus oratiónem meam
+suscépit.
+
+Erubéscant, et conturbéntur vehementér omnes inimíci mei: \*
+convertántur et erubéscant valdè velóciter.
+
+*In Adventu, Antiphona* Véniet ecce Rex excélsus cum potestáte
+magna ad salvándas Gentes, allelúja.
+
+*Antiph.* Confortáte.
+
+*Per Annum, Antiphona* Servíte Dómino in timóre, et exultáte ei
+cum tremóre.
+
+*Antiphona* Deus judex justus.
+
+Psalmus 7.
+
+Dómine Deus meus, in te sperávi: \* salvum me fac ex ómnibus
+persequéntibus me, et líbera me.
+
+Nequándo rápiat ut leo ánimam meam: \* dum non est qui rédimat,
+neque qui salvum fáciat.
+[continues]
+
+<!-- Continues [scan p.129]. -->
