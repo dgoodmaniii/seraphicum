@@ -1373,3 +1373,130 @@ fortitúdinem, et præcínxit se.
 [continues]
 
 <!-- Continues [scan p.137]. -->
+
+<!-- [scan p.137, printed page 12] -->
+
+Etenim firmávit orbem terræ, \* qui non commovébitur.
+
+Paráta sedes tua ex tunc: \* à sæculo tu es.
+
+Elevavérunt flúmina, Dómine: \* elevavérunt flúmina vocem suam.
+
+Elevavérunt flúmina fluctus suos, \* à vócibus aquárum multárum.
+
+Mirábiles elatiónes maris: \* mirábilis in altis Dóminus.
+
+Testimónia tua credibília facta sunt nimis: \* domum tuam decet
+sanctitúdo, Dómine, in longitúdinem diérum.
+
+Psalmus 99.
+
+Jubiláte Deo omnis terra: \* servíte Dómino in lætítia.
+
+Introíte in conspéctu ejus \* in exultatióne.
+
+Scitóte quóniam Dóminus ipse est Deus: \* ipse fecit nos, et non
+ipsi nos.
+
+Pópulus ejus, et oves páscuæ ejus: \* introíte portas ejus in
+confessióne, átria ejus in hymnis: confitémini illi.
+
+Laudáte nomen ejus: quóniam suávis est Dóminus, in ætérnum
+misericórdia ejus, \* et usque in generatiónem et generatiónem
+véritas ejus.
+
+Psalmus 62.
+
+Deus, Deus meus, \* ad te de luce vígilo.
+
+Sitívit in te ánima mea, \* quàm multípliciter tibi caro mea.
+
+In terra desérta, et ínvia, et inaquósa: \* sic in sancto
+appárui tibi, ut vidérem virtútem tuam, et glóriam tuam.
+
+Quóniam mélior est misericórdia tua super vitas: \* lábia mea
+laudábunt te.
+
+Sic benedícam te in vita mea, \* et in nómine tuo levábo manus
+meas.
+
+Sicut ádipe, et pinguédine repleátur ánima mea: \* et lábiis
+exultatiónis laudábit os meum.
+
+Si memor fui tui super stratum meum, in matutínis meditábor in
+te: \* quia fuísti adjútor meus.
+
+Et in velaménto alárum tuárum exultábo, adhæsit ánima mea post
+te: \* me suscépit déxtera tua.
+
+Ipsi verò in vanum quæsiérunt ánimam meam, introíbunt in
+inferióra terræ: \* tradéntur in manus gládii, partes vúlpium
+erunt.
+
+Rex verò lætábitur in Deo, laudabúntur omnes, qui jurant in eo:
+\* quia obstrúctum est os loquéntium iníqua.
+
+*Hic non dicitur Glória Patri.*
+
+Psalmus 66.
+
+Deus misereátur nostri, et benedícat nobis: \* illúminet vultum
+suum super nos, et misereátur nostri.
+
+Ut cognoscámus in terra viam tuam: \* in ómnibus Géntibus
+salutáre tuum.
+
+Confiteántur tibi pópuli, Deus: \* confiteántur tibi pópuli
+omnes.
+
+Lætántur, et exúltent Gentes: \* quóniam júdicas pópulos in
+æquitáte, et Gentes in terra dírigis.
+
+Confiteántur tibi pópuli, Deus: confiteántur tibi pópuli omnes:
+\* terra dedit fructum suum.
+
+Benedícat nos Deus, Deus noster, benedícat nos Deus: \* et
+métuant eum omnes fines terræ.
+
+*Glória Patri.*
+
+*Temp. Pasch. Antiph.* Allelúja, allelúja, allelúja, allelúja,
+allelúja, allelúja, allelúja, allelúja, allelúja.
+
+*Antiphona* Surréxit Christus.
+
+*Per Annum, Antiph.* Allelúja, allelúja.
+
+*Antiphona* Tres púeri.
+
+Cánticum trium puerórum.
+
+Dan. 3. 57.
+
+Benedícite ómnia ópera Dómini Dómino: \* laudáte, et
+superexaltáte eum in sæcula.
+
+Benedícite Angeli Dómini Dómino: \* benedícite cœli Dómino.
+
+Benedícite aquæ omnes, quæ super cœlos sunt, Dómino: \*
+benedícite omnes virtútes Dómini Dómino.
+
+Benedícite sol, et luna Dómino: \* benedícite stellæ cœli
+Dómino.
+
+Benedícite omnis imber, et ros Dómino: \* benedícite omnes
+spíritus Dei Dómino.
+
+Benedícite ignis, et æstus Dómino: \* benedícite frigus, et
+æstus Dómino.
+
+Benedícite rores, et pruína Dómino: \* benedícite gelu, et
+frigus Dómino.
+
+Benedícite glácies, et nives Dómino: \* benedícite noctes, et
+dies Dómino.
+
+Benedícite lux, et ténebræ Dómi-
+[continues]
+
+<!-- Continues [scan p.138]. -->
