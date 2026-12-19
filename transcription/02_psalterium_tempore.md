@@ -4370,3 +4370,127 @@ numbered as such here — likely a printing defect dropping the
 final "5" rather than an intentional "3". -->
 
 <!-- Continues [scan p.160]. -->
+
+<!-- [scan p.160, printed page 35] -->
+
+Justítia tua sicut montes Dei: \* judícia tua abýssus multa.
+
+Hómines, et juménta salvábis, Dómine: \* quemádmodum
+multiplicásti misericórdiam tuam Deus.
+
+Fílii autem hóminum \* in tégmine alárum tuárum sperábunt.
+
+Inebriabúntur ab ubertáte domus tuæ: \* et torrénte voluptátis
+tuæ potábis eos.
+
+Quóniam apud te est fons vitæ: \* et in lúmine tuo vidébimus
+lumen.
+
+Præténde misericórdiam tuam sciéntibus te, \* et justítiam
+tuam his qui recto sunt corde.
+
+Non véniat mihi pes supérbiæ: \* et manus peccatóris non móveat
+me.
+
+Ibi cecidérunt qui operántur iniquitátem: \* expúlsi sunt, nec
+potuérunt stare.
+
+*Antiphona* Expúgna impugnántes me.
+
+*Antiphona* Revéla.
+
+Psalmus 36.
+
+Noli æmulári in malignántibus: \* neque zeláveris faciéntes
+iniquitátem.
+
+Quóniam tamquam fœnum velóciter aréscent: \* et quemádmodum
+ólera herbárum citò décident.
+
+Spera in Dómino, et fac bonitátem: \* et inhábita terram, et
+pascéris in divítiis ejus.
+
+Delectáre in Dómino: \* et dabit tibi petitiónes cordis tui.
+
+Revéla Dómino viam tuam, et spera in eo: \* et ipse fáciet.
+
+Et edúcet quasi lumen justítiam tuam: et judícium tuum tamquam
+merídiem: \* súbditus esto Dómino, et ora eum.
+
+Noli æmulári in eo, qui prosperátur in via sua: \* in hómine
+faciénte injustítias.
+
+Désine ab ira, et derelínque furórem: \* noli æmulári ut
+malignéris.
+
+Quóniam qui malignántur, exterminabúntur: \* sustinéntes autem
+Dóminum, ipsi hæreditábunt terram.
+
+Et adhuc pusíllum, et non erit peccátor: \* et quæres locum
+ejus, et non invénies.
+
+Mansuéti autem hæreditábunt terram, \* et delectabúntur in
+multitúdine pacis.
+
+Observábit peccátor justum: \* et stridébit super eum déntibus
+suis.
+
+Dóminus autem irridébit eum: \* quóniam próspicit quòd véniet
+dies ejus.
+
+Gládium evaginavérunt peccatóres: \* intendérunt arcum suum.
+
+Ut dejíciant páuperem et ínopem: \* ut trúcident rectos corde.
+
+Gládius eórum intret in corda ipsórum: \* et arcus eórum
+confringátur.
+
+Mélius est módicum justo, \* super divítias peccatórum multas.
+
+Quóniam bráchia peccatórum conteréntur: \* confírmat autem
+justos Dóminus.
+
+Novit Dóminus dies immaculatórum: \* et hæréditas eórum in
+ætérnum erit.
+
+Non confundéntur in témpore malo, et in diébus famis
+saturabúntur: \* quia peccatóres períbunt.
+
+Inimíci verò Dómini mox ut honorificáti fúerint et exaltáti: \*
+deficiéntes quemádmodum fumus defícient.
+
+Mutuábitur peccátor, et non solvet: \* justus autem miserétur
+et tríbuet.
+
+Quia benedicéntes ei hæreditábunt terram: \* maledicéntes
+autem ei disperíbunt.
+
+Apud Dóminum gressus hóminis dirigéntur: \* et viam ejus volet.
+
+Cùm cecíderit, non collidétur: \* quia Dñus suppónit manum
+suam.
+
+Júnior fui, étenim sénui: \* et non vidi justum derelíctum, nec
+semen ejus quærens panem.
+
+Tota die miserétur et commodat: \* et semen illíus in
+benedictióne erit.
+
+Declína à malo, et fac bonum: \* et inhábita in sæculum sæculi.
+
+Quia Dóminus amat judícium, et non derelínquet sanctos suos: \*
+in ætérnum conservabúntur.
+
+Injústi puniéntur: \* et semen impiórum períbit.
+
+Justi autem hæreditábunt terram: \* et inhabitábunt in
+sæculum sæculi super eam.
+
+Os justi meditábitur sapiéntiam, \* et lingua ejus loquétur
+judícium.
+
+Lex Dei ejus in corde ipsíus: \* et non supplantabúntur gressus
+ejus.
+[continues]
+
+<!-- Continues [scan p.161]. -->
