@@ -6020,3 +6020,84 @@ Recollectorum" are printed in red ink; rendered here in italics
 per the established convention. -->
 
 <!-- Continues [scan p.102]. -->
+
+<!-- [scan p.102, printed folio XCI] -->
+
+...specialibus nostri Ordinis, attendantur Rubricæ nostræ
+approbatæ anno 1696: quæ in reliquis etiam omnibus: in quibus his
+præsentibus non adversantur, debent in suo robore permanere,
+ideoque in Chronologia Historico-legali Ordinis, una cum
+adnotationibus in has novissimas, imprimentur.
+
+### Ad Tit. XV. De Prima N. 3.
+
+158. Omnibus hoc Breviario utentibus licitum est in *Confiteor*
+ad Primam, et Completorium, et Missam, post nomina SS.
+Apostolorum, addere nomen *Beati Patris nostri Francisci*. Eaque
+Patris nostri appellatio licet iisdem pariter in *Ora pro nobis
+etc.*, et in Orationibus seu Breviarii, seu Missalis, in quibus
+Seraphicus idem Patriarcha nominatur.
+
+159. Præter additiones modo dictas, ac præter detractiones
+mutationesque a Rubricis hic, vel alibi approbatas; aliud nihil
+vel minimum potest vel interseri, vel detrahi, vel immutari in
+iis, quæ in unaquaque Hora Canonica ex præcepto dicenda sunt.
+Itaque Moniales quoque debent in *Confiteor* dicere, *vobis
+Fratres, tibi Pater* etc., ut in Breviario. Atque is, qui solus
+recitat, dicere et ipse debet non, *tibi Domine* ut in Missa, sed,
+*tibi Domne*. Quo pariter modo Celebrans quilibet, Lectionem in
+Matutino etiam solemni cantaturus, petere, ac recipere
+benedictionem debet, exceptis quidem Superioribus Generalibus,
+Provincialibus, et Custodialibus Regiminis appellatis, prout in
+Cæremoniali Ordinis edito anno 1640.
+
+### Ad Tit. XX. De Hymno N. 3 in fine.
+
+160. Etsi alias in Officio Confessoris, a vera die obitus ad
+aliam sive accidentario, sive in perpetuum translato, debet in
+Hymno Vesperarum dici, *Meruit supremos*, attamen si alterutra
+translatio fiat in diem, quæ veram obitus diem proxime sequitur,
+et in primis Vesperis de ipso fiat saltem a Capitulo; dici in
+utrisque Vesp. ac Matut. debet, *Meruit beatas*; secus autem si de
+eo sola in primis Vesperis commemoratio fiat.
+
+161. At si Fest. ejusmodi Octavam habeat; etiam si ultra
+sequentem diem (dummodo non ultra Oct. ipsam) accidentario, vel
+perpetuo transferatur; dici debet, *Meruit beatas*, per reliquos
+etiam Octavæ dies, qui forte supersint.
+
+### Ad N. 4 et seqq.
+
+162. Quod hic num. 4 a Rubr. Gen. præscribitur; locum non habet
+in Festo SS. Cordis Jesu. Locum vero habet in votivis quoque
+Officiis SS. Corporis Christi, et Immacul. Concept., Tempore
+etiam Paschali. Sive autem in his votivis, sive in Officio
+cujuscumque Festi, habente conclusionem propriam ad omnes Horas,
+propria eadem conclusio omittitur (ultra casum, de quo num. seq.
+in fin.) in omnibus, et solis casibus, qui sequuntur. Ad Vesp.
+nempe; primo in Hymno Officii sequen., vel præceden., vel
+utriusque, qui sit metri diversi. 2. In Hymno Officii ejusdem
+alterutrius, vel utriusque, qui suam habeat conclusionem
+propriam. 3. In Hymno insuper sequentis Officii, si hoc tale sit,
+ut Officii, de quo sermo est, in iisdem Vesp. commemorationem
+excludat. Ad Completorium autem omittitur in hoc 3 casu: ac
+præterea in casu secundo, si propria conclusio in Officio ibi
+memorato Hymnis pariter omnibus sit communis, insuperque Officium
+idem Vesperas habuerit integras, seu potiorem earum partem,
+scilicet a Capitulo.
+
+163. Quæ item conclusio vel ratione Octavæ Festi cujuslibet ex
+prædictis, vel ratione Temporis adhibenda est; omittitur et ipsa
+semper in Hymno, seu Hymnis Officii occurrentis, et concurrentis
+in 1, et 2 ex casibus supradictis. Ac si Officium occurrens
+habeat pariter conclusionem propriam ad omnes Horas; et in die,
+quæ diem Officii hujus præcedit, vel sequi-
+[continues]
+
+<!-- Note: quoted liturgical incipits and Confiteor response-text
+on this page ("Confiteor", "Beati Patris nostri Francisci", "Ora
+pro nobis etc.", "vobis Fratres, tibi Pater etc.", "tibi Domine",
+"tibi Domne", "Meruit supremos", "Meruit beatas") are printed in a
+small italic font in the original; rendered here in italics. -->
+
+<!-- Continues [scan p.103]. -->
