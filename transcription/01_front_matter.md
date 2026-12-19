@@ -4251,3 +4251,65 @@ several numbered rubrics ends. A decorative typographic rule (a
 horizontal bar with a central rosette/knot ornament) closes the
 section below the Monitum. Continues [scan p.79] with the Rubricae
 Peculiares Breviarii Romano-Seraphici. -->
+
+<!-- [scan p.79, printed folio LXVIII] -->
+
+# RUBRICAE PECULIARES BREVIARII ROMANO-SERAPHICI
+
+## In titulos Rubricarum Generalium distributae, adjectis nonnullis notis, juxta nonnullorum novissimorum decretorum S. R. C.
+
+### MONITUM.
+
+Quum ex his Rubricis nonnullae peculiaribus concessionibus,
+declarationibus, et laudabilibus consuetudinibus innitantur: ne
+quis forte arbitretur, ex iisdem trahi argumenta posse, quibus,
+inconsulta Sacra Rit. Congregatione, quidquam fiat, quod a Rubricis
+Breviarii Romani, sit aut videatur quoquo modo alienum; declaratur,
+praefatas nostras Rubricas haberi numquam vel debere, vel posse
+tanquam Canones, quorum ope declarari et explicari queant Breviarii
+Romani Generales Rubricae; sed solum tanquam Regulas quasdam
+peculiaribus ante dictis titulis consonas, ideoque ab illis tantum
+personis tenendas atque servandas, quae Breviario nostro ex
+Apostolicae Sedis vel praecepto, vel facultate utuntur.
+
+### Ad Tit. I. De Offic. Dupl. N. 1.
+
+Quoniam celebrandis communiter Dedicationibus Ecclesiarum omnium
+trium Ordinum S. P. N. Francisci, quae consecratae sunt, et
+consecrabuntur deinceps, assignata nunc est dies 4 Julii: nullibi
+fieri poterit alia die Officium Dedicationis suae peculiaris
+Ecclesiae. Poterit nihilominus ubique in pristina Officii die
+exterior solemnitas, si quae adhibebatur, retineri, ac Missa etiam
+de Dedicatione cantari in modum votivae solemnis diebus non
+exceptis per Gen. Rubr. Missal. Tit. VI.; Missa tamen Conventuali
+minime praetermissa, prout in peculiar. Rubr. Missal. ad Rubr.
+proemium.
+
+2. Contra autem etsi communi Reliquiarum Officio praefinita est
+dies 15 Martii, debent nihilominus peculiaria Officia celebrari.
+Verum ut ratione Reliquiae fieri Officium possit; necesse est I.,
+ut Reliquia sit unus e Sanctis, et quidem in Martyrologio Romano re
+ipsa descriptis (nisi certum sit, fuisse illum, post confectum
+Martyrologium hoc, in Sanctorum Album relatum: quo casu licet in
+alia, aliisve ipsius editionibus fuerit forte omissus, id nihil
+obest Officio). Est autem et necessarium, et sufficiens, ut in
+Martyrologio illo sub ea ipsa Sancti appellatione legatur; vel (si
+in eo Beatus, aut Venerabilis nominetur) ut certum sit, fuisse
+eumdem vere, proprieque canonizatum juxta Ecclesiasticam respectivi
+temporis disciplinam. Deficiente alterutra ex qualitatibus hactenus
+explicatis; etiam si Beatus, vel Sanctus in aliqua e. g. Dioecesi
+alio ex capite Officium legitime habeat; istud nihilominus in
+Dioecesis Ecclesia, in qua insignis extet ipsius Reliquia, recitari
+non potest ritu dupl. min. (de quo infr. numer. 10.) si in Dioecesi
+illa ritum habeat semiduplex.
+
+3. II. Ut Reliquia reapse asservetur in eadem Ecclesia: nisi
+forsitam causa belli, aliave simili ad tempus breve asportata alio
+fue- [continues]
+
+<!-- This begins the second major front-matter section: the
+Rubricae Peculiares Breviarii Romano-Seraphici, the Franciscan
+order's own supplementary rubrics keyed to the numbered titles of
+the preceding Rubricae Generales (its own title page and this
+opening Monitum are printed in red/black mixed display type, as
+transcribed). Continues [scan p.80]. -->
