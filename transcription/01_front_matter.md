@@ -7215,3 +7215,81 @@ Code key:
 concurrunt.
 
 <!-- Continues [scan p.118]. -->
+
+<!-- [scan p.118, printed folio CXI] -->
+
+Notandum, quod in i. Vesperis diei Octavæ Ascensionis, et
+Corporis Christi, totum Offic. fit de Oct. cum commemoratione
+præcedentis Festi Duplicis, nisi fuerit Festum solemne
+principale, vel i. vel ii. Classis, quia tunc de Festo fieret
+Officium, et commemoratio de Octava.
+
+II. In ii. Vesp. diei Oct. Epiphaniæ, Paschæ, Ascensionis, et
+Corporis Christi, de sequenti Duplici fit tantum commem. nisi
+illud fuerit i. vel ii. Classis, seu Patronus, vel Titulus, aut
+Dedicatio Ecclesiæ: quia tunc de Festo fieret Offic. et de
+Octava commem. Et similiter die Octava Corporis Christi in ii.
+Vesp. concurrente cum die Oct. S. Joannis Baptistæ, Vesperæ erunt
+de Octava Corporis Christi, cum commem. Oct. S. Joannis.
+
+III. In ii. Vesperis duplicis ii. Classis non fit commem. de die
+infra Octavam nisi quando de ea fieri debeat Officium die
+sequenti.
+
+IV. Cum plures fiunt commemorationes servetur hic ordo, de
+Duplici, de Dominica, de Semidupl., de die infra Octavam, de
+Feria majori, seu Vigilia, de S. Maria in Sabbato, de Simplici.
+
+## OBSERVANDA
+
+### IN PERSOLVENDO DIVINO OFFICIO ET IN INITIO AC FINE CUJUSLIBET HORÆ SEU RECITATIONIS IPSIUS.
+
+Sanctus Bonaventura cap. 10 Vitæ Seraphici Patris Francisci
+studium enarrans, quo sanctus Patris devotioni, dum horas
+Canonicas recitaret, assidue incumbebat, hæc inquit: (Solitus
+erat Vir Sanctus Horas Canonicas non minus timorate Deo
+persolvere, quam devote. Nam licet oculorum, stomachi, splenis,
+et hepatis ægritudine [?gravaretur], nolebat tamen mu[?tare],
+[?soliti] inhærere dum psallebat, sed Horas semper erectus, et
+sine Caputio, non gyrovagis oculis, nec cum aliqua sincopa
+persolvebat. Si quando esset in itinere constitutus, figebat
+tunc temporis gressum, hujusmodi consuetudinem reverentem, et
+sacram, propter pluviarum inundantiam non omittens. Dicebat enim,
+si pie comedit corpus cibum suum, futurum cum ipso vermium esca,
+cum quanta pace, et tranquillitate accipere debet anima cibum
+Vitæ? Graviter etiam se putabat offendere, si quando orationi
+redditus vanis phantasmatibus mentis vagaretur. Cum aliquid tale
+accideret, non parcebat confessioni, quin illud protinus
+expiaret. Hoc studium sic in usum everterat, ut rarissime muscas
+ejusmodi pateretur.)
+
+<!-- Two short stretches of this quoted passage from St.
+Bonaventure (the words bracketed [?...] above) are affected by a
+printing defect in the original — the type appears doubled or
+smudged at that spot on the page, not merely faint — making exact
+recovery of a few words impossible even at high zoom; rendered
+here with best-effort readings flagged. -->
+
+Id ipsum suos verbo, et opere docens, cœpit eorumdem exemplo, ac
+doctrina ea attentio in laudum Divinarum persolutione instaurari,
+quam Concilium Lateranense, sub Innocentio III anno 1215 eodem
+Seraphico Patre interveniente celebratum enuntiavit relaxatam.
+Cujusque reformationi consuluit Caput, *Dolentes*: relatum sub
+tit. de celebratione Missarum, ad hunc effectum edendo, in quo
+ita habetur:
+
+*Hæc igitur, et similia sub pœna suspensionis penitus inhibemus;
+districte præcipientes in virtute obedientiæ, ut Divinum
+Officium, Nocturnum pariter et Diurnum, quantum eis Deus
+dederit, studiose celebrent, pariter et devote.*
+
+Ut igitur ferventius ad hanc devotionem accenderentur affectus,
+sequentem pro se, ac suis concinnavit Patriarcha Seraphicus
+inflammatoriam præparationem.
+
+#### Laudes, et Orationes dicendæ pro præparatione, ad recitationem cujusvis partis Officii Divini.
+
+*Sanctus, Sanctus, Sanctus Dóminus Deus noster omnipotens: qui
+est, et qui erat, et qui ventúrus est.*
+
+<!-- Continues [scan p.119]. -->
