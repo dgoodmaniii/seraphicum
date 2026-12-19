@@ -6255,3 +6255,79 @@ Thomæ, ac S. Andreæ, exclusis autem, ut supra, Feriis 4 Temp.);
 [continues]
 
 <!-- Continues [scan p.105]. -->
+
+<!-- [scan p.105, printed folio XCIV] -->
+
+...quando tamen recitatur in iis ix. Lectionum Officium: aliæque
+dies quælibet, quarum Officiis nulla desit ex dictis conditionibus
+quatuor.
+
+177. Excipi solum debet Festum Sacratiss. Corporis Christi,
+ipsiusque Octava, quoties quidem de infra Octavam, vel de die
+Octava Officium fit. Etsi enim Festum illud commemorationem
+admittit Simplicium per accidens, Officia autem de diebus ejus
+infra Oct., ac de die Octava per se Simplicium quoque
+commemorationem admittunt, nihilominus et illud, et hoc
+utrorumque nonam Lectionem respuunt.
+
+178. Cum dicenda est nona Lectio de Simplici, ut supra, vel de
+Dominica, de Vigilia, aliave Feria; nona Lectio occurrentis
+Officii aut Octavæ jungitur in modum unius, aut prorsus omittitur,
+prout magis libuerit. Convenientius quidem est jungere in casu, de
+quo num. 44, et quandocumque in nona illa occurrentis Officii
+Lectione de Mysterio, seu Sancto eodem, cujus illud Officium est,
+laus aliqua continetur, aliove modo de ipso nominatim agitur.
+Verumtamen si secus fiat, id improbandum nullo modo est.
+
+### Ad N. 9.
+
+179. Initia Librorum Sac. Scripturæ, sive occurrentiæ in
+Dominicis (exceptis iis, de quibus num. 192, et 195), sive
+occurrentia infra Hebdomadam, nullo unquam casu reponi possunt
+vel ultra, vel citra limites illius Hebdomadæ, vel Hebdomadarum,
+in qua, vel quibus de eo Libro legitur.
+
+180. Reponi autem debent Dominicarum Initia in prima die post
+respectivam Dominicam non impedita (sed ante diem proxime
+sequentis Initii:) in qua nempe vel fit de Feria ex iis, quæ
+Lectiones de Scriptura in Proprio de Tempore habent; vel de Festo
+nec habente Lectiones i. Noct. proprias, nec de Communi
+assignatas etiamsi dies eadem, qua de tali Festo agitur, sit una
+ex Feriis, quibus in Proprio de Tempore solæ Lectiones de
+Homilia, assignantur. His porro verbis, de Communi assignatis,
+hic, et alibi intelligenda est assignatio quælibet seu vi
+Rubricarum ac Decretorum generalium, seu vi specialis
+dispositionis S. Sedis; non tamen facta ratione occursus, vel
+repositionis Festorum eorumdem in Feriis prædictis Homiliam solam
+habentibus; sed absoluta, adeout, quacumque anni die Festa eadem
+celebrentur, Lectiones illæ de Communi sint recitandæ.
+
+181. Quod si nulla dies illiusmodi intra id spatium extet;
+sequens autem Initium occurrat intra eamdem Hebdomadam: tunc
+fiat, ut infra num. 186.
+
+182. Ubi vero ne hoc quidem pacto Dominicæ Initium reponi
+possit; est reponendum in Festo habente Lectiones proprias, vel
+de Communi assignatas, licet duplici minus, vel major (non tamen
+in classico), quod ritu, dignitate et solemnitate Festis ceteris
+illius Hebdomadæ, seu Hebdomadarum juxta num. 179, inferius est;
+quacumque porro die Festum hoc celebretur. Quare cum illud ipsum
+Festum, quod in Dominica occurrit, est inferius; tunc (sicuti
+etiam cum est æquale) in Dominica ipsa, in qua occurrit, legi
+Initium debet.
+
+183. Lectiones i. Noct. Dominicarum dumtaxat Sexages.,
+Quinquages., II. III. et IV. Quadrages., ac Martyrii Machabeorum
+Dominicæ V. Octobris, duarumque Feriarum sequentium; quanquam
+Initia non sunt; nihilominus, in diebus propriis impedita,
+transferri pariter debent. Non tamen ultra, vel citra propriam
+Hebdomadam (Lectionibus Machabæorum exceptis in casu, de quo num.
+192). Nec nisi in diem liberam, ut supra num. 180. Alias
+prætermittuntur.
+
+### Ad N. 7.
+
+184. Initium quodlibet infra Hebdomadam occurrens, si die
+[continues]
+
+<!-- Continues [scan p.106]. -->
