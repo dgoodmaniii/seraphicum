@@ -4536,3 +4536,74 @@ Officium omittatur.
 26. Hactenus enumerata Officia, [continues]
 
 <!-- Continues [scan p.83]. -->
+
+<!-- [scan p.83, printed folio LXXII] -->
+
+(continuing N.26): ...uti et contenta in praesenti Calendario
+Ordinis, atque alia, quae Calendario, eidem addantur in posterum a
+Personis omnibus Breviario hoc utentibus, licet sint Moniales
+Ordinariis Locorum subjectae, respective recitari omnino debent sub
+ritibus supra expressis: nisi ab illorum aliquo, vel aliquibus
+eximantur vi Praecepti respectivae suae Regulae, vel Statutorum,
+speciali forma a sancta Sede approbatae, vel approbatorum, quod
+hucusque ab ipsis, ut supra num. 24, servatum sit.
+
+27. Praeter haec autem recitari ab iisdem poterunt peculiaria
+Officia alia (ex iis etiam, quae supra excluduntur): sed illa tamen
+solummodo, quae ab ipsis ad hunc usque Annum recitata sunt seu vi
+dispositionum specialium sanctae Sedis (de talibus nempe Officiis
+nominatim loquentium, ac facientium saltem de Regularibus
+mentionem), seu vi Rubricarum, aliarumque dispositionum generalium,
+Officia eadem, ratione consuetudinis, aliave de causa
+permittentium, quae summa debent et maturitate perpendi, et
+accuratione servari. Recitabuntur porro sub eo tantum ritu, qui
+cuique illorum debetur ex eodem titulo legitimo, ex quo recitatur.
+Ceterum alia Officia nulla Personis iisdem agere licebit; Officiis
+illis tantum exceptis, quae Personis ipsis in posterum speciatim,
+ut supra, sancta Sedes concesserit, et in quorum Concessione
+Rubricae huic a se approbatae expresse derogaverit.
+
+28. Ita vero supradicta Officia permittuntur, ut et modo in
+Calendariorum instauratione (de qua num. 104, et seqq.) et
+quandocumque progressu temporis, liberum omnino sit Capitulis et
+Congregationibus Generalibus, itemque Patri Ministro Generali, et
+Patribus Commissariis Generalibus, Familiae solummodo, et Nationum,
+statuere, ut Officia eadem (etsi fuerint concessa sine clausula Ad
+libitum) a Personis sibi respective subjectis, in perpetuum etiam,
+omittantur, ubi id expedire judicaverint, ac praesertim si ab
+Officiis illis Officia impediantur, de quibus supra (a num. 2 ad
+num. 26.) Haec eadem dicta sint de peculiaribus Officiis aliis,
+quorum recitandorum facultas, ad formam Rubricae num. praec. in
+fin. indulgeatur in posterum; etiam si haec pariter sine clausula
+Ad libitum indulta fuerint, fuerintque admissa, seu accepta.
+Quibus vero Annis Officia hujusmodi praesentia et futura
+retinebuntur; debebunt omnia (exceptis mobilibus, et ad libitum,
+juxta num. 117, et seqq.) comprehensa censeri in iis omnibus, quae
+Officiis ex praecepto recitandis competunt.
+
+### Ad eumdem N. 1. in fin.
+
+29. In Officio Defunct., licet unicum Nocturnum dicatur,
+duplicantur etiam Anae. I. in die ab obitu tertio, septimo,
+trigesimo, anniversario: et in die quasi obitus, id est, in
+Officio, quod dicitur, cum primum accipitur de obitu notitia: etsi
+in diebus praedictis (aliisve subrogatis in casu translationis
+juxta num. 227, et seqq.) Officium sine Missa, et sine cantu, ac
+privatim quoque, voce nempe submissa, ex quocumque titulo
+recitetur. II. In Officiis aliis; licet sine cantu, ac privatis
+etiam, ut supra; sed Missam cum cantu de Requie anneram
+habentibus, in qua juxta gener., et pecul. Rubricas Missal. unica
+adhibetur Oratio: tametsi Officium sejungatur a Missa, et haec
+suppleatur per Missam de die juxta num. 228, ac seqq., et Rubricas
+Missal. ibi citatas.
+
+30. Cetera vero, sive in iis unicum, sive tria Nocturna dicantur;
+ritu semid. fiunt, per Octav. quoque Commemorationis omnium
+Defunctorum, nisi ex aliquo titulo debeat cantari saltem Nocturnum
+illud unicum, seu unum ex tribus, ac Respons. ultimum, et
+Canticum, cum sua Antiphona, ac reliquis cantari solitis in fine
+Laudum; quo casu Officium ritu dupl. gaudebit, etiam si forte
+propter impedimentum juxta num. 233, et seq. recitetur voce
+submissa, vel transferatur.
+
+<!-- Continues [scan p.84]. -->
