@@ -6720,3 +6720,79 @@ Requiem in
 [continues]
 
 <!-- Continues [scan p.111]. -->
+
+<!-- [scan p.111, printed folio C] -->
+
+...colore violaceo, vel etiam nigro: excepto Altari, ubi
+expositum retinetur adorationi Fidelium Venerabile Sacramentum.
+III Dies illi, in quibus Festa ritus duplicis majoris vel altioris
+occurrunt.
+
+220. Sed et insuper IV pro nostro illo Officio (contra ac pro
+Officio ante dictæ Commemorationis, ut num. 51) est etiam
+impedita dies, in qua aliquod ex modo dictis Duplicibus reponi
+debet juxta num. 92. Festum vero duplex minus, etiam translatum,
+et illud Officium nostrum (sicuti Festum duplex minus, occurrens
+in die seu propria, seu repositionis Commemorationis prædictæ, et
+hujus Officium) possunt eadem die celebrari.
+
+221. V. Quicumque dies, qui cum exteriori speciali solemnitate
+(etiam si hæc nullum Officium habeat) in respectiva Ecclesia, sive
+communiter cum aliis Loci Ecclesiis, sive peculiariter,
+celebrentur: cum contra Commemoratio illa omnium Defunctorum non
+impediatur, nisi in die propria, vel in qua eadem reponi deberet,
+occurrat Officium saltem duplex minus, quod Commemoratione ipsa
+solemnius sit in respectiva Ecclesia; alias namque debet ipsum
+duplex minus una cum solemnitate transferri in primam diem non
+impeditam.
+
+222. Pro aliis vero quatuor Offic. generalibus præter dies pro
+generaliss. impeditos, impediti quoque sunt illi, in quibus
+Duplicia minora quæcumque vel occurrunt vel juxta num. 92 reponi
+debent; et quod attinet ad primum ex ipsis, Feria quoque
+privilegiata (non tamen, quod spectat ad quartum, Dominica
+anticipata). Itaque secundum ex iisdem Officiis, etsi alibi
+agendum est in die S. Alexii semiduplex 17 Jul.; fieri tamen hac
+die non potest in Cœnobiis cunctis, quæ intra quadragesimum ab
+Urbe lapidem sita sunt.
+
+223. Hic enim quadraginta milliarum ambitus appellatione *Almæ
+Urbis* in prædicto Officio Dedicationis Sacræ Papalis Basilicæ
+SS. Salvatoris, ceterisque debet intelligi.
+
+224. Quoties ergo aliqua ex prædictis diebus de Jure impeditis
+occurrit; Officium generalissimum, seu generale in aliam diem
+proximam similiter non impeditam ulterius postponendum, seu
+anteponendum est respective secundum Rubricam supra num. 215.
+
+225. Hoc idem agendum, si in die, quæ de Jure impedita non sit,
+aliquod in respectiva Ecclesia, seu Familia Conventus occurrat
+impedimentum de facto, quod ejusmodi sit, ut neque componi ea die
+cum Officio possit, neque in diem aliam transferri, seu alias
+amoveri. Hujusmodi proinde censeri e.g. non debet aliud
+Defunctorum Officium, quod alicubi ea die celebrandum occurrat.
+Ibi namque huic, et Officio generaliss., seu generali separatim
+debebit eadem die satisfieri. Ac siquando contingat, ut impleri
+onus utrumque ea die non possit; semper generalissimum, seu
+generale præferendum erit alio non generali, quocumque modo
+præscripto, quod erit in diem aliam transferendum, ut num. seqq.,
+nisi ob circumstantias facti ea die persolvendum sit.
+
+226. Quod spectat ad Officia alia Missam quoque de Requie
+annexam habentia; quibusnam diebus respective illa de Jure non
+possint simul cum Missa persolvi; habetur in Rubr. pecul. Missal.
+ad num. 2 Tituli V. Ubi autem in aliqua ex his diebus, aut in die
+aliqua impedita, ut num. præc. de facto, Officium una cum Missa
+persolvendum foret; transferatur onus simul utrumque in primam ex
+præcedentibus diebus similiter non impeditam.
+
+227. Quoties vero translatio istiusmodi locum non habet, seu per
+se, e.g. in Missa, et Officio diei quasi obitus, seu ex accidenti,
+e.g. in Legato hebdomadali, cum primum incipit adimpleri, ob
+similia in prima illa Hebdomadæ præcedentium dierum
+impedimenta; tunc in ipsa supra dicta die impedita, si ea pro
+Officio saltem a Missa sejuncto, de Jure (ut num. 230, et seqq.),
+ac de facto impedita non sit, Officium cele-
+[continues]
+
+<!-- Continues [scan p.112]. -->
