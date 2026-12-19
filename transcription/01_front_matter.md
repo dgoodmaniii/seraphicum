@@ -5535,3 +5535,81 @@ emphasis rather than liturgical incipits; rendered here in italics
 per the established convention for red-ink text. -->
 
 <!-- Continues [scan p.96]. -->
+
+<!-- [scan p.96, printed folio LXXXV] -->
+
+...Officium SS. Cordis Jesu; omnia idcirco, et istud quoque, ubi
+est in præcepto, semper transferri debent.
+
+119. II. Repositione item privantur Festa, quæ cum clausula *Ad
+libitum* indulta sunt. Hæc enim, quamvis duplicia sint, possunt
+quidem pro libito omitti, vel recitari; sed tamen nonnisi die a S.
+Sede recitari assignata, vel (si hæc ab ipsa assignata non fuit)
+nonnisi die natalitia possunt, uti etiam nonnisi eo ritu, quo sunt
+concessa. Possunt nihilominus Generalia Capitula, Congregationes,
+et Superiores alii, n. 28 commemorati; Officia hæc, si perpetuo
+quidem impediantur (ut num. seq.), immutare, sed semel tantum in
+perpetuum, in diem aliam, quæ similiter impedita non sit: ita
+tamen, ut pariter hac die tantum celebrari, ut supra, possint in
+posterum, aliisque remaneant subjecta legibus, quæ hic sequuntur,
+Officiorum *ad libitum*.
+
+120. Sed et præterea Festa eadem beneficio privantur occurrentiæ
+legum. Nam si in diem ut supra, assignatam, vel natalitiam,
+aliquod vel ipso Concessionis tempore, vel processu temporis,
+Officium perpetuo incidat ex præcepto recitandum (dummodo saltem
+sit semiduplex, sive sit illud universale, sive peculiare propriæ
+Religionis, Provinciæ, Conventus, Diœcesis, etc. (comprehensis
+quoque diebus infra Octavas quaslibet, etiam non privilegiatas et
+peculiares): Festum *ad libitum*, quamvis duplex, omitti in
+perpetuum debet, nisi a Superioribus immutetur, ut num. præc.
+Itidemque omitti debet eo anno, quo prædicta ipsius die propria
+aliquod occurrat ex iisdem Officiis ante dictis, etiam mobile; vel
+Feria aliqua ex iis, de quibus in Rubr. Gen. mentio fit (hoc Tit.
+num. 1 sub init., et post Tab. Occurr. num. 1), vel debeat
+Officium fieri de Dominica aliqua anticipanda.
+
+121. At si in eadem supradicta die Officii *ad libitum* aut
+Officium aliquod votivum; aut Officium quodcumque accidentario
+translatum alias poni deberet: priori casu quemadmodum etiam ubi
+occurrant in die una duo Officia *ad libitum*, quantumvis in ritu
+disparia liberum omnino erit alterutrum recitare, omisso altero.
+
+122. Casu item posteriori, licet Dominicæ alicujus Officium
+(excepta 2 post Epiph., de qua num. 37) anticipandum extet, ac
+tota Hebdomada sit impedita: liberum omnino erit, si transferatur
+tamen solum Officium illud, et non simul solemnitas, si quam
+habet, vel Officium *ad libitum* celebrare, ac translatum ulterius
+transferre (dummodo tum huic, tum translatis aliis reponendis
+remaneat in Calendario locus), vel translatum celebrare, et
+Officium *ad libitum* prætermittere. Horum autem omnino
+alterutrum agendum erit: atque Officium quod extet, ut supra,
+Dominicæ anticipandæ debebit expleri ad normam Rub. Gen. (Tit. IV
+n. 4 in fin.). Similiter quoque Officio, quod in perpetuum, ut
+supra n. 102, transferendum sit, assignari potest (quod imo etiam
+convenit) dies post diem Officii *ad libitum* proxime non
+impedita; si hæc suppetat quidem in Calendario respectivo. Sin
+aliter, dies Officii *ad libitum* Officio illi est assignanda.
+
+123. Quæ tamen Officia concessa sunt *ad libitum* pro certa die ab
+eadem S. Sede per se ipsam assignata, tametsi dies hæc tempore
+Concessionis occupata reperiretur ab occurrente Officio recitando
+ex præcepto, istiusque impedimenti conscia esset eadem Apostolica
+Sedes: ea quidem Officia diversis ex parte reguntur legibus. Nam
+possunt æque et ipsa prætermitti pro libito: sed recitari etiam in
+die prædicta possunt, tanquam si essent occurrentia ex præcepto
+recitanda, non obstantibus nempe quibuscumque Festis translatis,
+ac ne occurrentibus quidem, nisi hæc illis secundum regulas
+occurrentiæ præferri debeant. Ceterum, et ipsa, sicuti reliqua,
+supradicta tantum die sua recitari possunt. Ac si in diem aliam
+immutentur juxta n. 119; communibus prædictis (num. 120, et
+seqq.) subjiciuntur legibus.
+
+124. Quoties Festum ad libitum vel necessario, vel sponte omitti-
+[continues]
+
+<!-- Note: the phrase "Ad libitum" is printed in red ink at each of
+its several occurrences on this page; rendered here in italics per
+the established convention for red-ink text. -->
+
+<!-- Continues [scan p.97]. -->
